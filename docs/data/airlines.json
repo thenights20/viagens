@@ -1,12 +1,12 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-11-28T16:51:58.062503Z",
+  "generated_at": "2026-11-28T22:47:47.809984Z",
   "source": "Páginas públicas oficiais GOL + Azul + LATAM",
-  "offer_count": 0,
-  "domestic_count": 0,
-  "international_count": 0,
+  "offer_count": 5,
+  "domestic_count": 3,
+  "international_count": 2,
   "source_count": 3,
-  "responding_source_count": 1,
+  "responding_source_count": 2,
   "sources": {
     "GOL": {
       "ok": true,
@@ -17,12 +17,12 @@
       "message": "ok"
     },
     "Azul": {
-      "ok": false,
-      "items": 0,
-      "parsed": 0,
+      "ok": true,
+      "items": 5,
+      "parsed": 10,
       "status": 200,
       "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos",
-      "message": "página respondeu, mas nenhum preço reconhecido"
+      "message": "ok"
     },
     "LATAM": {
       "ok": false,
@@ -32,5 +32,86 @@
       "message": "HTTPSConnectionPool(host='www.latamairlines.com', port=443): Read timed out. (read timeout=45)"
     }
   },
-  "offers": []
+  "offers": [
+    {
+      "source": "Azul",
+      "origin": "VCP",
+      "origin_candidates": [
+        "VCP"
+      ],
+      "origin_name": "Campinas",
+      "destination": "POA",
+      "destination_name": "Porto Alegre",
+      "departure_date": "2027-05-12",
+      "return_date": null,
+      "trip_mode": "one_way",
+      "price": 135.95,
+      "scope": "domestic",
+      "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos"
+    },
+    {
+      "source": "Azul",
+      "origin": "VCP",
+      "origin_candidates": [
+        "VCP"
+      ],
+      "origin_name": "Campinas",
+      "destination": "REC",
+      "destination_name": "Recife",
+      "departure_date": "2027-03-13",
+      "return_date": null,
+      "trip_mode": "one_way",
+      "price": 353.45,
+      "scope": "domestic",
+      "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos"
+    },
+    {
+      "source": "Azul",
+      "origin": "GRU",
+      "origin_candidates": [
+        "GRU"
+      ],
+      "origin_name": "São Paulo",
+      "destination": "REC",
+      "destination_name": "Recife",
+      "departure_date": "2027-04-03",
+      "return_date": null,
+      "trip_mode": "one_way",
+      "price": 365.06,
+      "scope": "domestic",
+      "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos"
+    },
+    {
+      "source": "Azul",
+      "origin": "VCP",
+      "origin_candidates": [
+        "VCP"
+      ],
+      "origin_name": "Campinas",
+      "destination": "MCO",
+      "destination_name": "Orlando",
+      "departure_date": "2027-03-21",
+      "return_date": "2027-04-03",
+      "trip_mode": "round_trip",
+      "price": 3603.0,
+      "scope": "international",
+      "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos"
+    },
+    {
+      "source": "Azul",
+      "origin": "VCP",
+      "origin_candidates": [
+        "VCP"
+      ],
+      "origin_name": "Campinas",
+      "destination": "LIS",
+      "destination_name": "Lisboa",
+      "departure_date": "2027-02-22",
+      "return_date": "2027-03-06",
+      "trip_mode": "round_trip",
+      "price": 3979.19,
+      "scope": "international",
+      "url": "https://passagens.voeazul.com.br/pt/buscador-de-precos"
+    }
+  ]
 }
