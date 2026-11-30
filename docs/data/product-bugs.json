@@ -1,26 +1,24 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-11-29T18:32:48.699897Z",
+  "generated_at": "2026-11-30T00:47:54.018184Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
+  "active_count": 0,
   "strong_count": 0,
   "critical_count": 0,
   "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 1,
-  "queries_this_run": [
-    "playstation 5"
-  ],
+  "scanner_count": 0,
+  "queries_this_run": [],
   "source_health": {
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -36,42 +34,12 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 1,
-      "candidates_seen": 1,
-      "message": "scanner rápido",
+      "items": 0,
+      "candidates_seen": 0,
+      "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     }
   },
   "validation_errors": [],
-  "bugs": [
-    {
-      "source": "Amazon Brasil",
-      "store_name": "Amazon Brasil",
-      "title": "PlayStation 5 Slim Ultra HD Blu-ray Disc Drive, Black [video game]",
-      "price": 666.0,
-      "original_price": 740.0,
-      "url": "https://www.amazon.com.br/PlayStation-Ultra-Blu-ray-Drive-Black/dp/B0CMXL75GH/ref=sr_1_52",
-      "search_query": "playstation 5",
-      "available": true,
-      "trusted": false,
-      "revalidated": false,
-      "collector": "fast-market-scan",
-      "bug_score": 66,
-      "bug_status": "🟢 SUSPEITO",
-      "category_rule": "PlayStation 5",
-      "category": "Consoles",
-      "baseline_price": 2400.0,
-      "baseline_kind": "piso conservador da categoria",
-      "drop_pct": 72.2,
-      "savings": 1734.0,
-      "reasons": [
-        "72% abaixo de piso conservador da categoria",
-        "muito abaixo do piso conservador de PlayStation 5"
-      ],
-      "first_seen": "2026-11-29T18:32:48.699897Z",
-      "last_seen": "2026-11-29T18:32:48.699897Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ]
+  "bugs": []
 }
