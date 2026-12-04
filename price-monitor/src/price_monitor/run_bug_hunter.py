@@ -9,6 +9,9 @@ from pathlib import Path
 from .bug_rules import score_product
 from .fast_market_scan import revalidate_candidate, scan_markets
 from .product_sensors import build_sensor_feed
+from .run import category_for
+from .sensor_verification import link_kind, verify_signal
+from .signal_history import canonical_url, timestamp
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -31,16 +34,21 @@ def save_json(path: Path, payload) -> None:
 
 
 def _key(row: dict) -> str:
-    url = str(row.get("url") or "").split("?")[0]
+    if row.get("offer_key"):
+        return row["offer_key"]
+    url = canonical_url(row.get("url") or "")
     if url:
         return f"url:{url}"
     title = re.sub(r"\W+", " ", str(row.get("title") or "").lower()).strip()
     return f"title:{row.get('source')}:{title[:160]}"
 
 
-def _from_current(current: dict) -> list[dict]:
+def _from_current(current: dict, now: datetime) -> list[dict]:
     rows: list[dict] = []
     for product in current.get("products", []):
+        stamp = timestamp(product.get("collected_at") or current.get("generated_at"))
+        if not stamp or now - stamp > timedelta(hours=4):
+            continue
         score = score_product(
             title=str(product.get("title") or ""),
             price=float(product.get("price") or 0),
@@ -65,39 +73,48 @@ def _from_current(current: dict) -> list[dict]:
             "trusted": True,
             "revalidated": bool(product.get("strict_highlight")),
             "collector": "radar-historico",
-            "collected_at": product.get("collected_at"),
+            "collected_at": stamp.isoformat(),
             **score,
         })
     return rows
 
 
-def _from_sensors(sensor_feed: dict) -> list[dict]:
+def _from_sensors(sensor_feed: dict, now: datetime) -> list[dict]:
     rows: list[dict] = []
     for signal in sensor_feed.get("signals", []):
         if signal.get("kind") != "product" or not signal.get("price"):
             continue
+        stamp = timestamp(signal.get("published_at"))
+        if not stamp or now - stamp > timedelta(hours=4):
+            continue
         score = score_product(
             title=str(signal.get("title") or ""),
             price=float(signal.get("price") or 0),
+            original_price=signal.get("original_price"),
             source=str(signal.get("store_hint") or signal.get("source") or ""),
             external_bug_signal=bool(signal.get("external_bug")),
         )
-        if not signal.get("external_bug") and int(score.get("bug_score", 0)) < 70:
+        if int(score.get("bug_score", 0)) < 60:
             continue
         rows.append({
             "source": signal.get("store_hint") or "Sensor externo",
             "store_name": signal.get("store_hint") or "Sensor externo",
             "title": signal.get("title"),
             "price": signal.get("price"),
+            "original_price": signal.get("original_price"),
+            "previous_price": signal.get("previous_price"),
+            "price_changed_at": signal.get("price_changed_at"),
+            "offer_key": signal["offer_key"],
             "url": signal.get("url"),
             "post_url": signal.get("post_url"),
             "coupon": signal.get("coupon"),
             "category": score.get("category"),
-            "available": True,
+            "available": None,
             "trusted": False,
             "revalidated": False,
-            "collector": "sensor-La-Promotion",
-            "external_source": "La Promotion",
+            "collector": "sensor-externo",
+            "external_source": signal["source"],
+            "origins": signal["origins"],
             "external_bug": bool(signal.get("external_bug")),
             "published_at": signal.get("published_at"),
             "collected_at": signal.get("collected_at"),
@@ -107,7 +124,7 @@ def _from_sensors(sensor_feed: dict) -> list[dict]:
 
 
 def _cap_unconfirmed(row: dict, note: str = "aguardando rechecagem") -> dict:
-    if row.get("collector") == "fast-market-scan" and not row.get("revalidated") and int(row.get("bug_score", 0)) >= 70:
+    if (row.get("collector") == "fast-market-scan" or row.get("external_source")) and not row.get("revalidated") and int(row.get("bug_score", 0)) >= 70:
         row["bug_score"] = 69
         row["bug_status"] = "🟡 CANDIDATO NÃO CONFIRMADO"
         row["verification_note"] = note
@@ -115,15 +132,19 @@ def _cap_unconfirmed(row: dict, note: str = "aguardando rechecagem") -> dict:
 
 
 def _revalidate(rows: list[dict], limit: int = 10) -> tuple[list[dict], list[str]]:
-    targets = [x for x in rows if x.get("collector") == "fast-market-scan" and int(x.get("bug_score", 0)) >= 70]
-    targets.sort(key=lambda x: (-int(x.get("bug_score", 0)), float(x.get("price") or 999999)))
-    selected = targets[:limit]
+    external = [x for x in rows if x.get("collector") == "sensor-externo" and link_kind(x["url"])]
+    scanner = [x for x in rows if x.get("collector") == "fast-market-scan" and x.get("bug_score", 0) >= 70]
+    rank = lambda row: (-row.get("bug_score", 0), row["price"])
+    external.sort(key=rank)
+    scanner.sort(key=rank)
+    # Reserva parte da rodada para cada coletor e reaproveita as vagas livres.
+    selected = scanner[:limit // 2] + external[:limit - min(len(scanner), limit // 2)]
+    selected += scanner[limit // 2:limit // 2 + limit - len(selected)]
     errors: list[str] = []
-    by_key = {_key(x): x for x in rows}
-    selected_keys = {_key(x) for x in selected}
 
     with ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {pool.submit(revalidate_candidate, dict(row)): row for row in selected}
+        futures = {pool.submit(verify_signal if row.get("external_source") else revalidate_candidate, dict(row)): row
+                   for row in selected}
         for future in as_completed(futures):
             original = futures[future]
             try:
@@ -131,19 +152,16 @@ def _revalidate(rows: list[dict], limit: int = 10) -> tuple[list[dict], list[str
             except Exception as exc:  # noqa: BLE001
                 checked, error = dict(original), f"{type(exc).__name__}: {exc}"
             if error:
-                checked["validation_failed"] = True
                 checked["verification_note"] = error
-                checked["bug_score"] = min(59, int(checked.get("bug_score", 0)))
-                checked["bug_status"] = "DESCARTADO NA RECHECAGEM"
+                if not checked.get("external_source"):
+                    checked.update(validation_failed=True, bug_score=min(59, checked.get("bug_score", 0)),
+                                   bug_status="DESCARTADO NA RECHECAGEM")
                 errors.append(f"{original.get('source')} · {original.get('title')}: {error}")
-            by_key[_key(original)] = checked
+            original.update(checked)
 
-    # Um preço de card pode ser parcela, cupom ou acessório. Sem PDP confirmado,
-    # o scanner próprio fica como candidato e nunca ocupa a aba principal 70+.
-    for key, row in by_key.items():
-        if key not in selected_keys:
-            _cap_unconfirmed(row)
-    return list(by_key.values()), errors
+    for row in rows:
+        _cap_unconfirmed(row, row.get("verification_note") or "Aguardando confirmação na loja")
+    return rows, errors
 
 
 def _rescore_state_row(row: dict) -> dict:
@@ -182,6 +200,21 @@ def _best_rows(rows: list[dict]) -> list[dict]:
     return out
 
 
+def enrich_signals(feed: dict, current: dict, checked: list[dict], now: datetime) -> None:
+    catalog = {(canonical_url(p.get("url") or ""), p.get("price")): p for p in current.get("products", [])}
+    reviewed = {r["offer_key"]: r for r in checked if r.get("collector") == "sensor-externo"}
+    for signal in feed["signals"]:
+        verification = reviewed.get(signal["offer_key"], {})
+        url = verification.get("verified_url") or signal["url"]
+        product = catalog.get((canonical_url(url), signal["price"]), {})
+        stamp = timestamp(product.get("collected_at") or current.get("generated_at"))
+        recent = stamp is not None and now - timedelta(hours=4) <= stamp <= now
+        signal["radar_url"] = product.get("url")
+        signal["revalidated"] = bool(verification.get("revalidated") or (recent and product.get("strict_highlight")))
+        signal["verified_url"] = url if signal["revalidated"] else None
+        signal["category"] = product.get("category") or category_for(signal["title"])
+
+
 def main() -> int:
     now = datetime.now(timezone.utc)
     now_iso = now.isoformat().replace("+00:00", "Z")
@@ -192,28 +225,39 @@ def main() -> int:
     state.setdefault("items", {})
     # Reaplica as regras atuais ao estado para que uma correção de falso positivo
     # surta efeito imediatamente, sem aguardar as quatro horas de expiração.
-    for key, stored in list(state["items"].items()):
+    stored_items = list(state["items"].values())
+    state["items"] = {}
+    for stored in stored_items:
+        if stored.get("collector") == "sensor-La-Promotion":
+            continue  # Recriado com o preço corrigido do feed original.
         rescored = _rescore_state_row(stored)
-        if rescored.get("validation_failed") or int(rescored.get("bug_score", 0)) < 60:
-            state["items"].pop(key, None)
-        else:
-            state["items"][key] = rescored
+        if not rescored.get("validation_failed") and int(rescored.get("bug_score", 0)) >= 60:
+            rescored["fresh"] = False
+            state["items"][_key(rescored)] = rescored
 
-    sensor_feed = build_sensor_feed()
-    save_json(SENSOR_OUTPUT, sensor_feed)
-
+    sensor_feed = build_sensor_feed(load_json(SENSOR_OUTPUT, {}), now=now)
     scan_rows, source_health = scan_markets(slot)
-    combined = [*_from_current(current), *scan_rows, *_from_sensors(sensor_feed)]
+    combined = [*_from_current(current, now), *scan_rows, *_from_sensors(sensor_feed, now)]
     combined, validation_errors = _revalidate(combined)
+    enrich_signals(sensor_feed, current, combined, now)
+    save_json(SENSOR_OUTPUT, sensor_feed)
     current_best = _best_rows(combined)
+    for row in combined:
+        if row.get("validation_failed"):
+            state["items"].pop(_key(row), None)
 
     for row in current_best:
         key = _key(row)
         previous = state["items"].get(key)
         row["first_seen"] = previous.get("first_seen") if previous else now_iso
-        row["last_seen"] = now_iso
+        row["last_seen"] = row.get("published_at") or row.get("collected_at") or now_iso
         row["sightings"] = int(previous.get("sightings", 0)) + 1 if previous else 1
-        row["fresh"] = previous is None
+        dropped = previous is not None and row["price"] < previous["price"]
+        row["fresh"] = previous is None or dropped
+        if dropped:
+            row.update(previous_price=previous["price"], price_changed_at=now_iso)
+        elif previous and previous["price"] == row["price"] and previous.get("previous_price"):
+            row.update(previous_price=previous["previous_price"], price_changed_at=previous.get("price_changed_at"))
         state["items"][key] = row
 
     cutoff = now - timedelta(hours=4)
@@ -228,7 +272,7 @@ def main() -> int:
 
     active = _best_rows(list(state["items"].values()))[:180]
     confirmed = [x for x in active if x.get("revalidated") and int(x.get("bug_score", 0)) >= 70]
-    sensor_bugs = [x for x in active if x.get("external_source") == "La Promotion"]
+    sensor_bugs = [x for x in active if x.get("external_source")]
 
     state["run_counter"] = int(state.get("run_counter", 0)) + 1
     state["last_run"] = now_iso
