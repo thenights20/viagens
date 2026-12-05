@@ -1,14 +1,14 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-05T02:02:47.231901+00:00",
+  "generated_at": "2026-12-05T10:58:33.709977+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 1,
-  "observed_count": 227,
-  "product_count": 226,
-  "tracked_count": 59,
+  "active_count": 3,
+  "observed_count": 226,
+  "product_count": 222,
+  "tracked_count": 55,
   "configured_source_count": 15,
   "responding_source_count": 8,
   "source_health": {
@@ -22,15 +22,15 @@
       "message": "API 403: autenticação Mercado Livre não configurada",
       "items": 0
     },
-    "Fast Shop": {
-      "ok": true,
-      "message": "vendedor oficial confirmado no produto",
-      "items": 7
-    },
     "Amazon Brasil": {
       "ok": false,
       "message": "nenhum item do vendedor oficial",
       "items": 0
+    },
+    "Fast Shop": {
+      "ok": true,
+      "message": "vendedor oficial confirmado no produto",
+      "items": 7
     },
     "Magalu": {
       "ok": false,
@@ -55,7 +55,12 @@
     "Nagem": {
       "ok": true,
       "message": "varejista direto",
-      "items": 35
+      "items": 37
+    },
+    "Casas Bahia": {
+      "ok": false,
+      "message": "nenhum candidato oficial",
+      "items": 0
     },
     "Pichau": {
       "ok": false,
@@ -65,22 +70,17 @@
     "Dufrio": {
       "ok": true,
       "message": "varejista direto",
-      "items": 68
-    },
-    "Casas Bahia": {
-      "ok": false,
-      "message": "nenhum candidato oficial",
-      "items": 0
-    },
-    "TerabyteShop": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 19
+      "items": 49
     },
     "Loja TCL": {
       "ok": true,
       "message": "varejista direto",
       "items": 23
+    },
+    "TerabyteShop": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 35
     },
     "KaBuM!": {
       "ok": false,
@@ -120,7 +120,6 @@
       "Eletrodomésticos",
       "Notebooks",
       "Outros",
-      "Placas de vídeo",
       "Processadores",
       "Smartphones",
       "TVs",
@@ -481,6 +480,44 @@
   ],
   "products": [
     {
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1499.99,
+      "original_price": 1933.9,
+      "reference_price": 3176.46,
+      "reference_kind": "histórico observado",
+      "reference_samples": 112,
+      "difference_pct": 52.8,
+      "savings": 1676.47,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-05T10:56:07.733920+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 14600KF, 3.5 GHz (5.3GHz Turbo), 14ª Geração, 14-Cores 20-Threads, LGA 1700, BX8071514600KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1199.99,
+      "original_price": 2278.9,
+      "reference_price": 2278.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 47.3,
+      "savings": 1078.91,
+      "url": "https://www.terabyteshop.com.br/produto/26273/processador-intel-core-i5-14600kf-35-ghz-53ghz-turbo-14-geracao-14-cores-20-threads-lga-1700-bx8071514600kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-05T10:56:07.813902+00:00"
+    },
+    {
       "title": "Mais Vendido",
       "source": "Loja TCL",
       "store_name": "Loja TCL",
@@ -497,7 +534,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": true,
-      "collected_at": "2026-12-05T02:00:48.931089+00:00"
+      "collected_at": "2026-12-05T10:56:11.730047+00:00"
     },
     {
       "title": "Controle Joypad Xbox Series X/S Wireles...",
@@ -519,133 +556,49 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.990168+00:00"
+      "collected_at": "2026-12-05T10:55:36.864369+00:00"
     },
     {
-      "title": "Placa de Vídeo Gigabyte AMD Radeon RX 9070 XT Gaming OC ICE, 16GB, GDDR6, FSR, Ray Tracing, GV-R907XGAMINGOCICE-16GD",
+      "title": "Processador AMD Ryzen 9 7900X 4.7GHz (5.6GHz Turbo), 12-Cores 24-Threads, AM5, Sem Cooler, 100-100000589WOF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 6899.99,
-      "original_price": 11071.47,
-      "reference_price": 11071.47,
+      "price": 2129.99,
+      "original_price": 4294.04,
+      "reference_price": 4294.04,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 37.7,
-      "savings": 4171.48,
-      "url": "https://www.terabyteshop.com.br/produto/40805/placa-de-video-gigabyte-amd-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-fsr-ray-tracing-gv-r907xgamingocice-16gd",
-      "category": "Placas de vídeo",
+      "difference_pct": 50.4,
+      "savings": 2164.05,
+      "url": "https://www.terabyteshop.com.br/produto/22266/processador-amd-ryzen-9-7900x-47ghz-56ghz-turbo-12-cores-24-threads-am5-100-100000589wof",
+      "category": "Processadores",
       "tracked": true,
       "watch_terms": [
-        "Radeon RX 9070 XT"
+        "Ryzen 9 7900X"
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.197086+00:00"
+      "collected_at": "2026-12-05T10:56:07.494697+00:00"
     },
     {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Gaming OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070GAMING OC-12GD",
+      "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001084WOF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 6999.99,
-      "original_price": 11098.15,
-      "reference_price": 11098.15,
+      "price": 2999.99,
+      "original_price": 4869.57,
+      "reference_price": 4869.57,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 36.9,
-      "savings": 4098.16,
-      "url": "https://www.terabyteshop.com.br/produto/34884/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss-ray-tracing-gv-n5070gaming-oc-12gd",
-      "category": "Placas de vídeo",
+      "difference_pct": 38.4,
+      "savings": 1869.58,
+      "url": "https://www.terabyteshop.com.br/produto/32518/processador-amd-ryzen-7-9800x3d-47ghz-52ghz-turbo-8-cores-16-threads-am5-sem-cooler-100-1000001084wof",
+      "category": "Processadores",
       "tracked": true,
       "watch_terms": [
-        "GeForce RTX 5070 12GB"
+        "Ryzen 7 9800X3D"
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.381930+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 AERO OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070AERO OC-12GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 6999.99,
-      "original_price": 11098.15,
-      "reference_price": 11098.15,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 36.9,
-      "savings": 4098.16,
-      "url": "https://www.terabyteshop.com.br/produto/34882/placa-de-video-gigabyte-nvidia-geforce-rtx-5070-aero-oc-12gb-gddr7-dlss-ray-tracing-gv-n5070aero-oc-12gd",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5070 12GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.608917+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 OC, 8GB, GDDR7, DLSS, Ray Tracing, DUAL-RTX5060-O8G",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 3549.99,
-      "original_price": 5550.0,
-      "reference_price": 5550.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 36.0,
-      "savings": 2000.01,
-      "url": "https://www.terabyteshop.com.br/produto/36243/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-oc-8gb-gddr7-dlss-ray-tracing-dual-rtx5060-o8g",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:42.064598+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5070 Gaming, 12GB-V, GDDR7, DLSS, Ray Tracing",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 6595.99,
-      "original_price": 10173.15,
-      "reference_price": 10173.15,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 35.2,
-      "savings": 3577.16,
-      "url": "https://www.terabyteshop.com.br/produto/44309/placa-de-video-colorful-nvidia-geforce-rtx-5070-gaming-12gb-v-gddr7-dlss-ray-tracing",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5070 12GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:42.026904+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 5070 Solid OC, 12GB, GDDR7, 192-Bits, DLSS, Ray Tracing, Preta, ZT-B50700J-10A",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 7106.99,
-      "original_price": 10776.55,
-      "reference_price": 10776.55,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 34.1,
-      "savings": 3669.56,
-      "url": "https://www.terabyteshop.com.br/produto/44970/placa-de-video-zotac-gaming-nvidia-geforce-rtx-5070-solid-oc-12gb-gddr7-192-bits-dlss-ray-tracing-preta-zt-b50700j-10a",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5070 12GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:42.000912+00:00"
+      "collected_at": "2026-12-05T10:56:07.370653+00:00"
     },
     {
       "title": "Geladeira Electrolux Frost Free Inverter 481L AutoSense e Água e Gelo na Porta Side by Side Inox Look (ES4WS)",
@@ -666,29 +619,45 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:52.419545+00:00"
+      "collected_at": "2026-12-05T10:53:17.249405+00:00"
     },
     {
-      "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5070TI-O16G",
+      "title": "Processador Intel Core i9 12900KF 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900KF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 10299.99,
-      "original_price": 14749.9,
-      "reference_price": 14749.9,
+      "price": 1889.99,
+      "original_price": 5509.99,
+      "reference_price": 5509.99,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 30.2,
-      "savings": 4449.91,
-      "url": "https://www.terabyteshop.com.br/produto/34579/placa-de-video-asus-prime-nvidia-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-dlss-ray-tracing-prime-rtx5070ti-o16g",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 16GB",
-        "GeForce RTX 5070 Ti"
-      ],
+      "difference_pct": 65.7,
+      "savings": 3620.0,
+      "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.460900+00:00"
+      "collected_at": "2026-12-05T10:56:07.612824+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 7 265F Otimizado para IA, 2.4Ghz (5.3Ghz Turbo), Série 2, 20-Cores 20-Threads, LGA 1851, BX80768265F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1639.99,
+      "original_price": 4035.41,
+      "reference_price": 4035.41,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 59.4,
+      "savings": 2395.42,
+      "url": "https://www.terabyteshop.com.br/produto/36287/processador-intel-core-ultra-7-265f-24ghz-53ghz-turbo-serie-2-20-cores-20-threads-lga-1851-bx80768265f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.676563+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -707,7 +676,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.687296+00:00"
+      "collected_at": "2026-12-05T10:55:53.307265+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700K 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler, BX8071512700K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1629.99,
+      "original_price": 3611.27,
+      "reference_price": 3611.27,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 54.9,
+      "savings": 1981.28,
+      "url": "https://www.terabyteshop.com.br/produto/19619/processador-intel-core-i7-12700k-36ghz-50ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.582637+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700KF 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler BX8071512700KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1499.99,
+      "original_price": 3287.64,
+      "reference_price": 3287.64,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 54.4,
+      "savings": 1787.65,
+      "url": "https://www.terabyteshop.com.br/produto/19620/processador-intel-core-i7-12700kf-30ghz-50ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.991872+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 9 285K, Otimizado para IA, 3.7 Ghz (5.7Ghz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3469.99,
+      "original_price": 7366.33,
+      "reference_price": 7366.33,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 52.9,
+      "savings": 3896.34,
+      "url": "https://www.terabyteshop.com.br/produto/32037/processador-intel-core-ultra-9-285k-37-ghz-57ghz-turbo-serie-2-24-cores-24-threads-lga-1851-bx80768285k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.749668+00:00"
     },
     {
       "title": "Caixa de Som LG XBOOM GO XG9S Até 24H d...",
@@ -726,7 +752,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.013683+00:00"
+      "collected_at": "2026-12-05T10:55:35.352124+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 12600KF 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 959.99,
+      "original_price": 1940.19,
+      "reference_price": 1940.19,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 50.5,
+      "savings": 980.2,
+      "url": "https://www.terabyteshop.com.br/produto/19624/processador-intel-core-i5-12600kf-37ghz-49ghz-turbo-12-geracao-10-cores-16-threads-lga-1700-bx8071512600kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.958140+00:00"
     },
     {
       "title": "Refrigerador LG Duplex Top Freezer B392...",
@@ -745,26 +790,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.017764+00:00"
+      "collected_at": "2026-12-05T10:55:36.080387+00:00"
     },
     {
-      "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1599.01,
-      "original_price": 2941.68,
-      "reference_price": 2941.68,
+      "title": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Turbo), 8-Cores 16-Threads, AM4, Sem Cooler, 100-100000926WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1299.99,
+      "original_price": 2554.78,
+      "reference_price": 2554.78,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 45.6,
-      "savings": 1342.67,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-consul-121-litros-cvu18gb-branco-110v-110v.html",
-      "category": "Outros",
+      "difference_pct": 49.1,
+      "savings": 1254.79,
+      "url": "https://www.terabyteshop.com.br/produto/20813/processador-amd-ryzen-7-5700x-34ghz-46ghz-turbo-8-cores-16-threads-am4-sem-cooler-100-100000926wof",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.241609+00:00"
+      "collected_at": "2026-12-05T10:56:07.305213+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 14700, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 3644.9,
+      "reference_price": 3644.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 47.9,
+      "savings": 1744.91,
+      "url": "https://www.terabyteshop.com.br/produto/27110/processador-intel-core-i7-14700-34-ghz-54ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.416941+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 225, Otimizado para IA, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851, BX80768225",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1199.99,
+      "original_price": 2279.99,
+      "reference_price": 2279.99,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 47.4,
+      "savings": 1080.0,
+      "url": "https://www.terabyteshop.com.br/produto/34576/processador-intel-core-ultra-5-225-33-ghz-49ghz-turbo-serie-2-10-cores-10-threads-lga-1851-bx80768225",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.385513+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
@@ -783,7 +866,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.849869+00:00"
+      "collected_at": "2026-12-05T10:55:20.764670+00:00"
     },
     {
       "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
@@ -802,7 +885,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.178278+00:00"
+      "collected_at": "2026-12-05T10:55:21.021048+00:00"
     },
     {
       "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
@@ -821,7 +904,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.672161+00:00"
+      "collected_at": "2026-12-05T10:55:19.641967+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900K, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2699.99,
+      "original_price": 4534.9,
+      "reference_price": 4705.86,
+      "reference_kind": "histórico observado",
+      "reference_samples": 131,
+      "difference_pct": 42.6,
+      "savings": 2005.87,
+      "url": "https://www.terabyteshop.com.br/produto/26259/processador-intel-core-i9-14900k-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.448193+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
@@ -840,7 +942,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.834398+00:00"
+      "collected_at": "2026-12-05T10:55:19.841917+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
@@ -859,7 +961,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.322008+00:00"
+      "collected_at": "2026-12-05T10:55:20.196652+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
@@ -878,7 +980,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.753734+00:00"
+      "collected_at": "2026-12-05T10:55:19.796185+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
@@ -897,7 +999,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.390052+00:00"
+      "collected_at": "2026-12-05T10:55:20.253208+00:00"
     },
     {
       "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
@@ -916,7 +1018,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.289535+00:00"
+      "collected_at": "2026-12-05T10:55:21.135376+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
@@ -935,7 +1037,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.069139+00:00"
+      "collected_at": "2026-12-05T10:55:20.017911+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -945,7 +1047,7 @@
       "original_price": 5569.2,
       "reference_price": 7699.0,
       "reference_kind": "histórico observado",
-      "reference_samples": 148,
+      "reference_samples": 149,
       "difference_pct": 41.6,
       "savings": 3199.99,
       "url": "https://www.dufrio.com.br/expositor-refrigerado-de-bebidas-gelopar-410-litros-gptu-40-preto-220v.html",
@@ -954,7 +1056,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.852407+00:00"
+      "collected_at": "2026-12-05T10:55:53.502598+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -973,7 +1075,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.974575+00:00"
+      "collected_at": "2026-12-05T10:55:19.959395+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -992,7 +1094,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.246840+00:00"
+      "collected_at": "2026-12-05T10:55:20.130203+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 250K Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1379.99,
+      "original_price": 2322.9,
+      "reference_price": 2322.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.6,
+      "savings": 942.91,
+      "url": "https://www.terabyteshop.com.br/produto/40733/processador-intel-core-ultra-5-250k-plus-otimizado-para-ia-53ghz-turbo-18-cores-18-threads-lga-1851-bx80768250k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.433024+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1011,7 +1132,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.195312+00:00"
+      "collected_at": "2026-12-05T10:55:04.354790+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1030,26 +1151,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.303039+00:00"
-    },
-    {
-      "title": "Placa de Vídeo VINIK NVIDIA GeForce GTX 1060, 6GB, GDDR5, 192 Bits, GPUVK10606GB2FV02",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 1049.99,
-      "original_price": 1764.99,
-      "reference_price": 1764.99,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 40.5,
-      "savings": 715.0,
-      "url": "https://www.terabyteshop.com.br/produto/44148/placa-de-video-vinik-nvidia-geforce-gtx-1060-6gb-gddr5-192-bits-gpuvk10606gb2fv02",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.441611+00:00"
+      "collected_at": "2026-12-05T10:55:04.481740+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
@@ -1068,7 +1170,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.755582+00:00"
+      "collected_at": "2026-12-05T10:55:20.678383+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900F, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3599.99,
+      "original_price": 6030.76,
+      "reference_price": 6030.76,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.3,
+      "savings": 2430.77,
+      "url": "https://www.terabyteshop.com.br/produto/27114/processador-intel-core-i9-14900f-36-ghz-58ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.798377+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
@@ -1087,7 +1208,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.586757+00:00"
+      "collected_at": "2026-12-05T10:55:20.408428+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1106,7 +1227,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.867235+00:00"
+      "collected_at": "2026-12-05T10:56:11.658917+00:00"
     },
     {
       "title": "Refrigerador Electrolux de 02 Portas Frost Free com 492 Litros AutoSense Efficient Inverse Preto - IB7BT",
@@ -1125,7 +1246,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:52.680376+00:00"
+      "collected_at": "2026-12-05T10:53:17.470043+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1144,7 +1265,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.887550+00:00"
+      "collected_at": "2026-12-05T10:56:11.684508+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600X 4.7GHz (5.3GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100000593WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1399.99,
+      "original_price": 1491.9,
+      "reference_price": 2305.44,
+      "reference_kind": "histórico observado",
+      "reference_samples": 127,
+      "difference_pct": 39.3,
+      "savings": 905.45,
+      "url": "https://www.terabyteshop.com.br/produto/22262/processador-amd-ryzen-5-7600x-47ghz-53ghz-turbo-6-cores-12-threads-am5-100-100000593wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.463052+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900KF, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3399.99,
+      "original_price": 5600.86,
+      "reference_price": 5600.86,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 39.3,
+      "savings": 2200.87,
+      "url": "https://www.terabyteshop.com.br/produto/26262/processador-intel-core-i9-14900kf-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.870540+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700F 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1999.99,
+      "original_price": 3282.01,
+      "reference_price": 3282.01,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 39.1,
+      "savings": 1282.02,
+      "url": "https://www.terabyteshop.com.br/produto/20216/processador-intel-core-i7-12700f-21ghz-49ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.597474+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -1154,7 +1332,7 @@
       "original_price": 6171.0,
       "reference_price": 7699.0,
       "reference_kind": "histórico observado",
-      "reference_samples": 148,
+      "reference_samples": 149,
       "difference_pct": 39.0,
       "savings": 3000.0,
       "url": "https://www.dufrio.com.br/expositor-refrigerado-de-bebidas-gelopar-410-litros-gptu-40-branco-220v-220v.html",
@@ -1163,7 +1341,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.799151+00:00"
+      "collected_at": "2026-12-05T10:55:53.467386+00:00"
     },
     {
       "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
@@ -1182,26 +1360,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.027260+00:00"
+      "collected_at": "2026-12-05T10:55:20.920032+00:00"
     },
     {
-      "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 Infinity 3 OC, 16GB, GDDR7, DLSS, Ray Tracing, NE75080U19T2-GB2035S",
+      "title": "Processador Intel Core i7 14700KF, 3.4 GHz (5.6GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700KF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 12599.99,
-      "original_price": 20348.15,
-      "reference_price": 20348.15,
+      "price": 2599.99,
+      "original_price": 4207.18,
+      "reference_price": 4207.18,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 38.1,
-      "savings": 7748.16,
-      "url": "https://www.terabyteshop.com.br/produto/42396/placa-de-video-palit-nvidia-geforce-rtx-5080-infinity-3-oc-16gb-gddr7-dlss-ray-tracing-ne75080u19t2-gb2035s",
-      "category": "Placas de vídeo",
+      "difference_pct": 38.2,
+      "savings": 1607.19,
+      "url": "https://www.terabyteshop.com.br/produto/26269/processador-intel-core-i7-14700kf-34-ghz-56ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700kf",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.942035+00:00"
+      "collected_at": "2026-12-05T10:56:07.845710+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 8400F, 4.2GHz (4.7GHz Turbo), 6-Cores 12-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100001591BOX",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 999.99,
+      "original_price": 1605.06,
+      "reference_price": 1605.06,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.7,
+      "savings": 605.07,
+      "url": "https://www.terabyteshop.com.br/produto/28768/processador-amd-ryzen-5-8400f-42ghz-47ghz-turbo-6-cores-12-threads-am5-com-cooler-amd-wraith-stealth-100-100001591box",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.510494+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 12600K 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1499.99,
+      "original_price": 2386.81,
+      "reference_price": 2386.81,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.2,
+      "savings": 886.82,
+      "url": "https://www.terabyteshop.com.br/produto/19622/processador-intel-core-i5-12600k-37ghz-49ghz-turbo-12-geracao-10-cores-16-threads-lga-1700-bx8071512600k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.975644+00:00"
     },
     {
       "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
@@ -1220,7 +1436,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.894610+00:00"
+      "collected_at": "2026-12-05T10:55:20.805052+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
@@ -1239,45 +1455,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:24.947288+00:00"
+      "collected_at": "2026-12-05T10:55:04.155215+00:00"
     },
     {
-      "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 GamingPro OC V1, 16GB, GDDR7, DLSS, Ray Tracing, NE75080S19T2-GB2031Y",
+      "title": "Processador Intel Core i9 12900K 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900K",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 13149.99,
-      "original_price": 20604.75,
-      "reference_price": 20604.75,
+      "price": 1989.99,
+      "original_price": 3119.9,
+      "reference_price": 3119.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 36.2,
-      "savings": 7454.76,
-      "url": "https://www.terabyteshop.com.br/produto/41158/placa-de-video-palit-nvidia-geforce-rtx-5080-gamingpro-oc-v1-16gb-gddr7-dlss-ray-tracing-ne75080s19t2-gb2031y",
-      "category": "Placas de vídeo",
+      "savings": 1129.91,
+      "url": "https://www.terabyteshop.com.br/produto/19613/processador-intel-core-i9-12900k-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900k",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.968180+00:00"
-    },
-    {
-      "title": "Placa de Vídeo PCYES NVIDIA GeForce RTX 2060 Dual, 6GB, GDDR6, DLSS, Ray Tracing, PA2060RTX6GDF",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 1699.99,
-      "original_price": 2660.23,
-      "reference_price": 2660.23,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 36.1,
-      "savings": 960.24,
-      "url": "https://www.terabyteshop.com.br/produto/28710/placa-de-video-pcyes-nvidia-geforce-rtx-2060-dual-6gb-gddr6-dlss-ray-tracing-pa2060rtx6gdf",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.299314+00:00"
+      "collected_at": "2026-12-05T10:56:08.009090+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A37 5G Androi...",
@@ -1296,7 +1493,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.122861+00:00"
+      "collected_at": "2026-12-05T10:55:36.159295+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1315,7 +1512,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.912963+00:00"
+      "collected_at": "2026-12-05T10:56:11.709759+00:00"
     },
     {
       "title": "iPhone 16 Apple 6,1\" 256GB Câmera Dupla",
@@ -1334,7 +1531,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.996323+00:00"
+      "collected_at": "2026-12-05T10:55:05.261253+00:00"
     },
     {
       "title": "62627-354240",
@@ -1353,26 +1550,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.114177+00:00"
+      "collected_at": "2026-12-05T10:55:26.319075+00:00"
     },
     {
-      "title": "Placa de Vídeo PCYES NVIDIA GeForce GTX 1660 Super, 6GB, GDDR6, 192-Bits, PVX1660S62F",
+      "title": "Processador Intel Core Ultra 5 250KF Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250KF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 1499.99,
-      "original_price": 2323.91,
-      "reference_price": 2323.91,
+      "price": 1299.99,
+      "original_price": 2013.9,
+      "reference_price": 2013.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 35.5,
-      "savings": 823.92,
-      "url": "https://www.terabyteshop.com.br/produto/43339/placa-de-video-pcyes-nvidia-geforce-gtx-1660-super-6gb-gddr6-192-bits-pvx1660s62f",
-      "category": "Placas de vídeo",
+      "difference_pct": 35.4,
+      "savings": 713.91,
+      "url": "https://www.terabyteshop.com.br/produto/40734/processador-intel-core-ultra-5-250kf-plus-otimizado-para-ia-53ghz-turbo-18-cores-18-threads-lga-1851-bx80768250kf",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.176868+00:00"
+      "collected_at": "2026-12-05T10:56:07.644397+00:00"
     },
     {
       "title": "Módulo de Memória Adata para Notebook DDR4 3200MHZ 16GB",
@@ -1391,7 +1588,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:09.509347+00:00"
+      "collected_at": "2026-12-05T10:55:47.099114+00:00"
     },
     {
       "title": "62360-353906",
@@ -1410,7 +1607,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.139550+00:00"
+      "collected_at": "2026-12-05T10:55:26.369346+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1429,7 +1626,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.781240+00:00"
+      "collected_at": "2026-12-05T10:55:53.342097+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1448,7 +1645,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.753157+00:00"
+      "collected_at": "2026-12-05T10:55:53.427882+00:00"
     },
     {
       "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
@@ -1467,7 +1664,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.718958+00:00"
+      "collected_at": "2026-12-05T10:55:20.629887+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 14400F, 3.5 GHz (4.7GHz Turbo), 14ª Geração, 10-Cores 16-Threads, LGA 1700, BX8071514400F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1099.99,
+      "original_price": 1653.86,
+      "reference_price": 1653.86,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 33.5,
+      "savings": 553.87,
+      "url": "https://www.terabyteshop.com.br/produto/27612/processador-intel-core-i5-14400f-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.765726+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
@@ -1486,7 +1702,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.960233+00:00"
+      "collected_at": "2026-12-05T10:55:20.859938+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
@@ -1505,7 +1721,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.365047+00:00"
+      "collected_at": "2026-12-05T10:55:04.566472+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A57 5G Androi...",
@@ -1524,26 +1740,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.146941+00:00"
-    },
-    {
-      "title": "Refrigerador Side by Side Electrolux 2 Portas Frost Free 624 Litros AutoSense Inox Look - ES60S",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 7699.0,
-      "original_price": 11389.0,
-      "reference_price": 11389.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 32.4,
-      "savings": 3690.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-electrolux-2-portas-frost-free-624-litros-autosense-inox-look---es60s-exes60s_prd-197769/p",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:52.818124+00:00"
+      "collected_at": "2026-12-05T10:55:36.176128+00:00"
     },
     {
       "title": "62343-353899",
@@ -1562,7 +1759,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.083487+00:00"
+      "collected_at": "2026-12-05T10:55:26.255821+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -1581,7 +1778,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:49.976806+00:00"
+      "collected_at": "2026-12-05T10:55:26.082748+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1600,7 +1797,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.050501+00:00"
+      "collected_at": "2026-12-05T10:55:18.986830+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1619,7 +1816,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.180730+00:00"
+      "collected_at": "2026-12-05T10:55:19.062913+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1638,45 +1835,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.205171+00:00"
+      "collected_at": "2026-12-05T10:55:19.100062+00:00"
     },
     {
-      "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1699.01,
-      "original_price": 2471.46,
-      "reference_price": 2471.46,
+      "title": "Processador Intel Core Ultra 9 285, Otimizado para IA, 2.5GHz (5.6GHz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3039.99,
+      "original_price": 4457.9,
+      "reference_price": 4457.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 31.3,
-      "savings": 772.45,
-      "url": "https://www.dufrio.com.br/freezer-vertical-consul-159-litros-cvu18mb-branco-110v-110v.html",
-      "category": "Outros",
+      "difference_pct": 31.8,
+      "savings": 1417.91,
+      "url": "https://www.terabyteshop.com.br/produto/34720/processador-intel-core-ultra-9-285-25ghz-56ghz-turbo-serie-2-24-cores-24-threads-lga-1851-bx80768285",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.289883+00:00"
-    },
-    {
-      "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1699.01,
-      "original_price": 2471.46,
-      "reference_price": 2471.46,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 31.3,
-      "savings": 772.45,
-      "url": "https://www.dufrio.com.br/freezer-vertical-consul-159-litros-cvu18mb-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.322059+00:00"
+      "collected_at": "2026-12-05T10:56:07.692019+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -1695,7 +1873,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.413424+00:00"
+      "collected_at": "2026-12-05T10:55:41.576838+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1714,7 +1892,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.921746+00:00"
+      "collected_at": "2026-12-05T10:55:19.914570+00:00"
     },
     {
       "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
@@ -1733,7 +1911,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.878685+00:00"
+      "collected_at": "2026-12-05T10:55:19.879062+00:00"
     },
     {
       "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
@@ -1752,7 +1930,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.402508+00:00"
+      "collected_at": "2026-12-05T10:55:21.166420+00:00"
     },
     {
       "title": "Refrigerador Electrolux Inverter Duplex...",
@@ -1771,28 +1949,48 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.762856+00:00"
+      "collected_at": "2026-12-05T10:55:35.928658+00:00"
     },
     {
-      "title": "Placa de Vídeo INNO3D NVIDIA GeForce RTX 5060 TWIN X2, 8GB, GDDR7, DLSS, Ray Tracing, N50602-08D7-195071N",
+      "title": "Processador Intel Core i5 14400, 3.5 GHz (4.7GHz Turbo), 14ª Geração, 10-Cores 16-Threads, LGA 1700, BX8071514400",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 3499.99,
-      "original_price": 4999.35,
-      "reference_price": 4999.35,
+      "price": 1379.99,
+      "original_price": 1976.61,
+      "reference_price": 1976.61,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 30.2,
+      "savings": 596.62,
+      "url": "https://www.terabyteshop.com.br/produto/27611/processador-intel-core-i5-14400-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.478724+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Connect Wi-Fi Frio AS-12TW2RLD - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1999.0,
+      "original_price": 2854.98,
+      "reference_price": 2854.98,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 30.0,
-      "savings": 1499.36,
-      "url": "https://www.terabyteshop.com.br/produto/35805/placa-de-video-inno3d-nvidia-geforce-rtx-5060-twin-x2-8gb-gddr7-dlss-ray-tracing-n50602-08d7-195071n",
-      "category": "Placas de vídeo",
+      "savings": 855.98,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-connect-wi-fi-frio-as-12tw2rld-220v.html",
+      "category": "Climatização",
       "tracked": true,
       "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB"
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.218106+00:00"
+      "collected_at": "2026-12-05T10:55:53.225201+00:00"
     },
     {
       "title": "Caixa de Som JBL Boombox 4 Até 210W Blu...",
@@ -1814,29 +2012,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.047181+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC ICE, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEOC ICE-8GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 4199.99,
-      "original_price": 5876.3,
-      "reference_price": 5876.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 28.5,
-      "savings": 1676.31,
-      "url": "https://www.terabyteshop.com.br/produto/40809/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-ti-eagle-oc-ice-8gb-gddr7-dlss-ray-tracing-gv-n506teagleoc-ice-8gd",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.320261+00:00"
+      "collected_at": "2026-12-05T10:55:35.375701+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -1858,7 +2034,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.158822+00:00"
+      "collected_at": "2026-12-05T10:55:52.184279+00:00"
     },
     {
       "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
@@ -1879,29 +2055,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:38.040988+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Windforce Max OC, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TWF2MAX OC-8GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 4199.99,
-      "original_price": 5760.86,
-      "reference_price": 5760.86,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.1,
-      "savings": 1560.87,
-      "url": "https://www.terabyteshop.com.br/produto/40978/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-dlss-ray-tracing-gv-n506twf2max-oc-8gd",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.490157+00:00"
+      "collected_at": "2026-12-05T10:53:03.928072+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Voice +IA Frio S3NQ09AA31F.EB2GAM1 - 220V",
@@ -1923,7 +2077,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.993476+00:00"
+      "collected_at": "2026-12-05T10:55:53.046870+00:00"
     },
     {
       "title": "Smart TV Samsung 55\" Mini LED 4K M75H 2...",
@@ -1944,7 +2098,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.342881+00:00"
+      "collected_at": "2026-12-05T10:55:34.940737+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus Frio AS-09TW2RLRCK00E - 220V",
@@ -1966,7 +2120,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.350939+00:00"
+      "collected_at": "2026-12-05T10:55:52.436649+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -1988,7 +2142,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.753353+00:00"
+      "collected_at": "2026-12-05T10:55:51.997046+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs TCL T-Pro 2.0 Frio TAC-09CTG2-INV - 220V",
@@ -2010,29 +2164,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.229766+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1859.01,
-      "original_price": 2424.54,
-      "reference_price": 2424.54,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.3,
-      "savings": 565.53,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-eco-plus-ii-frio-as-12tw2rurck00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.554742+00:00"
+      "collected_at": "2026-12-05T10:55:52.256824+00:00"
     },
     {
       "title": "Smart TV Semp 65 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 280 Nits 65S62R",
@@ -2054,7 +2186,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.394306+00:00"
+      "collected_at": "2026-12-05T10:56:11.154962+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
@@ -2076,7 +2208,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.580210+00:00"
+      "collected_at": "2026-12-05T10:55:51.964230+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
@@ -2098,7 +2230,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.197245+00:00"
+      "collected_at": "2026-12-05T10:55:52.358622+00:00"
     },
     {
       "title": "Smart TV TCL 65 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 65Q7DPRO",
@@ -2119,7 +2251,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.377313+00:00"
+      "collected_at": "2026-12-05T10:56:11.135696+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 22000 BTUs Midea AI Airvolution Frio 42EFVCB22M5 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 3899.0,
+      "original_price": 5032.68,
+      "reference_price": 5032.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 22.5,
+      "savings": 1133.68,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-midea-ai-airvolution-frio-42efvcb22m5-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:59.497203+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2141,7 +2295,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.316279+00:00"
+      "collected_at": "2026-12-05T10:55:52.216865+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -2163,29 +2317,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.712758+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2089.0,
-      "original_price": 2677.5,
-      "reference_price": 2677.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 22.0,
-      "savings": 588.5,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-midea-air-volution-lite-frio-42ebvcb12m5-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.866252+00:00"
+      "collected_at": "2026-12-05T10:55:52.740780+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
@@ -2207,7 +2339,51 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:21.992349+00:00"
+      "collected_at": "2026-12-05T10:55:59.389481+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Kyn Top Frio KNICST12F-02 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1799.01,
+      "original_price": 2298.06,
+      "reference_price": 2298.06,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.7,
+      "savings": 499.05,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-agrato-kyn-top-frio-knicst12f-02-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:52.139933+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2424.54,
+      "reference_price": 2424.54,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.7,
+      "savings": 525.54,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-eco-plus-ii-frio-as-12tw2rurck00e-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:51.793906+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
@@ -2229,7 +2405,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.122368+00:00"
+      "collected_at": "2026-12-05T10:55:53.191468+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
@@ -2251,7 +2427,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.391135+00:00"
+      "collected_at": "2026-12-05T10:55:52.093997+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -2273,7 +2449,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.526519+00:00"
+      "collected_at": "2026-12-05T10:55:51.770577+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
@@ -2295,29 +2471,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.156445+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 36000 BTUs Hisense Hi-Efficiency Frio AS-36TW2RKZHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5529.0,
-      "original_price": 6993.12,
-      "reference_price": 6993.12,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.9,
-      "savings": 1464.12,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-36000-btus-hisense-hi-efficiency-frio-as-36tw2rkzhb00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.624859+00:00"
+      "collected_at": "2026-12-05T10:55:59.353147+00:00"
     },
     {
       "title": "Ar Condicionado 12000 Btus Split HW Inv...",
@@ -2338,7 +2492,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.950728+00:00"
+      "collected_at": "2026-12-05T10:55:36.029074+00:00"
     },
     {
       "title": "Smart TV LG 55\" 80TSA 4K QNED ThinQ AI...",
@@ -2359,7 +2513,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.786852+00:00"
+      "collected_at": "2026-12-05T10:55:35.159783+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
@@ -2381,7 +2535,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.687847+00:00"
+      "collected_at": "2026-12-05T10:55:51.820768+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 30000 BTUs Hisense Hi-Efficiency Frio AS-30TW2RKZHB00E - 220V",
@@ -2403,7 +2557,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.591431+00:00"
+      "collected_at": "2026-12-05T10:55:52.665477+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -2425,7 +2579,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:28.453009+00:00"
+      "collected_at": "2026-12-05T10:56:04.566856+00:00"
     },
     {
       "title": "Smart TV Samsung 75\" Mini LED 4K M75H 2...",
@@ -2446,7 +2600,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.708626+00:00"
+      "collected_at": "2026-12-05T10:55:35.099459+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Hi-Efficiency Frio AS-18TW2RWPHB00E - 220V",
@@ -2468,7 +2622,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.732200+00:00"
+      "collected_at": "2026-12-05T10:55:52.060101+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs TCL BreezeIN AI Frio TAC-09CTG3-INV-I - 220V",
@@ -2490,7 +2644,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.263466+00:00"
+      "collected_at": "2026-12-05T10:55:54.037780+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2512,7 +2666,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.083641+00:00"
+      "collected_at": "2026-12-05T10:55:53.153145+00:00"
     },
     {
       "title": "Smart TV TCL 85 Polegadas SQD-Mini LED 4K X11L WiFi Bluetooth Google TV HDR10+ Ultra Slim 85X11L",
@@ -2533,7 +2687,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.447205+00:00"
+      "collected_at": "2026-12-05T10:56:11.219268+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATCXB-D6DNA3D - 220V",
@@ -2555,7 +2709,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:22.098140+00:00"
+      "collected_at": "2026-12-05T10:55:52.878910+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
@@ -2577,7 +2731,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.644803+00:00"
+      "collected_at": "2026-12-05T10:55:52.026599+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2599,7 +2753,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.926204+00:00"
+      "collected_at": "2026-12-05T10:55:53.005867+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2621,7 +2775,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.028943+00:00"
+      "collected_at": "2026-12-05T10:55:53.076692+00:00"
     },
     {
       "title": "Smart TV Samsung 98\" Q80C 4K QLED Modo...",
@@ -2642,7 +2796,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.873995+00:00"
+      "collected_at": "2026-12-05T10:55:35.265714+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 9700X, 3.8GHz (5.5GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001404WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 2318.9,
+      "reference_price": 2318.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.1,
+      "savings": 418.91,
+      "url": "https://www.terabyteshop.com.br/produto/30039/processador-amd-ryzen-7-9700x-38ghz-55ghz-turbo-8-cores-16-threads-am5-sem-cooler-100-100001404wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 7 9700X"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.401564+00:00"
     },
     {
       "title": "Smart TV Samsung 65\" Mini LED 4K M75H 2...",
@@ -2664,7 +2839,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.752736+00:00"
+      "collected_at": "2026-12-05T10:55:35.132004+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2686,7 +2861,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.900419+00:00"
+      "collected_at": "2026-12-05T10:55:34.863065+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATBXB-D6DNA3B - 220V",
@@ -2708,7 +2883,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.798087+00:00"
+      "collected_at": "2026-12-05T10:55:52.803169+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 30000 BTUs Springer Midea Xtreme Save Connect Frio 42AGVCC30M5 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 6099.01,
+      "original_price": 7368.48,
+      "reference_price": 7368.48,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.2,
+      "savings": 1269.47,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-30000-btus-springer-midea-xtreme-save-connect-frio-42agvcc30m5-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:59.456909+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
@@ -2730,7 +2927,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.071540+00:00"
+      "collected_at": "2026-12-05T10:55:52.295339+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 22000 BTUs Springer Midea AirVolution Connect Frio 42AFVCI22S5 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 4379.01,
+      "original_price": 5243.82,
+      "reference_price": 5243.82,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 16.5,
+      "savings": 864.81,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-springer-midea-airvolution-connect-frio-42afvci22s5-220v-1.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:59.477239+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -2752,7 +2971,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.429989+00:00"
+      "collected_at": "2026-12-05T10:55:41.595759+00:00"
     },
     {
       "title": "Smart TV TCL 65\" QLED UHD 4K 65T6C Goog...",
@@ -2773,7 +2992,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.540255+00:00"
+      "collected_at": "2026-12-05T10:55:35.007972+00:00"
     },
     {
       "title": "Smart TV TCL 85 Polegadas QLED 4K P7L WiFi Bluetooth Google TV HDR10+ 120 Hz VRR AIPQ 85P7L",
@@ -2783,7 +3002,7 @@
       "original_price": 7249.0,
       "reference_price": 7267.91,
       "reference_kind": "histórico observado",
-      "reference_samples": 63,
+      "reference_samples": 64,
       "difference_pct": 12.4,
       "savings": 903.86,
       "url": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-85p7l-33310/p",
@@ -2794,7 +3013,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.411823+00:00"
+      "collected_at": "2026-12-05T10:56:11.175679+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -2816,7 +3035,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.359652+00:00"
+      "collected_at": "2026-12-05T10:55:05.581847+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy S26 Ultra 5G 6.9″ Snapdragon 256GB 12GB",
@@ -2837,7 +3056,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.852304+00:00"
+      "collected_at": "2026-12-05T10:55:05.116630+00:00"
     },
     {
       "title": "Smart TV TCL 75\" QLED UHD 4K 75T6C Goog...",
@@ -2858,7 +3077,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.911982+00:00"
+      "collected_at": "2026-12-05T10:55:35.296053+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
@@ -2877,7 +3096,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.537260+00:00"
+      "collected_at": "2026-12-05T10:55:20.377822+00:00"
     },
     {
       "title": "62359-353903",
@@ -2896,7 +3115,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.056356+00:00"
+      "collected_at": "2026-12-05T10:55:26.191645+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -2915,7 +3134,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.146369+00:00"
+      "collected_at": "2026-12-05T10:55:20.059941+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -2934,7 +3153,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.844125+00:00"
+      "collected_at": "2026-12-05T10:55:34.828951+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 7900 3.7GHz (5.4GHz Turbo), 12-Cores 24-Threads, AM5, 100-100000590WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2099.99,
+      "original_price": 2932.9,
+      "reference_price": 2932.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 28.4,
+      "savings": 832.91,
+      "url": "https://www.terabyteshop.com.br/produto/41377/processador-amd-ryzen-9-7900-37ghz-54ghz-turbo-12-cores-24-threads-am5-100-100000590wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.628409+00:00"
     },
     {
       "title": "Geladeira Duplex Electrolux 260 Litros DC35A Cycle Defrost Branco - 110V",
@@ -2953,7 +3191,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:16.291359+00:00"
+      "collected_at": "2026-12-05T10:55:54.093805+00:00"
     },
     {
       "title": "62025-177003",
@@ -2972,7 +3210,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.002863+00:00"
+      "collected_at": "2026-12-05T10:55:26.108768+00:00"
     },
     {
       "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
@@ -2991,7 +3229,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:38.068896+00:00"
+      "collected_at": "2026-12-05T10:53:03.975027+00:00"
     },
     {
       "title": "Smart TV 4K TCL Advanced QD-Mini LED 98” Polegadas com Google TV, 144Hz VRR, Controle Preciso de Iluminação e Tela HVA",
@@ -3010,7 +3248,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:37.885601+00:00"
+      "collected_at": "2026-12-05T10:53:03.840335+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
@@ -3029,7 +3267,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:25.253036+00:00"
+      "collected_at": "2026-12-05T10:55:04.416676+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A27 5G Androi...",
@@ -3048,7 +3286,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.166212+00:00"
+      "collected_at": "2026-12-05T10:55:36.191242+00:00"
     },
     {
       "title": "62018-177000",
@@ -3067,26 +3305,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.028854+00:00"
-    },
-    {
-      "title": "Freezer Vertical Multitemperatura Metalfrio 557 Litros VM50AH All Black 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6729.01,
-      "original_price": 9300.36,
-      "reference_price": 9300.36,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.6,
-      "savings": 2571.35,
-      "url": "https://www.dufrio.com.br/freezer-vertical-multitemperatura-metalfrio-557-litros-vm50ah-all-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.894478+00:00"
+      "collected_at": "2026-12-05T10:55:26.147162+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3105,7 +3324,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.601534+00:00"
+      "collected_at": "2026-12-05T10:55:51.850799+00:00"
     },
     {
       "title": "Smartphone OPPO A60 ColorOS 14 Tela 6.6...",
@@ -3124,7 +3343,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.072401+00:00"
+      "collected_at": "2026-12-05T10:55:36.126535+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
@@ -3143,7 +3362,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:42.460658+00:00"
+      "collected_at": "2026-12-05T10:55:20.314001+00:00"
     },
     {
       "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
@@ -3162,26 +3381,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.126095+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gamer Ninja AMD Radeon RX 6600 XT Ronin, 8GB, GDDR6, 128 Bits, GN-GC-RNAM66008GD6",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 1899.99,
-      "original_price": 2558.57,
-      "reference_price": 2558.57,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 25.7,
-      "savings": 658.58,
-      "url": "https://www.terabyteshop.com.br/produto/44897/placa-de-video-gamer-ninja-amd-radeon-rx-6600-xt-ronin-8gb-gddr6-128-bits-gn-gc-rnam66008gd6",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.156474+00:00"
+      "collected_at": "2026-12-05T10:55:20.982996+00:00"
     },
     {
       "title": "Notebook Acer Travel Mate TMP214 Intel Core i5-1335U 8GB SSD 512GB 14'' Windows 11 Professional",
@@ -3200,7 +3400,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:09.524610+00:00"
+      "collected_at": "2026-12-05T10:55:47.127873+00:00"
     },
     {
       "title": "Ar Condicionado Elgin Split Hi Wall 300...",
@@ -3219,7 +3419,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.996633+00:00"
+      "collected_at": "2026-12-05T10:55:36.063437+00:00"
     },
     {
       "title": "Smartphone OPPO A5 4G Android Tela 6.67...",
@@ -3238,7 +3438,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.194863+00:00"
+      "collected_at": "2026-12-05T10:55:36.206963+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7700X 4.5GHz (5.4GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100000591WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 2491.9,
+      "reference_price": 2491.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 23.8,
+      "savings": 591.91,
+      "url": "https://www.terabyteshop.com.br/produto/22264/processador-amd-ryzen-7-7700x-45ghz-54ghz-turbo-8-cores-16-threads-am5-100-100000591wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.541597+00:00"
     },
     {
       "title": "Adega Electrolux WDF29 29 Garrafas com...",
@@ -3257,7 +3476,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.929034+00:00"
+      "collected_at": "2026-12-05T10:55:36.012321+00:00"
     },
     {
       "title": "Smart TV TCL 55\" QLED UHD 4K 55T6C Goog...",
@@ -3276,7 +3495,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.432161+00:00"
+      "collected_at": "2026-12-05T10:55:34.979947+00:00"
     },
     {
       "title": "Colchão Queen Size Molas Gazin Sweet Dream II 158x198",
@@ -3295,26 +3514,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.176280+00:00"
+      "collected_at": "2026-12-05T10:55:05.465616+00:00"
     },
     {
-      "title": "Ilha para Congelados Fricon 3,03 Metros Dupla Ação 1163 Litros ICED1163 Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 10799.01,
-      "original_price": 14008.68,
-      "reference_price": 14008.68,
+      "title": "Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100000592SBX",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1879.99,
+      "original_price": 2434.9,
+      "reference_price": 2434.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 22.9,
-      "savings": 3209.67,
-      "url": "https://www.dufrio.com.br/ilha-para-congelados-fricon-303-metros-dupla-acao-1163-litros-iced1163-preto-220v.html",
-      "category": "Outros",
+      "difference_pct": 22.8,
+      "savings": 554.91,
+      "url": "https://www.terabyteshop.com.br/produto/40585/processador-amd-ryzen-7-7700-38ghz-53ghz-turbo-8-cores-16-threads-am5-com-cooler-amd-wraith-stealth-100-100000592sbx",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.921135+00:00"
+      "collected_at": "2026-12-05T10:56:07.660679+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3333,7 +3552,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.738909+00:00"
+      "collected_at": "2026-12-05T10:55:52.845818+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3352,7 +3571,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.768966+00:00"
+      "collected_at": "2026-12-05T10:55:52.903696+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3371,7 +3590,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.337449+00:00"
+      "collected_at": "2026-12-05T10:56:11.099417+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3390,7 +3609,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:16.260251+00:00"
+      "collected_at": "2026-12-05T10:55:52.771348+00:00"
     },
     {
       "title": "62345-353896",
@@ -3409,7 +3628,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:50.166043+00:00"
+      "collected_at": "2026-12-05T10:55:26.407482+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
@@ -3428,26 +3647,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.598579+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte AMD Radeon RX 9050 Gaming OC, 8GB, GDDR6, FSR, Ray Tracing, GV-R9050GAMING OC-8GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 2198.99,
-      "original_price": 2799.0,
-      "reference_price": 2799.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.4,
-      "savings": 600.01,
-      "url": "https://www.terabyteshop.com.br/produto/43022/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.412738+00:00"
+      "collected_at": "2026-12-05T10:55:21.307436+00:00"
     },
     {
       "title": "Smart TV TCL 50\" QLED 4K 50P7L Google T...",
@@ -3466,7 +3666,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.616884+00:00"
+      "collected_at": "2026-12-05T10:55:35.043199+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3485,26 +3685,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:22.029442+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Fricon 142 Litros HCEB142 Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2799.0,
-      "original_price": 3548.58,
-      "reference_price": 3548.58,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.1,
-      "savings": 749.58,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-fricon-142-litros-hceb142-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.802961+00:00"
+      "collected_at": "2026-12-05T10:55:59.420305+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3523,7 +3704,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.723154+00:00"
+      "collected_at": "2026-12-05T10:55:53.381069+00:00"
     },
     {
       "title": "Máquina de Costura Singer Facilita Pro...",
@@ -3542,7 +3723,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.505092+00:00"
+      "collected_at": "2026-12-05T10:55:35.723981+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3561,7 +3742,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.380251+00:00"
+      "collected_at": "2026-12-05T10:55:41.540826+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 15 AG15-71P-54J...",
@@ -3580,7 +3761,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.246135+00:00"
+      "collected_at": "2026-12-05T10:55:36.241231+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 15 AG15-71P-54J6 Intel Core i5-13420H 8GB SSD 256GB 16.6'' Linux 64 bits",
@@ -3599,26 +3780,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:09.480765+00:00"
-    },
-    {
-      "title": "Cervejeira Fricon Frost Free 569 Litros VCFC569V Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6089.01,
-      "original_price": 7686.72,
-      "reference_price": 7686.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.8,
-      "savings": 1597.71,
-      "url": "https://www.dufrio.com.br/cervejeira-fricon-frost-free-569-litros-vcfc569v-preto-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.993922+00:00"
+      "collected_at": "2026-12-05T10:55:47.044245+00:00"
     },
     {
       "title": "Smart TV Samsung 50",
@@ -3637,7 +3799,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.243867+00:00"
+      "collected_at": "2026-12-05T10:55:34.909806+00:00"
     },
     {
       "title": "Ar Condicionado 9000 Btus Split HW Inve...",
@@ -3656,26 +3818,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.859161+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits, GN-GC-RNNV2060S8GD6",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 1699.99,
-      "original_price": 2130.42,
-      "reference_price": 2130.42,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.2,
-      "savings": 430.43,
-      "url": "https://www.terabyteshop.com.br/produto/44896/placa-de-video-gamer-ninja-nvidia-geforce-rtx-2060-super-ronin-8gb-gddr6-ray-tracing-256-bits-gn-gc-rnnv2060s8gd6",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.135416+00:00"
+      "collected_at": "2026-12-05T10:55:35.979605+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3694,26 +3837,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:24.869446+00:00"
-    },
-    {
-      "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1599.01,
-      "original_price": 1999.2,
-      "reference_price": 1999.2,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.0,
-      "savings": 400.19,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-philco-140-litros-pfv165b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.211250+00:00"
+      "collected_at": "2026-12-05T10:55:04.058797+00:00"
     },
     {
       "title": "Tablet Samsung Galaxy Tab S10 Lite 5G 1...",
@@ -3732,7 +3856,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.340018+00:00"
+      "collected_at": "2026-12-05T10:55:36.294286+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3751,7 +3875,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.846282+00:00"
+      "collected_at": "2026-12-05T10:56:11.636796+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3770,7 +3894,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.626118+00:00"
+      "collected_at": "2026-12-05T10:56:11.409826+00:00"
     },
     {
       "title": "Geladeira TCL 589 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3789,83 +3913,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.646737+00:00"
-    },
-    {
-      "title": "Expositora Refrigerada Imbera 485 Litros VRS16S Branca - Inverter Bivolt",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4699.0,
-      "original_price": 5858.88,
-      "reference_price": 5858.88,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1159.88,
-      "url": "https://www.dufrio.com.br/expositora-refrigerada-imbera-485-litros-vrs16s-branca-inverter-bivolt.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.032455+00:00"
-    },
-    {
-      "title": "Geladeira Comercial 4 Portas Gelopar GREP-4P 1044 Litros Aço Inox - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 7699.0,
-      "original_price": 9603.3,
-      "reference_price": 9603.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1904.3,
-      "url": "https://www.dufrio.com.br/geladeira-comercial-4-portas-gelopar-grep-4p-1044-litros-aco-inox-220v.html",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.848301+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gamer Ninja AMD Radeon RX 5500 XT Ronin, 8GB, GDDR6, 128 Bits, GN-GC-RNAM5500XT8GD6",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 1199.99,
-      "original_price": 1493.95,
-      "reference_price": 1493.95,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.7,
-      "savings": 293.96,
-      "url": "https://www.terabyteshop.com.br/produto/44898/placa-de-video-gamer-ninja-amd-radeon-rx-5500-xt-ronin-8gb-gddr6-128-bits-gn-gc-rnam5500xt8gd6",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:41.113401+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1399.0,
-      "original_price": 1741.14,
-      "reference_price": 1741.14,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.7,
-      "savings": 342.14,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.182267+00:00"
+      "collected_at": "2026-12-05T10:56:11.428625+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3884,102 +3932,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.709531+00:00"
-    },
-    {
-      "title": "Freezer Vertical 1 Porta Consul 189 Litros CVU20MB Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2099.0,
-      "original_price": 2602.02,
-      "reference_price": 2602.02,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.3,
-      "savings": 503.02,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-consul-189-litros-cvu20mb-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.617978+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2227.68,
-      "reference_price": 2227.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.2,
-      "savings": 428.67,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.366901+00:00"
-    },
-    {
-      "title": "Cervejeira Imbera 810 Litros 2 Portas CCV480S Full Black - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 9989.01,
-      "original_price": 12363.42,
-      "reference_price": 12363.42,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.2,
-      "savings": 2374.41,
-      "url": "https://www.dufrio.com.br/cervejeira-imbera-810-litros-2-portas-ccv480s-full-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.966584+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1899.0,
-      "original_price": 2338.86,
-      "reference_price": 2338.86,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.8,
-      "savings": 439.86,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.466943+00:00"
-    },
-    {
-      "title": "Freezer Vertical Imbera 594 Litros Tripla Ação EVZ21 MAX Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4399.01,
-      "original_price": 5419.26,
-      "reference_price": 5419.26,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.8,
-      "savings": 1020.25,
-      "url": "https://www.dufrio.com.br/freezer-vertical-imbera-594-litros-tripla-acao-evz21-max-branco-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.943738+00:00"
+      "collected_at": "2026-12-05T10:55:51.931658+00:00"
     },
     {
       "title": "Smart TV TCL 32\" QLED Full HD 32S5K Goo...",
@@ -3998,7 +3951,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.836777+00:00"
+      "collected_at": "2026-12-05T10:55:35.225948+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -4017,7 +3970,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.953457+00:00"
+      "collected_at": "2026-12-05T10:55:34.903006+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4036,7 +3989,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.666140+00:00"
+      "collected_at": "2026-12-05T10:55:51.878976+00:00"
     },
     {
       "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
@@ -4055,7 +4008,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:43.251344+00:00"
+      "collected_at": "2026-12-05T10:55:21.085460+00:00"
     },
     {
       "title": "62064-Branco",
@@ -4074,26 +4027,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:40.727169+00:00"
-    },
-    {
-      "title": "Vitrine Neutra Gelopar Aurora Preta GRNA-140R - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5899.0,
-      "original_price": 7187.94,
-      "reference_price": 7187.94,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.9,
-      "savings": 1288.94,
-      "url": "https://www.dufrio.com.br/vitrine-neutra-gelopar-aurora-preta-grna-140r-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.872418+00:00"
+      "collected_at": "2026-12-05T10:55:18.738378+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -4112,7 +4046,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.347389+00:00"
+      "collected_at": "2026-12-05T10:55:41.497683+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4131,45 +4065,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.360813+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1909.0,
-      "original_price": 2307.24,
-      "reference_price": 2307.24,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.3,
-      "savings": 398.24,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.507140+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1909.0,
-      "original_price": 2307.24,
-      "reference_price": 2307.24,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.3,
-      "savings": 398.24,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.583746+00:00"
+      "collected_at": "2026-12-05T10:56:11.118060+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4188,26 +4084,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.794984+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1669.0,
-      "original_price": 2014.5,
-      "reference_price": 2014.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.2,
-      "savings": 345.5,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.268380+00:00"
+      "collected_at": "2026-12-05T10:56:11.589227+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4226,7 +4103,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.622851+00:00"
+      "collected_at": "2026-12-05T10:55:51.902236+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -4245,7 +4122,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.496574+00:00"
+      "collected_at": "2026-12-05T10:55:41.668390+00:00"
     },
     {
       "title": "Smart TV Samsung 32\" HD H5000F 2025 HDR...",
@@ -4264,7 +4141,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.814271+00:00"
+      "collected_at": "2026-12-05T10:55:35.194386+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -4283,7 +4160,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.331081+00:00"
+      "collected_at": "2026-12-05T10:55:41.479316+00:00"
     },
     {
       "title": "Colchão King Size Molas Gazin Sweet Dream II 193x203",
@@ -4302,7 +4179,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.227265+00:00"
+      "collected_at": "2026-12-05T10:55:05.663389+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -4321,7 +4198,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.790064+00:00"
+      "collected_at": "2026-12-05T10:55:34.797382+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -4340,7 +4217,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.396932+00:00"
+      "collected_at": "2026-12-05T10:55:41.559530+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4359,7 +4236,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.110075+00:00"
+      "collected_at": "2026-12-05T10:55:52.410533+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4378,7 +4255,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.469346+00:00"
+      "collected_at": "2026-12-05T10:56:11.239405+00:00"
+    },
+    {
+      "title": "Notebook  Asus Vivobook Go 15 AMD Athlo...",
+      "source": "Nagem",
+      "store_name": "Nagem",
+      "price": 3134.05,
+      "original_price": 3699.0,
+      "reference_price": 3699.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.3,
+      "savings": 564.95,
+      "url": "https://www.nagem.com.br/produto/detalhes/651036/Notebook++Asus+Vivobook+Go+15+AMD+Athlon+Silver+10+2.4GHz+4GB+SSD+128GB+15%2C6%22+Windows+11+Home?utm_source=siteNagem&utm_medium=secaoHome&utm_campaign=ofertaSecao",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:36.326910+00:00"
+    },
+    {
+      "title": "Notebook  Asus Vivobook Go 15 AMD Athlon Silver 10 2.4GHz 4GB SSD 128GB 15,6'' Windows 11 Home",
+      "source": "Nagem",
+      "store_name": "Nagem",
+      "price": 3134.05,
+      "original_price": 3699.0,
+      "reference_price": 3699.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.3,
+      "savings": 564.95,
+      "url": "https://www.nagem.com.br/produto/detalhes/651036/Notebook++Asus+Vivobook+Go+15+AMD+Athlon+Silver+10+2.4GHz+4GB+SSD+128GB+15%2C6%27%27+Windows+11+Home",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:55:46.970286+00:00"
     },
     {
       "title": "Refrigerador French Door Pro Series Electrolux de 04 Portas Frost Free com 541 Litros FlexiSpace Black - IQ8IB",
@@ -4397,7 +4312,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:57:52.727887+00:00"
+      "collected_at": "2026-12-05T10:53:17.518133+00:00"
+    },
+    {
+      "title": "Refrigerador Family Hub Smart French Door Samsung Frost Free com Soundbar 707 Litros Black Inox - RF27",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 20999.0,
+      "original_price": 24561.48,
+      "reference_price": 24561.48,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 14.5,
+      "savings": 3562.48,
+      "url": "https://site.fastshop.com.br/refrigerador-family-hub-smart-french-door-samsung-frost-free-com-soundbar-707-litros-black-inox---rf27-sgrf27cg59_prd-4637/p",
+      "category": "Áudio",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:53:17.177244+00:00"
     },
     {
       "title": "Impressora 3D FDM Bambu Lab A1 Mini Biv...",
@@ -4416,7 +4350,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.426655+00:00"
+      "collected_at": "2026-12-05T10:55:36.373613+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4435,7 +4369,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.717035+00:00"
+      "collected_at": "2026-12-05T10:56:11.502589+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -4454,7 +4388,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.608600+00:00"
+      "collected_at": "2026-12-05T10:56:11.391410+00:00"
     },
     {
       "title": "Impressora 3D FDM Bambu Lab A1 Bivolt",
@@ -4473,7 +4407,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:59.448199+00:00"
+      "collected_at": "2026-12-05T10:55:36.389208+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4492,7 +4426,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.428913+00:00"
+      "collected_at": "2026-12-05T10:56:11.197519+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -4511,26 +4445,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:57.715097+00:00"
-    },
-    {
-      "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1849.0,
-      "original_price": 2115.48,
-      "reference_price": 2115.48,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 12.6,
-      "savings": 266.48,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-philco-140-litros-pfv165b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:15.409962+00:00"
+      "collected_at": "2026-12-05T10:55:34.761583+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4549,7 +4464,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.487390+00:00"
+      "collected_at": "2026-12-05T10:56:11.257398+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -4568,7 +4483,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.464414+00:00"
+      "collected_at": "2026-12-05T10:55:41.631946+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4587,7 +4502,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:14.669727+00:00"
+      "collected_at": "2026-12-05T10:55:52.699010+00:00"
     },
     {
       "title": "Notebook Lenovo IdeaPad Slim 3 15IRU10 Intel Core 3 100U 8GB SSD 256GB 15,3'' Windows 11 Home",
@@ -4606,7 +4521,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:09.465984+00:00"
+      "collected_at": "2026-12-05T10:55:46.995437+00:00"
     },
     {
       "title": "61206-Branco",
@@ -4625,7 +4540,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:40.853904+00:00"
+      "collected_at": "2026-12-05T10:55:18.883970+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4644,26 +4559,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.363979+00:00"
-    },
-    {
-      "title": "Freezer Vertical Imbera 597 Litros Tripla Ação EVZ21 Max Full Black - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6399.0,
-      "original_price": 7110.0,
-      "reference_price": 7110.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 10.0,
-      "savings": 711.0,
-      "url": "https://www.dufrio.com.br/freezer-vertical-imbera-597-litros-tripla-acao-evz21-max-full-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:13.824985+00:00"
+      "collected_at": "2026-12-05T10:55:41.517714+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4682,7 +4578,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.446341+00:00"
+      "collected_at": "2026-12-05T10:55:41.613303+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas Queen Size Sweet Dream II 158x198",
@@ -4701,7 +4597,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.271781+00:00"
+      "collected_at": "2026-12-05T10:55:05.504466+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas King Size Sweet Dream II 193x203",
@@ -4720,7 +4616,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.315970+00:00"
+      "collected_at": "2026-12-05T10:55:05.543232+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas Queen Size Primeline HR 158x198",
@@ -4739,7 +4635,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.087987+00:00"
+      "collected_at": "2026-12-05T10:55:05.380332+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas King Size Primeline HR 193x203",
@@ -4758,7 +4654,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:26.131349+00:00"
+      "collected_at": "2026-12-05T10:55:05.422131+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4777,7 +4673,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:58.044817+00:00"
+      "collected_at": "2026-12-05T10:55:34.990008+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4796,7 +4692,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:04.480704+00:00"
+      "collected_at": "2026-12-05T10:55:41.647047+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4815,7 +4711,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.664082+00:00"
+      "collected_at": "2026-12-05T10:56:11.448397+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4834,7 +4730,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.681471+00:00"
+      "collected_at": "2026-12-05T10:56:11.466225+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4853,7 +4749,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T02:00:48.698950+00:00"
+      "collected_at": "2026-12-05T10:56:11.484884+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4872,7 +4768,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:41.131755+00:00"
+      "collected_at": "2026-12-05T10:55:19.028590+00:00"
     },
     {
       "title": "61928-265241",
@@ -4882,7 +4778,7 @@
       "original_price": null,
       "reference_price": 1961.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 22,
+      "reference_samples": 23,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4891,7 +4787,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:40.809758+00:00"
+      "collected_at": "2026-12-05T10:55:18.801019+00:00"
     },
     {
       "title": "62341-353892",
@@ -4901,7 +4797,7 @@
       "original_price": null,
       "reference_price": 2469.05,
       "reference_kind": "histórico observado",
-      "reference_samples": 102,
+      "reference_samples": 101,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/smart-tv-samsung-50-miniled-4k-m75h-2026-hdr10-tizen-gaming-hub-3-hdmi-un50m75hagxzd-353892/p",
@@ -4910,7 +4806,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:40.772847+00:00"
+      "collected_at": "2026-12-05T10:55:18.769394+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3999.99,
+      "original_price": null,
+      "reference_price": 3199.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 41,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.terabyteshop.com.br/produto/27410/processador-intel-core-i9-14900-36-ghz-58ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-05T10:56:07.780862+00:00"
     },
     {
       "title": "60933-571765",
@@ -4929,10 +4844,64 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-05T01:59:40.906620+00:00"
+      "collected_at": "2026-12-05T10:55:18.912753+00:00"
     }
   ],
   "active": [
+    {
+      "source": "TerabyteShop",
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "price": 1499.99,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 1933.9,
+      "product_id": null,
+      "product_key": "sem-marca|bx80768245k|245k",
+      "collected_at": "2026-12-05T10:56:07.733920+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/processadores"
+      },
+      "baseline_price": 3176.46,
+      "baseline_kind": "historico",
+      "baseline_samples": 112,
+      "drop_pct": 52.8,
+      "savings": 1676.47,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    },
+    {
+      "source": "TerabyteShop",
+      "title": "Processador Intel Core i5 14600KF, 3.5 GHz (5.3GHz Turbo), 14ª Geração, 14-Cores 20-Threads, LGA 1700, BX8071514600KF",
+      "price": 1199.99,
+      "url": "https://www.terabyteshop.com.br/produto/26273/processador-intel-core-i5-14600kf-35-ghz-53ghz-turbo-14-geracao-14-cores-20-threads-lga-1700-bx8071514600kf",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 2278.9,
+      "product_id": null,
+      "product_key": "sem-marca|bx8071514600kf|14600kf",
+      "collected_at": "2026-12-05T10:56:07.813902+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/processadores"
+      },
+      "baseline_price": 2235.28,
+      "baseline_kind": "historico",
+      "baseline_samples": 129,
+      "drop_pct": 46.3,
+      "savings": 1035.29,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    },
     {
       "source": "Loja TCL",
       "title": "Mais Vendido",
@@ -4944,7 +4913,7 @@
       "original_price": 2469.0,
       "product_id": null,
       "product_key": "sem-marca|mais|vendido",
-      "collected_at": "2026-12-05T02:00:48.931089+00:00",
+      "collected_at": "2026-12-05T10:56:11.730047+00:00",
       "metadata": {
         "collector": "retailer",
         "direct_retailer": true,
