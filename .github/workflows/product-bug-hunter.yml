@@ -7,11 +7,17 @@ on:
     paths:
       - "price-monitor/src/price_monitor/bug_rules.py"
       - "price-monitor/src/price_monitor/product_sensors.py"
+      - "price-monitor/src/price_monitor/sensor_verification.py"
+      - "price-monitor/src/price_monitor/signal_history.py"
+      - "price-monitor/src/price_monitor/utils.py"
+      - "price-monitor/sensor-sources.json"
+      - "docs/product-offers.js"
       - "price-monitor/src/price_monitor/fast_market_scan.py"
       - "price-monitor/src/price_monitor/run_bug_hunter.py"
       - "price-monitor/upgrade_product_dashboard.py"
       - "price-monitor/finalize_product_dashboard.py"
       - "price-monitor/tests/test_bug_rules.py"
+      - "price-monitor/tests/test_product_sensors.py"
       - "price-monitor/requirements.txt"
       - ".github/workflows/product-bug-hunter.yml"
   schedule:
@@ -51,7 +57,7 @@ jobs:
       - name: Testes do detector
         env:
           PYTHONPATH: price-monitor/src
-        run: python -m pytest -q price-monitor/tests/test_bug_rules.py
+        run: python -m pytest -q price-monitor/tests
 
       - name: Atualizar interface
         run: |
@@ -73,6 +79,7 @@ jobs:
           Path('/tmp/dashboard.js').write_text(script, encoding='utf-8')
           PY
           node --check /tmp/dashboard.js
+          node --check docs/product-offers.js
 
       - name: Varredura rápida
         env:
@@ -89,6 +96,8 @@ jobs:
           assert bugs.get('version') == '0.1.0'
           assert isinstance(bugs.get('bugs'), list)
           assert isinstance(sensors.get('signals'), list)
+          assert sensors.get('version') == '0.2.0'
+          assert len({x['offer_key'] for x in sensors['signals']}) == sensors['signal_count']
           for row in bugs.get('bugs', []):
               assert 0 <= int(row.get('bug_score', 0)) <= 100
               assert float(row.get('price', 0)) > 0
