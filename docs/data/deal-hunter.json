@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-08T23:33:49.291732Z",
+  "generated_at": "2026-12-09T11:22:14.311907Z",
   "source": "Deal Hunter: Google Flights Explore/Swoop + rechecagem de sinais externos",
   "scan_interval_minutes": 15,
   "origin_codes": [
@@ -8,7 +8,7 @@
     "CGH",
     "VCP",
     "GIG",
-    "PPB"
+    "MII"
   ],
   "hub_codes": [
     "GRU",
@@ -25,13 +25,14 @@
     "PPB",
     "MII"
   ],
-  "current_observations": 1,
-  "active_count": 1,
-  "exceptional_count": 1,
-  "very_cheap_count": 1,
+  "current_observations": 0,
+  "active_count": 0,
+  "exceptional_count": 0,
+  "very_cheap_count": 0,
   "external_targets": 3,
   "external_verified": 2,
   "errors": [
+    "discovery MII: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
     "discovery GRU: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
     "discovery VCP: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
     "discovery CGH: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
@@ -148,41 +149,7 @@
       ]
     ]
   },
-  "deals": [
-    {
-      "origin": "PPB",
-      "destination": "CGH",
-      "destination_name": "São Paulo",
-      "destination_country": "Brazil",
-      "departure_date": "2027-03-04",
-      "return_date": "2027-03-11",
-      "airline": "Gol",
-      "price": 550.0,
-      "duration": "1h 15min",
-      "duration_minutes": 75,
-      "stops": "Direto",
-      "stops_count": 0,
-      "departure": "",
-      "arrival": "",
-      "url": "https://www.google.com/travel/flights?tfs=CCoQAhomEgoyMDI3LTAzLTA0KAJqBwgBEgNQUEJyDQgCEgkvbS8wMjJwZm0aJhIKMjAyNy0wMy0xMSgCag0IAhIJL20vMDIycGZtcgcIARIDUFBCQAFIAVIDQlJMenxDalJJYkVaU1NWY3hiR3Q0YjFWQlFrSkJaMEZDUnkwdExTMHRMUzB0TFc5cmNYSXhPRUZCUVVGQlIzTlphemh2U25kRVp6WkJFaEpFWldGc1EyOXVjM1J5WVdsdWRITXdMVEFhQ3dpR3JRTVFBaG9EUWxKTU9EaHdrRXM9&curr=BRL&hl=en&gl=BR&gsas=1",
-      "provider": "swoop-deals",
-      "provider_typical_price": 1245.0,
-      "provider_discount_pct": 56.0,
-      "discovered": true,
-      "origin_name": "Presidente Venceslau (via Presidente Prudente)",
-      "hunter_score": 84,
-      "hunter_status": "🔥🔥 EXCEPCIONAL",
-      "price_region": "domestic",
-      "absolute_price_points": 36,
-      "relative_discount_points": 40,
-      "itinerary_points": 8,
-      "external_signal_points": 0,
-      "first_seen": "2026-12-08T23:33:49.291732Z",
-      "last_seen": "2026-12-08T23:33:49.291732Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ],
+  "deals": [],
   "active_window_hours": 3,
-  "state_itinerary_count": 1
+  "state_itinerary_count": 0
 }
