@@ -1,14 +1,14 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-09T00:56:59.862835+00:00",
+  "generated_at": "2026-12-09T12:59:20.319353+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 1,
-  "observed_count": 235,
-  "product_count": 230,
-  "tracked_count": 62,
+  "active_count": 0,
+  "observed_count": 222,
+  "product_count": 218,
+  "tracked_count": 60,
   "configured_source_count": 15,
   "responding_source_count": 8,
   "source_health": {
@@ -37,15 +37,15 @@
       "message": "nenhum item do vendedor oficial",
       "items": 0
     },
-    "Gazin": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 41
-    },
     "Fujioka": {
       "ok": true,
       "message": "varejista direto",
       "items": 17
+    },
+    "Gazin": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 34
     },
     "Miranda": {
       "ok": true,
@@ -55,7 +55,12 @@
     "Nagem": {
       "ok": true,
       "message": "varejista direto",
-      "items": 41
+      "items": 39
+    },
+    "Casas Bahia": {
+      "ok": false,
+      "message": "nenhum candidato oficial",
+      "items": 0
     },
     "Pichau": {
       "ok": false,
@@ -65,22 +70,17 @@
     "Dufrio": {
       "ok": true,
       "message": "varejista direto",
-      "items": 66
-    },
-    "TerabyteShop": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 19
-    },
-    "Casas Bahia": {
-      "ok": false,
-      "message": "nenhum candidato oficial",
-      "items": 0
+      "items": 60
     },
     "Loja TCL": {
       "ok": true,
       "message": "varejista direto",
-      "items": 25
+      "items": 26
+    },
+    "TerabyteShop": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 20
     },
     "KaBuM!": {
       "ok": false,
@@ -481,25 +481,6 @@
   ],
   "products": [
     {
-      "title": "Mais Vendido",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 2155.55,
-      "original_price": 2469.0,
-      "reference_price": 5328.55,
-      "reference_kind": "referência atual",
-      "reference_samples": 11,
-      "difference_pct": 59.5,
-      "savings": 3173.0,
-      "url": "https://www.lojatcl.com.br/ar-condicionado-tcl-split-inverter-9000-btus-frio-hi-wall-smart-funcao-brisa-filtro-6x1-breezein-ai-33646/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": true,
-      "collected_at": "2026-12-09T00:55:05.159402+00:00"
-    },
-    {
       "title": "Controle Joypad Xbox Series X/S Wireles...",
       "source": "Nagem",
       "store_name": "Nagem",
@@ -519,7 +500,29 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.956705+00:00"
+      "collected_at": "2026-12-09T12:56:53.875470+00:00"
+    },
+    {
+      "title": "Placa de Vídeo PCYES NVIDIA GeForce RTX 5060 Ti, 16GB, GDDR7, DLSS, Ray Tracing, PVRTX5060TIB2F16G",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 5399.99,
+      "original_price": 8878.15,
+      "reference_price": 8878.15,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 39.2,
+      "savings": 3478.16,
+      "url": "https://www.terabyteshop.com.br/produto/42841/placa-de-video-pcyes-nvidia-geforce-rtx-5060-ti-16gb-gddr7-dlss-ray-tracing-pvrtx5060tib2f16g",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:25.607848+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5070 Ti Gaming Trio OC, 16GB, GDDR7, DLSS, Ray Tracing, G507T-16GTC",
@@ -541,20 +544,20 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.793944+00:00"
+      "collected_at": "2026-12-09T12:57:25.848130+00:00"
     },
     {
-      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7, DLSS, Ray Tracing, 912-V535-029",
+      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Ventus 2X OC White Plus, 16GB, GDDR7, DLSS, Ray Tracing",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 6069.99,
-      "original_price": 9548.74,
+      "price": 5999.99,
+      "original_price": 9618.15,
       "reference_price": 9799.99,
       "reference_kind": "histórico observado",
       "reference_samples": 150,
-      "difference_pct": 38.1,
-      "savings": 3730.0,
-      "url": "https://www.terabyteshop.com.br/produto/37661/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-dlss-ray-tracing-912-v535-029",
+      "difference_pct": 38.8,
+      "savings": 3800.0,
+      "url": "https://www.terabyteshop.com.br/produto/44994/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-ventus-2x-oc-white-plus-16gb-gddr7-dlss-ray-tracing",
       "category": "Placas de vídeo",
       "tracked": true,
       "watch_terms": [
@@ -563,7 +566,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:52.248482+00:00"
+      "collected_at": "2026-12-09T12:57:25.991348+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5060 Ti OC, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5060TI-O16G",
@@ -585,7 +588,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.705373+00:00"
+      "collected_at": "2026-12-09T12:57:25.822048+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Gaming OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070GAMING OC-12GD",
@@ -606,7 +609,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.477579+00:00"
+      "collected_at": "2026-12-09T12:57:25.710644+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Shadow 2X OC, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-038",
@@ -627,7 +630,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.521193+00:00"
+      "collected_at": "2026-12-09T12:57:25.731031+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 OC, 8GB, GDDR7, DLSS, Ray Tracing, DUAL-RTX5060-O8G",
@@ -648,50 +651,49 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.833919+00:00"
+      "collected_at": "2026-12-09T12:57:25.862264+00:00"
     },
     {
-      "title": "Placa de Vídeo PCYES NVIDIA GeForce RTX 5060 Ti, 16GB, GDDR7, DLSS, Ray Tracing, PVRTX5060TIB2F16G",
+      "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5070 Infinity 3, 12GB, GDDR7, DLSS, Ray Tracing, NE75070019K9-GB2050S",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 5699.99,
-      "original_price": 8878.15,
-      "reference_price": 8878.15,
+      "price": 6799.99,
+      "original_price": 10246.37,
+      "reference_price": 10246.37,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 35.8,
-      "savings": 3178.16,
-      "url": "https://www.terabyteshop.com.br/produto/42841/placa-de-video-pcyes-nvidia-geforce-rtx-5060-ti-16gb-gddr7-dlss-ray-tracing-pvrtx5060tib2f16g",
+      "difference_pct": 33.6,
+      "savings": 3446.38,
+      "url": "https://www.terabyteshop.com.br/produto/35242/placa-de-video-palit-nvidia-geforce-rtx-5070-infinity-3-12gb-gddr7-dlss-ray-tracing-ne75070019k9-gb2050s",
       "category": "Placas de vídeo",
       "tracked": true,
       "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
+        "GeForce RTX 5070 12GB"
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.281820+00:00"
+      "collected_at": "2026-12-09T12:57:25.974499+00:00"
     },
     {
-      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ventus 2X OC, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-002",
+      "title": "Placa de Vídeo iGame NVIDIA GeForce RTX 5070 Utra OC, 12GB-V, GDDR7, DLSS, Ray Tracing",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 3649.99,
-      "original_price": 5550.0,
-      "reference_price": 5550.0,
+      "price": 6999.99,
+      "original_price": 10543.15,
+      "reference_price": 10543.15,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 34.2,
-      "savings": 1900.01,
-      "url": "https://www.terabyteshop.com.br/produto/36248/placa-de-video-msi-nvidia-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-dlss-ray-tracing-912-v537-002",
+      "difference_pct": 33.6,
+      "savings": 3543.16,
+      "url": "https://www.terabyteshop.com.br/produto/44308/placa-de-video-igame-nvidia-geforce-rtx-5070-utra-oc-12gb-v-gddr7-dlss-ray-tracing",
       "category": "Placas de vídeo",
       "tracked": true,
       "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB"
+        "GeForce RTX 5070 12GB"
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:52.211609+00:00"
+      "collected_at": "2026-12-09T12:57:26.006045+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Gaming OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N506TGAMING OC-16GD",
@@ -713,7 +715,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.741768+00:00"
+      "collected_at": "2026-12-09T12:57:25.834527+00:00"
     },
     {
       "title": "Caixa de Som JBL Boombox 4 Até 210W Blu...",
@@ -735,7 +737,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.690012+00:00"
+      "collected_at": "2026-12-09T12:56:52.478912+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5070TI-O16G",
@@ -757,7 +759,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.653776+00:00"
+      "collected_at": "2026-12-09T12:57:25.794183+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -776,7 +778,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.915982+00:00"
+      "collected_at": "2026-12-09T12:57:08.005849+00:00"
     },
     {
       "title": "Caixa de Som LG XBOOM GO XG9S Até 24H d...",
@@ -795,7 +797,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.656470+00:00"
+      "collected_at": "2026-12-09T12:56:52.457066+00:00"
     },
     {
       "title": "Refrigerador LG Duplex Top Freezer B392...",
@@ -814,26 +816,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.731446+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1739.0,
-      "original_price": 3230.9,
-      "reference_price": 3230.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 46.2,
-      "savings": 1491.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-consul-14kg-automatica-12-programas-cwn14ab/10348/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.635705+00:00"
+      "collected_at": "2026-12-09T12:56:53.287454+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
@@ -852,45 +835,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.650978+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2179.0,
-      "original_price": 3877.9,
-      "reference_price": 3877.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 43.8,
-      "savings": 1698.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-15kg-automatica-cesto-inox-multi-dispenser-bwf15ab/7700/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.281350+00:00"
-    },
-    {
-      "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2449.0,
-      "original_price": 4320.9,
-      "reference_price": 4320.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 43.3,
-      "savings": 1871.9,
-      "url": "https://www.gazin.com.br/produto/freezer-electrolux-315l-1-porta-horizontal-cycle-defrost-inverter-hi330/9000/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.700997+00:00"
+      "collected_at": "2026-12-09T12:57:07.729001+00:00"
     },
     {
       "title": "62242-353780",
@@ -909,140 +854,45 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:51.686953+00:00"
+      "collected_at": "2026-12-09T12:56:38.802206+00:00"
     },
     {
-      "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3759.0,
-      "original_price": 6571.9,
-      "reference_price": 6571.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 42.8,
-      "savings": 2812.9,
-      "url": "https://www.gazin.com.br/produto/lava-loucas-brastemp-15-servicos-funcao-smart-sensor-blf61ar/8963/inox/220-volts",
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 2155.55,
+      "original_price": 2469.0,
+      "reference_price": 3637.55,
+      "reference_kind": "referência atual",
+      "reference_samples": 13,
+      "difference_pct": 40.7,
+      "savings": 1482.0,
+      "url": "https://www.lojatcl.com.br/ar-condicionado-tcl-split-inverter-9000-btus-frio-hi-wall-smart-funcao-brisa-filtro-6x1-breezein-ai-33646/p",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:45.570857+00:00"
+      "collected_at": "2026-12-09T12:57:25.264612+00:00"
     },
     {
-      "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1899.0,
-      "original_price": 3300.9,
-      "reference_price": 3300.9,
+      "title": "Notebook ASUS V16, NVIDIA RTX5050, Core 5, 16GB, 512GB SSD, Tela 16\" LCD LED FHD, Matte Black - V3607VH-RP106W",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 7999.0,
+      "original_price": 13499.0,
+      "reference_price": 13499.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 42.5,
-      "savings": 1401.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-smart-sensor-14kg-automatica-bwf14a/10087/branco/110-volts",
-      "category": "Outros",
+      "difference_pct": 40.7,
+      "savings": 5500.0,
+      "url": "https://site.fastshop.com.br/notebook-asus-v16--nvidia-rtx5050--core-5--16gb--512gb-ssd--tela-16--lcd-led-fhd--matte-black---v3607vh-rp106w-uxv3607vhrpto_prd-189046/p",
+      "category": "Notebooks",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:45.922970+00:00"
-    },
-    {
-      "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 4099.0,
-      "original_price": 7106.9,
-      "reference_price": 7106.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 42.3,
-      "savings": 3007.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-500l-smart-frost-free-inverse-bre66ab/10217/branco/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.554895+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2289.0,
-      "original_price": 3925.9,
-      "reference_price": 3925.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.7,
-      "savings": 1636.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-18-kg-automatica-digital-bwf18/9621/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:45.682078+00:00"
-    },
-    {
-      "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 4149.0,
-      "original_price": 7100.9,
-      "reference_price": 7100.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.6,
-      "savings": 2951.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-electrolux-490l-frost-free-autosense-inverter-ib7/7491/branco/110-volts",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.926191+00:00"
-    },
-    {
-      "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 4469.0,
-      "original_price": 7655.9,
-      "reference_price": 7655.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.6,
-      "savings": 3186.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-500l-frost-free-duplex-bre66ak/10199/inox/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.239396+00:00"
-    },
-    {
-      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3729.0,
-      "original_price": 6361.9,
-      "reference_price": 6361.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.4,
-      "savings": 2632.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.150099+00:00"
+      "collected_at": "2026-12-09T12:54:24.692693+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1061,7 +911,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:23.989754+00:00"
+      "collected_at": "2026-12-09T12:56:26.285013+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1080,7 +930,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:24.127225+00:00"
+      "collected_at": "2026-12-09T12:56:26.361507+00:00"
     },
     {
       "title": "Placa de Vídeo VINIK NVIDIA GeForce GTX 1060, 6GB, GDDR5, 192 Bits, GPUVK10606GB2FV02",
@@ -1099,45 +949,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.557136+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2449.0,
-      "original_price": 4111.9,
-      "reference_price": 4111.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 40.4,
-      "savings": 1662.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-electrolux-essential-care-17kg-jetclean-cesto-inox-led17/4798/branco/220-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.175079+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2149.0,
-      "original_price": 3582.9,
-      "reference_price": 3582.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 40.0,
-      "savings": 1433.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-electrolux-essential-care-14kg-jetclean-cesto-inox-led14/4799/branco/220-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.871955+00:00"
+      "collected_at": "2026-12-09T12:57:25.752454+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1156,26 +968,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:05.105533+00:00"
-    },
-    {
-      "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1249.0,
-      "original_price": 2024.9,
-      "reference_price": 2024.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 38.3,
-      "savings": 775.9,
-      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfv5bb-5-bocas-automatico-mesa-de-vidro-temperado-com-ultra-chama/6918/preto/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.512234+00:00"
+      "collected_at": "2026-12-09T12:57:25.206738+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 Infinity 3 OC, 16GB, GDDR7, DLSS, Ray Tracing, NE75080U19T2-GB2035S",
@@ -1194,26 +987,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:52.169664+00:00"
+      "collected_at": "2026-12-09T12:57:25.947603+00:00"
     },
     {
-      "title": "Placa de Vídeo INNO3D GeForce RTX 3060 TWIN X2, 12GB, GDDR6, DLSS, Ray Tracing, N30602-12D6-119032AH",
+      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5080 Shadow 3X OC, 16GB, GDDR7, DLSS, Ray Tracing, G5080-16S3C",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 3099.99,
-      "original_price": 4961.14,
-      "reference_price": 4961.14,
+      "price": 13459.99,
+      "original_price": 21643.15,
+      "reference_price": 21643.15,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 37.5,
-      "savings": 1861.15,
-      "url": "https://www.terabyteshop.com.br/produto/21631/placa-de-video-inno3d-geforce-rtx-3060-twin-x2-12gb-gddr6-dlss-ray-tracing-n30602-12d6-119032ah",
+      "difference_pct": 37.8,
+      "savings": 8183.16,
+      "url": "https://www.terabyteshop.com.br/produto/35003/placa-de-video-msi-nvidia-geforce-rtx-5080-shadow-3x-oc-16gb-gddr7-dlss-ray-tracing-g5080-16s3c",
       "category": "Placas de vídeo",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:52.014761+00:00"
+      "collected_at": "2026-12-09T12:57:25.891130+00:00"
     },
     {
       "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 5090 Solid OC, 32GB, GDDR7, DLSS, Ray Tracing, ZT-B50900J-10A",
@@ -1232,45 +1025,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.874262+00:00"
+      "collected_at": "2026-12-09T12:57:25.876062+00:00"
     },
     {
-      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3669.0,
-      "original_price": 5841.9,
-      "reference_price": 5841.9,
+      "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 GamingPro OC V1, 16GB, GDDR7, DLSS, Ray Tracing, NE75080S19T2-GB2031Y",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 13149.99,
+      "original_price": 20604.75,
+      "reference_price": 20604.75,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 37.2,
-      "savings": 2172.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10206/branco/bivolt",
-      "category": "Eletrodomésticos",
+      "difference_pct": 36.2,
+      "savings": 7454.76,
+      "url": "https://www.terabyteshop.com.br/produto/41158/placa-de-video-palit-nvidia-geforce-rtx-5080-gamingpro-oc-v1-16gb-gddr7-dlss-ray-tracing-ne75080s19t2-gb2031y",
+      "category": "Placas de vídeo",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.452995+00:00"
-    },
-    {
-      "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1449.9,
-      "original_price": 2276.9,
-      "reference_price": 2276.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 36.3,
-      "savings": 827.0,
-      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-2-portas-correr-6-gavetas-espelho-movimente-lux-caemmun/8753/freijo-off-white/sem-voltagem",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:23.730391+00:00"
+      "collected_at": "2026-12-09T12:57:25.961120+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 3060 WINDFORCE OC, 12GB GDDR6, DLSS, Ray Tracing, GV-N3060WF2OC-12GD",
@@ -1289,7 +1063,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.680070+00:00"
+      "collected_at": "2026-12-09T12:57:25.809143+00:00"
     },
     {
       "title": "iPhone 16 Apple 6,1\" 256GB Câmera Dupla",
@@ -1308,26 +1082,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.843713+00:00"
-    },
-    {
-      "title": "Mais Vendido",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 3429.0,
-      "original_price": 3599.0,
-      "reference_price": 5328.55,
-      "reference_kind": "referência atual",
-      "reference_samples": 11,
-      "difference_pct": 35.6,
-      "savings": 1899.55,
-      "url": "https://www.lojatcl.com.br/lava-e-seca-tcl-12kg---7kg-prata-com-cuidado-antialergico-e-refrescar-com-ar-220v-c312wds-33771/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.936064+00:00"
+      "collected_at": "2026-12-09T12:56:27.154888+00:00"
     },
     {
       "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
@@ -1346,26 +1101,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.599306+00:00"
-    },
-    {
-      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5050 Shadow 2X OC, 8GB, GDDR6, 128-Bits, DLSS, Ray Tracing, Dual Fan, 912-V538-008",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 3199.99,
-      "original_price": 4925.79,
-      "reference_price": 4925.79,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 35.0,
-      "savings": 1725.8,
-      "url": "https://www.terabyteshop.com.br/produto/44895/placa-de-video-msi-nvidia-geforce-rtx-5050-shadow-2x-oc-8gb-gddr6-128-bits-dlss-ray-tracing-dual-fan-912-v538-008",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.910009+00:00"
+      "collected_at": "2026-12-09T12:57:07.661186+00:00"
     },
     {
       "title": "Módulo de Memória Adata para Notebook DDR4 3200MHZ 16GB",
@@ -1384,7 +1120,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.760934+00:00"
+      "collected_at": "2026-12-09T12:57:02.642554+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1403,7 +1139,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.794696+00:00"
+      "collected_at": "2026-12-09T12:57:06.480091+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1422,26 +1158,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.963486+00:00"
+      "collected_at": "2026-12-09T12:57:08.152997+00:00"
     },
     {
-      "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 969.0,
-      "original_price": 1473.0,
-      "reference_price": 1473.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 34.2,
-      "savings": 504.0,
-      "url": "https://www.gazin.com.br/produto/tanquinho-mueller-plus-45kg-semiautomatico-lavagem-rapida/775/branco/110-volts",
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 2421.55,
+      "original_price": 2899.0,
+      "reference_price": 3637.55,
+      "reference_kind": "referência atual",
+      "reference_samples": 13,
+      "difference_pct": 33.4,
+      "savings": 1216.0,
+      "url": "https://www.lojatcl.com.br/smart-tv-semp-55-polegadas-led-4k-s62r-roku-tv-wi-fi-hdr10-dolby-audio-brilho-ate-270-nits-55s62r-33495/p",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.127968+00:00"
+      "collected_at": "2026-12-09T12:57:25.226366+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A37 5G Androi...",
@@ -1460,83 +1196,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.821402+00:00"
-    },
-    {
-      "title": "Mais Vendido",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 3552.05,
-      "original_price": 4299.0,
-      "reference_price": 5328.55,
-      "reference_kind": "referência atual",
-      "reference_samples": 11,
-      "difference_pct": 33.3,
-      "savings": 1776.5,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10--65t6c-33369/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.512694+00:00"
-    },
-    {
-      "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 729.0,
-      "original_price": 1091.9,
-      "reference_price": 1091.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 33.2,
-      "savings": 362.9,
-      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfi4bb-4-bocas-automatico-mesa-de-inox-forno-481l/7171/preto-fosco/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.410308+00:00"
-    },
-    {
-      "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 969.0,
-      "original_price": 1441.9,
-      "reference_price": 1441.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 32.8,
-      "savings": 472.9,
-      "url": "https://www.gazin.com.br/produto/fogao-mueller-5-bocas-mfi5bb-automatico-mesa-de-inox-forno-816l/7226/preto-fosco/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.319877+00:00"
-    },
-    {
-      "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1349.9,
-      "original_price": 2004.0,
-      "reference_price": 2004.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 32.6,
-      "savings": 654.1,
-      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-3-portas-correr-4-gavetas-buzios-panan-roupeiro/4876/cinamomo-off-white/sem-voltagem",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:24.226991+00:00"
+      "collected_at": "2026-12-09T12:56:53.355163+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1555,7 +1215,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.875719+00:00"
+      "collected_at": "2026-12-09T12:56:29.593484+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1574,7 +1234,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:43.031583+00:00"
+      "collected_at": "2026-12-09T12:56:29.679537+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1593,26 +1253,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:43.055797+00:00"
-    },
-    {
-      "title": "Mais Vendido",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 3637.55,
-      "original_price": 4699.0,
-      "reference_price": 5328.55,
-      "reference_kind": "referência atual",
-      "reference_samples": 11,
-      "difference_pct": 31.7,
-      "savings": 1691.0,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.492719+00:00"
+      "collected_at": "2026-12-09T12:56:29.700555+00:00"
     },
     {
       "title": "Refrigerador Side by Side Electrolux 2 Portas Frost Free 624 Litros AutoSense Inox Look - ES60S",
@@ -1631,7 +1272,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:48.725361+00:00"
+      "collected_at": "2026-12-09T12:54:49.681901+00:00"
     },
     {
       "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 110V",
@@ -1650,64 +1291,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.704853+00:00"
-    },
-    {
-      "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2799.0,
-      "original_price": 4051.9,
-      "reference_price": 4051.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.9,
-      "savings": 1252.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-385l-frost-free-duplex-brm46/10197/branco/110-volts",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.081863+00:00"
-    },
-    {
-      "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2479.0,
-      "original_price": 3580.9,
-      "reference_price": 3580.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.8,
-      "savings": 1101.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-consul-333l-frost-free-duplex-crm40mk/10040/platinum/220-volts",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.002211+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1889.0,
-      "original_price": 2724.9,
-      "reference_price": 2724.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.7,
-      "savings": 835.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-mueller-13kg-automatica-11-programas-mla13/8604/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.973970+00:00"
+      "collected_at": "2026-12-09T12:57:07.796433+00:00"
     },
     {
       "title": "Refrigerador Electrolux Inverter Duplex...",
@@ -1726,51 +1310,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.423627+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Connect Wi-Fi Frio AS-12TW2RLD - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1999.0,
-      "original_price": 2854.98,
-      "reference_price": 2854.98,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.0,
-      "savings": 855.98,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-connect-wi-fi-frio-as-12tw2rld-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:25.390986+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 12000 BTUs LG AI Smart Inverter Voice Frio S3UQ12JA31E.EB2GAM1 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2239.01,
-      "original_price": 3172.2,
-      "reference_price": 3172.2,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 29.4,
-      "savings": 933.19,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-12000-btus-lg-ai-smart-inverter-voice-frio-s3uq12ja31e-eb2gam1-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:25.356171+00:00"
+      "collected_at": "2026-12-09T12:56:53.088913+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Philco Frio PAC12FC - 220V",
@@ -1792,7 +1332,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.665856+00:00"
+      "collected_at": "2026-12-09T12:57:06.940603+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -1814,7 +1354,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.027964+00:00"
+      "collected_at": "2026-12-09T12:57:13.350468+00:00"
     },
     {
       "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
@@ -1835,7 +1375,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:33.420116+00:00"
+      "collected_at": "2026-12-09T12:54:37.159204+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agratto Zen Top Frio ZICST9F-02 - 220V",
@@ -1857,7 +1397,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.711671+00:00"
+      "collected_at": "2026-12-09T12:57:06.792211+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Hi-Efficiency Frio AS-12TW2RLUHB00E - 220V",
@@ -1879,7 +1419,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.923458+00:00"
+      "collected_at": "2026-12-09T12:57:07.007813+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Voice +IA Frio S3NQ09AA31F.EB2GAM1 - 220V",
@@ -1901,7 +1441,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.429996+00:00"
+      "collected_at": "2026-12-09T12:57:07.415677+00:00"
     },
     {
       "title": "Smart TV Samsung 98\" Q80C 4K QLED Modo...",
@@ -1922,7 +1462,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.574321+00:00"
+      "collected_at": "2026-12-09T12:56:52.385161+00:00"
     },
     {
       "title": "Smart TV Samsung 55\" Mini LED 4K M75H 2...",
@@ -1943,7 +1483,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.184820+00:00"
+      "collected_at": "2026-12-09T12:56:51.875958+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -1965,7 +1505,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.646971+00:00"
+      "collected_at": "2026-12-09T12:57:06.838306+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
@@ -1987,7 +1527,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.172119+00:00"
+      "collected_at": "2026-12-09T12:57:07.043443+00:00"
     },
     {
       "title": "Smart TV Semp 65 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 280 Nits 65S62R",
@@ -2009,7 +1549,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.549678+00:00"
+      "collected_at": "2026-12-09T12:57:24.748846+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
@@ -2031,7 +1571,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.746341+00:00"
+      "collected_at": "2026-12-09T12:57:06.867776+00:00"
     },
     {
       "title": "Smart TV TCL 65 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 65Q7DPRO",
@@ -2052,7 +1592,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.530952+00:00"
+      "collected_at": "2026-12-09T12:57:24.733136+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -2074,7 +1614,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.169859+00:00"
+      "collected_at": "2026-12-09T12:57:18.691934+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
@@ -2096,7 +1636,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.334290+00:00"
+      "collected_at": "2026-12-09T12:57:07.364922+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
@@ -2118,7 +1658,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:31.027020+00:00"
+      "collected_at": "2026-12-09T12:57:13.416522+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
@@ -2140,7 +1680,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.545223+00:00"
+      "collected_at": "2026-12-09T12:57:07.560997+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
@@ -2162,7 +1702,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.637462+00:00"
+      "collected_at": "2026-12-09T12:57:06.758736+00:00"
     },
     {
       "title": "Smart TV TCL 75\" QLED UHD 4K 75T6C Goog...",
@@ -2183,7 +1723,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.608927+00:00"
+      "collected_at": "2026-12-09T12:56:52.416024+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
@@ -2205,7 +1745,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:30.961842+00:00"
+      "collected_at": "2026-12-09T12:57:13.380155+00:00"
     },
     {
       "title": "Ar Condicionado 12000 Btus Split HW Inv...",
@@ -2226,7 +1766,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.644133+00:00"
+      "collected_at": "2026-12-09T12:56:53.234865+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 22000 BTUs Midea AI Airvolution Frio 42EFVCB22M5 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 3989.0,
+      "original_price": 5032.68,
+      "reference_price": 5032.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 20.7,
+      "savings": 1043.68,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-midea-ai-airvolution-frio-42efvcb22m5-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:13.658910+00:00"
     },
     {
       "title": "Smart TV LG 55\" 80TSA 4K QNED ThinQ AI...",
@@ -2247,29 +1809,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.427614+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2499.01,
-      "original_price": 3144.66,
-      "reference_price": 3144.66,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.5,
-      "savings": 645.65,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-9000-btus-lg-ai-dual-inverter-voice-frio-s3-q09aa31a-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.292051+00:00"
+      "collected_at": "2026-12-09T12:56:52.232183+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 30000 BTUs Hisense Hi-Efficiency Frio AS-30TW2RKZHB00E - 220V",
@@ -2291,7 +1831,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.143919+00:00"
+      "collected_at": "2026-12-09T12:57:13.500663+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -2313,29 +1853,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:36.693326+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Hi-Efficiency Frio AS-18TW2RWPHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2799.0,
-      "original_price": 3487.38,
-      "reference_price": 3487.38,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.7,
-      "savings": 688.38,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-18000-btus-hisense-hi-efficiency-frio-as-18tw2rwphb00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.509267+00:00"
+      "collected_at": "2026-12-09T12:57:18.663492+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2357,7 +1875,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.485861+00:00"
+      "collected_at": "2026-12-09T12:57:07.475589+00:00"
     },
     {
       "title": "Smart TV TCL 85 Polegadas SQD-Mini LED 4K X11L WiFi Bluetooth Google TV HDR10+ Ultra Slim 85X11L",
@@ -2378,7 +1896,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.630784+00:00"
+      "collected_at": "2026-12-09T12:57:24.799208+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -2400,29 +1918,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.099098+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATCXB-D6DNA3D - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2199.0,
-      "original_price": 2718.3,
-      "reference_price": 2718.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.1,
-      "savings": 519.3,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-cb590n13700-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.278023+00:00"
+      "collected_at": "2026-12-09T12:57:07.337649+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
@@ -2444,29 +1940,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.230081+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2289.0,
-      "original_price": 2821.32,
-      "reference_price": 2821.32,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.9,
-      "savings": 532.32,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-tcl-breezein-ai-frio-tac-12ctg3-inv-i-220v-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.354939+00:00"
+      "collected_at": "2026-12-09T12:57:13.438358+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2488,7 +1962,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.819055+00:00"
+      "collected_at": "2026-12-09T12:57:07.110921+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2510,7 +1984,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.396894+00:00"
+      "collected_at": "2026-12-09T12:57:07.393435+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2532,7 +2006,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.459144+00:00"
+      "collected_at": "2026-12-09T12:57:07.450761+00:00"
     },
     {
       "title": "Smart TV Samsung 75\" Mini LED 4K M75H 2...",
@@ -2553,7 +2027,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.312586+00:00"
+      "collected_at": "2026-12-09T12:56:52.113197+00:00"
     },
     {
       "title": "Smart TV Samsung 65\" Mini LED 4K M75H 2...",
@@ -2575,7 +2049,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.348359+00:00"
+      "collected_at": "2026-12-09T12:56:52.178524+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Kyn Top Frio KNICST12F-02 - 220V",
@@ -2597,20 +2071,20 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.861083+00:00"
+      "collected_at": "2026-12-09T12:57:06.817255+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATBXB-D6DNA3B - 220V",
+      "title": "Ar Condicionado Split Inverter 30000 BTUs Springer Midea Xtreme Save Connect Frio 42AGVCC30M5 - 220V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 2249.01,
-      "original_price": 2718.3,
-      "reference_price": 2718.3,
+      "price": 6099.01,
+      "original_price": 7368.48,
+      "reference_price": 7368.48,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 17.3,
-      "savings": 469.29,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-gwc09atbxb-d6dna3b-220v.html",
+      "difference_pct": 17.2,
+      "savings": 1269.47,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-30000-btus-springer-midea-xtreme-save-connect-frio-42agvcc30m5-220v.html",
       "category": "Climatização",
       "tracked": true,
       "watch_terms": [
@@ -2619,7 +2093,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.223319+00:00"
+      "collected_at": "2026-12-09T12:57:13.621422+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
@@ -2641,7 +2115,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.519753+00:00"
+      "collected_at": "2026-12-09T12:57:07.528383+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 22000 BTUs Springer Midea AirVolution Connect Frio 42AFVCI22S5 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 4379.01,
+      "original_price": 5243.82,
+      "reference_price": 5243.82,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 16.5,
+      "savings": 864.81,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-springer-midea-airvolution-connect-frio-42afvci22s5-220v-1.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:13.641223+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Elgin Eco III Frio 45HJFI09C2WG - 220V",
@@ -2663,7 +2159,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.780913+00:00"
+      "collected_at": "2026-12-09T12:57:06.736986+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 24000 BTUs Agratto Zen Top Frio ZICST24F-02 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 3799.0,
+      "original_price": 4395.18,
+      "reference_price": 4395.18,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 13.6,
+      "savings": 596.18,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-24000-btus-agratto-zen-top-frio-zicst24f-02-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:13.458562+00:00"
     },
     {
       "title": "Smart TV TCL 65\" QLED UHD 4K 65T6C Goog...",
@@ -2684,7 +2202,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.238798+00:00"
+      "collected_at": "2026-12-09T12:56:51.989795+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agrato Kyn Top Frio KNICST9F-02 - 220V",
@@ -2706,7 +2224,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.894517+00:00"
+      "collected_at": "2026-12-09T12:57:06.960492+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2728,7 +2246,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.396091+00:00"
+      "collected_at": "2026-12-09T12:56:49.637609+00:00"
     },
     {
       "title": "Smart TV TCL 85 Polegadas QLED 4K P7L WiFi Bluetooth Google TV HDR10+ 120 Hz VRR AIPQ 85P7L",
@@ -2749,7 +2267,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.576008+00:00"
+      "collected_at": "2026-12-09T12:57:24.765611+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -2771,7 +2289,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.780040+00:00"
+      "collected_at": "2026-12-09T12:56:27.046963+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy S26 Ultra 5G 6.9″ Snapdragon 256GB 12GB",
@@ -2792,7 +2310,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.667438+00:00"
+      "collected_at": "2026-12-09T12:56:26.938898+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -2814,26 +2332,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.539160+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2089.0,
-      "original_price": 2973.9,
-      "reference_price": 2973.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 29.8,
-      "savings": 884.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-16kg-automatica-ciclo-tira-manchas-bwf16ab/10652/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.812722+00:00"
+      "collected_at": "2026-12-09T12:56:56.246120+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -2852,7 +2351,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:51.796046+00:00"
+      "collected_at": "2026-12-09T12:56:38.827533+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -2871,26 +2370,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:52.166041+00:00"
+      "collected_at": "2026-12-09T12:56:38.924395+00:00"
     },
     {
-      "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3049.0,
-      "original_price": 4312.9,
-      "reference_price": 4312.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 29.3,
-      "savings": 1263.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-385l-frost-free-duplex-brm46/10201/inox/110-volts",
-      "category": "Eletrodomésticos",
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 2583.05,
+      "original_price": 2999.0,
+      "reference_price": 3637.55,
+      "reference_kind": "referência atual",
+      "reference_samples": 13,
+      "difference_pct": 29.0,
+      "savings": 1054.5,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-50-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-50p7l-33306/p",
+      "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.317001+00:00"
+      "collected_at": "2026-12-09T12:57:25.248132+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -2909,7 +2408,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.986397+00:00"
+      "collected_at": "2026-12-09T12:57:08.230144+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A57 5G Androi...",
@@ -2928,7 +2427,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.845473+00:00"
+      "collected_at": "2026-12-09T12:56:53.378124+00:00"
     },
     {
       "title": "Placa de Vídeo Asus AMD Radeon RX 9060 XT Dual, 16GB, GDDR6, FSR, Ray Tracing, DUAL-RX9060XT-16G",
@@ -2947,7 +2446,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.232060+00:00"
+      "collected_at": "2026-12-09T12:57:25.590209+00:00"
     },
     {
       "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
@@ -2966,7 +2465,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:33.451809+00:00"
+      "collected_at": "2026-12-09T12:54:37.183699+00:00"
     },
     {
       "title": "Smart TV 4K TCL Advanced QD-Mini LED 98” Polegadas com Google TV, 144Hz VRR, Controle Preciso de Iluminação e Tela HVA",
@@ -2985,26 +2484,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:33.337458+00:00"
-    },
-    {
-      "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1099.9,
-      "original_price": 1518.9,
-      "reference_price": 1518.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.6,
-      "savings": 419.0,
-      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-2-portas-correr-3-gavetas-ilheus-panan-roupeiro/3178/cinamomo-off-white/sem-voltagem",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:24.065240+00:00"
+      "collected_at": "2026-12-09T12:54:36.991486+00:00"
     },
     {
       "title": "Freezer Vertical Multitemperatura Metalfrio 557 Litros VM50AH All Black 220V",
@@ -3023,7 +2503,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.975065+00:00"
+      "collected_at": "2026-12-09T12:57:06.611427+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3042,26 +2522,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.417677+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1659.0,
-      "original_price": 2276.9,
-      "reference_price": 2276.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.1,
-      "savings": 617.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-consul-13kg-automatica-cwh13ab/10514/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:46.729830+00:00"
+      "collected_at": "2026-12-09T12:57:06.899377+00:00"
     },
     {
       "title": "62341-353892",
@@ -3080,7 +2541,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.461033+00:00"
+      "collected_at": "2026-12-09T12:56:29.334629+00:00"
     },
     {
       "title": "Freezer Horizontal Fricon 142 Litros HCEB142 Branco - 110V",
@@ -3099,26 +2560,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.922058+00:00"
-    },
-    {
-      "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1699.0,
-      "original_price": 2308.9,
-      "reference_price": 2308.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 26.4,
-      "savings": 609.9,
-      "url": "https://www.gazin.com.br/produto/freezer-electrolux-143l-1-porta-horizontal-cycle-defrost-he150/6607/branco/220-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.637969+00:00"
+      "collected_at": "2026-12-09T12:57:06.500202+00:00"
     },
     {
       "title": "62343-353899",
@@ -3137,7 +2579,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:52.554457+00:00"
+      "collected_at": "2026-12-09T12:56:38.969142+00:00"
+    },
+    {
+      "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1699.9,
+      "original_price": 2276.9,
+      "reference_price": 2276.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 25.3,
+      "savings": 577.0,
+      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-2-portas-correr-6-gavetas-espelho-movimente-lux-caemmun/8753/freijo-off-white/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:26.217203+00:00"
     },
     {
       "title": "Notebook Acer Travel Mate TMP214 Intel Core i5-1335U 8GB SSD 512GB 14'' Windows 11 Professional",
@@ -3156,7 +2617,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.785929+00:00"
+      "collected_at": "2026-12-09T12:57:02.653966+00:00"
     },
     {
       "title": "62025-177003",
@@ -3175,7 +2636,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:51.873184+00:00"
+      "collected_at": "2026-12-09T12:56:38.851313+00:00"
     },
     {
       "title": "62018-177000",
@@ -3194,7 +2655,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:51.950828+00:00"
+      "collected_at": "2026-12-09T12:56:38.875987+00:00"
     },
     {
       "title": "62359-353903",
@@ -3213,7 +2674,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:52.325867+00:00"
+      "collected_at": "2026-12-09T12:56:38.899338+00:00"
     },
     {
       "title": "Ar Condicionado Elgin Split Hi Wall 300...",
@@ -3232,7 +2693,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.702426+00:00"
+      "collected_at": "2026-12-09T12:56:53.272895+00:00"
     },
     {
       "title": "Smartphone Samsung Galaxy A27 5G Androi...",
@@ -3251,7 +2712,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.880747+00:00"
+      "collected_at": "2026-12-09T12:56:53.396990+00:00"
     },
     {
       "title": "Purificador Electrolux PC01B Água Gelad...",
@@ -3270,7 +2731,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.278073+00:00"
+      "collected_at": "2026-12-09T12:56:52.999652+00:00"
     },
     {
       "title": "62019-177001",
@@ -3289,7 +2750,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:52.466268+00:00"
+      "collected_at": "2026-12-09T12:56:38.947113+00:00"
     },
     {
       "title": "Adega Electrolux WDF29 29 Garrafas com...",
@@ -3308,7 +2769,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.617804+00:00"
+      "collected_at": "2026-12-09T12:56:53.215424+00:00"
     },
     {
       "title": "Cervejeira Fricon Frost Free 569 Litros VCFC569V Preto - 220V",
@@ -3327,7 +2788,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.485136+00:00"
+      "collected_at": "2026-12-09T12:57:06.590592+00:00"
     },
     {
       "title": "Ilha para Congelados Fricon 3,03 Metros Dupla Ação 1163 Litros ICED1163 Preto - 220V",
@@ -3346,7 +2807,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.122097+00:00"
+      "collected_at": "2026-12-09T12:57:06.664835+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -3365,7 +2826,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:25.018147+00:00"
+      "collected_at": "2026-12-09T12:57:08.258952+00:00"
+    },
+    {
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 3637.55,
+      "original_price": 4699.0,
+      "reference_price": 4699.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 22.6,
+      "savings": 1061.45,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:24.696804+00:00"
     },
     {
       "title": "Refrigerador Side By Side LG de 03 Portas Frost Free com 628 Litros InstaView Inox Look - GC-X267GL5",
@@ -3384,7 +2864,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:48.817112+00:00"
+      "collected_at": "2026-12-09T12:54:49.737873+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3403,26 +2883,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.195328+00:00"
-    },
-    {
-      "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 659.0,
-      "original_price": 839.9,
-      "reference_price": 839.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.5,
-      "savings": 180.9,
-      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfi4ba-acendimento-manual-4-bocas-mesa-inox-forno-481l/7106/preto/sem-voltagem",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:48.238856+00:00"
+      "collected_at": "2026-12-09T12:57:13.583920+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AMD Radeon RX 9050 Gaming OC, 8GB, GDDR6, FSR, Ray Tracing, GV-R9050GAMING OC-8GD",
@@ -3441,7 +2902,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.362651+00:00"
+      "collected_at": "2026-12-09T12:57:25.644177+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Consul 189 Litros CVU20MB Branco - 110V",
@@ -3460,7 +2921,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.858971+00:00"
+      "collected_at": "2026-12-09T12:57:07.924541+00:00"
+    },
+    {
+      "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1579.9,
+      "original_price": 2004.0,
+      "reference_price": 2004.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.2,
+      "savings": 424.1,
+      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-3-portas-correr-4-gavetas-buzios-panan-roupeiro/4876/cinamomo-off-white/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:26.400553+00:00"
+    },
+    {
+      "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1249.9,
+      "original_price": 1518.9,
+      "reference_price": 1579.9,
+      "reference_kind": "referência atual",
+      "reference_samples": 3,
+      "difference_pct": 20.9,
+      "savings": 330.0,
+      "url": "https://www.gazin.com.br/produto/guarda-roupa-casal-2-portas-correr-3-gavetas-ilheus-panan-roupeiro/3178/cinamomo-off-white/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:26.322784+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3479,7 +2978,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.941318+00:00"
+      "collected_at": "2026-12-09T12:57:08.044637+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3498,7 +2997,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.487333+00:00"
+      "collected_at": "2026-12-09T12:56:56.175161+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 15 AG15-71P-54J...",
@@ -3517,7 +3016,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.989222+00:00"
+      "collected_at": "2026-12-09T12:56:53.450405+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 15 AG15-71P-54J6 Intel Core i5-13420H 8GB SSD 256GB 16.6'' Linux 64 bits",
@@ -3536,7 +3035,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.701612+00:00"
+      "collected_at": "2026-12-09T12:57:02.619597+00:00"
     },
     {
       "title": "Vitrine Neutra Gelopar Aurora Preta GRNA-140R - 220V",
@@ -3555,7 +3054,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.356693+00:00"
+      "collected_at": "2026-12-09T12:57:06.694879+00:00"
     },
     {
       "title": "Smart TV Samsung 50",
@@ -3574,7 +3073,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.158072+00:00"
+      "collected_at": "2026-12-09T12:56:51.788178+00:00"
     },
     {
       "title": "Smart TV TCL 55\" QLED UHD 4K 55T6C Goog...",
@@ -3593,7 +3092,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.214465+00:00"
+      "collected_at": "2026-12-09T12:56:51.943114+00:00"
     },
     {
       "title": "Ar Condicionado 9000 Btus Split HW Inve...",
@@ -3612,7 +3111,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.535958+00:00"
+      "collected_at": "2026-12-09T12:56:53.150216+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3631,7 +3130,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:23.632869+00:00"
+      "collected_at": "2026-12-09T12:56:26.107685+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 110V",
@@ -3650,7 +3149,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.625826+00:00"
+      "collected_at": "2026-12-09T12:57:07.694268+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3669,7 +3168,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:05.077250+00:00"
+      "collected_at": "2026-12-09T12:57:25.189229+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3688,7 +3187,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.843612+00:00"
+      "collected_at": "2026-12-09T12:57:24.959324+00:00"
     },
     {
       "title": "Geladeira TCL 589 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3707,7 +3206,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.861752+00:00"
+      "collected_at": "2026-12-09T12:57:24.974678+00:00"
     },
     {
       "title": "Expositora Refrigerada Imbera 485 Litros VRS16S Branca - Inverter Bivolt",
@@ -3726,7 +3225,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.229175+00:00"
+      "collected_at": "2026-12-09T12:57:06.541551+00:00"
     },
     {
       "title": "Geladeira Comercial 4 Portas Gelopar GREP-4P 1044 Litros Aço Inox - 220V",
@@ -3745,7 +3244,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.588113+00:00"
+      "collected_at": "2026-12-09T12:57:06.634688+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
@@ -3764,7 +3263,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.572899+00:00"
+      "collected_at": "2026-12-09T12:57:07.599301+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3783,45 +3282,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.522016+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2289.0,
-      "original_price": 2843.76,
-      "reference_price": 2843.76,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.5,
-      "savings": 554.76,
-      "url": "https://www.dufrio.com.br/ar-condicionado-inverter-9000-btus-midea-ecomaster-ia-quentefrio-42ezvqc09m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.247912+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2289.0,
-      "original_price": 2843.76,
-      "reference_price": 2843.76,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.5,
-      "savings": 554.76,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-midea-ia-ecomaster-quentefrio-42ezvqa09m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.301706+00:00"
+      "collected_at": "2026-12-09T12:56:56.213931+00:00"
     },
     {
       "title": "Smart TV TCL 32\" QLED Full HD 32S5K Goo...",
@@ -3840,7 +3301,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.531326+00:00"
+      "collected_at": "2026-12-09T12:56:52.344262+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
@@ -3859,7 +3320,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.733567+00:00"
+      "collected_at": "2026-12-09T12:57:07.819000+00:00"
     },
     {
       "title": "Cervejeira Imbera 810 Litros 2 Portas CCV480S Full Black - 220V",
@@ -3878,26 +3339,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.165468+00:00"
-    },
-    {
-      "title": "Smart TV TCL QD-Mini LED 4K 115\" Polegadas com Dolby Vision IQ, Design sem Bordas e Wi-Fi - 115C7K",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 76999.0,
-      "original_price": 95259.0,
-      "reference_price": 95259.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.2,
-      "savings": 18260.0,
-      "url": "https://site.fastshop.com.br/smart-tv-tcl-qd-mini-led-4k-115--polegadas-com-dolby-vision-iq--design-sem-bordas-e-wi-fi---115c7k-tk115c7kpto_prd-154708/p",
-      "category": "TVs",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:33.627177+00:00"
+      "collected_at": "2026-12-09T12:57:06.713815+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
@@ -3916,7 +3358,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.786146+00:00"
+      "collected_at": "2026-12-09T12:57:07.860736+00:00"
     },
     {
       "title": "Freezer Vertical Imbera 594 Litros Tripla Ação EVZ21 MAX Branco - 220V",
@@ -3935,7 +3377,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.305583+00:00"
+      "collected_at": "2026-12-09T12:57:06.522762+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -3954,7 +3396,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.450441+00:00"
+      "collected_at": "2026-12-09T12:56:49.668186+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3973,7 +3415,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.331129+00:00"
+      "collected_at": "2026-12-09T12:56:49.605381+00:00"
     },
     {
       "title": "Smart TV TCL 50\" QLED 4K 50P7L Google T...",
@@ -3992,7 +3434,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.278671+00:00"
+      "collected_at": "2026-12-09T12:56:52.053944+00:00"
     },
     {
       "title": "Smart TV Samsung 32\" HD H5000F 2025 HDR...",
@@ -4011,26 +3453,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:04.480354+00:00"
-    },
-    {
-      "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2279.0,
-      "original_price": 2778.9,
-      "reference_price": 2778.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.0,
-      "savings": 499.9,
-      "url": "https://www.gazin.com.br/produto/forno-eletrico-de-embutir-80l-electrolux-efficient-com-perfectcook-360-oe8eh/6465/preto/220-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:47.808556+00:00"
+      "collected_at": "2026-12-09T12:56:52.299215+00:00"
     },
     {
       "title": "62064-Branco",
@@ -4049,7 +3472,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.388384+00:00"
+      "collected_at": "2026-12-09T12:56:29.270965+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -4068,7 +3491,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.453045+00:00"
+      "collected_at": "2026-12-09T12:56:56.132714+00:00"
+    },
+    {
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 3552.05,
+      "original_price": 4299.0,
+      "reference_price": 4299.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.4,
+      "savings": 746.95,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluetooth-google-tv-tela-hva-e-hdr10--65t6c-33369/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:24.715186+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
@@ -4087,7 +3529,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.809977+00:00"
+      "collected_at": "2026-12-09T12:57:07.881913+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
@@ -4106,7 +3548,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.834160+00:00"
+      "collected_at": "2026-12-09T12:57:07.899765+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4125,7 +3567,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:05.045634+00:00"
+      "collected_at": "2026-12-09T12:57:25.162722+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
@@ -4144,26 +3586,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.678035+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2199.0,
-      "original_price": 2648.94,
-      "reference_price": 2648.94,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.0,
-      "savings": 449.94,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-midea-ai-airvolution-quentefrio-42efvqa09m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:22.585598+00:00"
+      "collected_at": "2026-12-09T12:57:07.766302+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -4182,7 +3605,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.609436+00:00"
+      "collected_at": "2026-12-09T12:56:56.345052+00:00"
+    },
+    {
+      "title": "Colchão Cama Box Gazin Molas King Size Sweet Dream II 193x203",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 3199.9,
+      "original_price": 3804.9,
+      "reference_price": 3804.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.9,
+      "savings": 605.0,
+      "url": "https://www.gazin.com.br/produto/colchao-cama-box-gazin-molas-king-size-sweet-dream-ii-193x203/11412/sem-cor/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:27.120860+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -4201,7 +3643,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.275128+00:00"
+      "collected_at": "2026-12-09T12:56:49.573755+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -4220,7 +3662,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.504926+00:00"
+      "collected_at": "2026-12-09T12:56:56.196898+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4239,45 +3681,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.655916+00:00"
-    },
-    {
-      "title": "Notebook  Asus Vivobook Go 15 AMD Athlo...",
-      "source": "Nagem",
-      "store_name": "Nagem",
-      "price": 3134.05,
-      "original_price": 3699.0,
-      "reference_price": 3699.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.3,
-      "savings": 564.95,
-      "url": "https://www.nagem.com.br/produto/detalhes/651036/Notebook++Asus+Vivobook+Go+15+AMD+Athlon+Silver+10+2.4GHz+4GB+SSD+128GB+15%2C6%22+Windows+11+Home?utm_source=siteNagem&utm_medium=secaoHome&utm_campaign=ofertaSecao",
-      "category": "Notebooks",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.210953+00:00"
-    },
-    {
-      "title": "Notebook  Asus Vivobook Go 15 AMD Athlon Silver 10 2.4GHz 4GB SSD 128GB 15,6'' Windows 11 Home",
-      "source": "Nagem",
-      "store_name": "Nagem",
-      "price": 3134.05,
-      "original_price": 3699.0,
-      "reference_price": 3699.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.3,
-      "savings": 564.95,
-      "url": "https://www.nagem.com.br/produto/detalhes/651036/Notebook++Asus+Vivobook+Go+15+AMD+Athlon+Silver+10+2.4GHz+4GB+SSD+128GB+15%2C6%27%27+Windows+11+Home",
-      "category": "Notebooks",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.589979+00:00"
+      "collected_at": "2026-12-09T12:57:24.815561+00:00"
     },
     {
       "title": "Refrigerador French Door Pro Series Electrolux de 04 Portas Frost Free com 541 Litros FlexiSpace Black - IQ8IB",
@@ -4296,7 +3700,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:49.087555+00:00"
+      "collected_at": "2026-12-09T12:54:49.871753+00:00"
     },
     {
       "title": "Refrigerador Family Hub Smart French Door Samsung Frost Free com Soundbar 707 Litros Black Inox - RF27",
@@ -4315,7 +3719,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:51:48.799928+00:00"
+      "collected_at": "2026-12-09T12:54:49.727952+00:00"
     },
     {
       "title": "Impressora 3D FDM Bambu Lab A1 Mini Biv...",
@@ -4334,7 +3738,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.438639+00:00"
+      "collected_at": "2026-12-09T12:56:53.607019+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -4353,7 +3757,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.825318+00:00"
+      "collected_at": "2026-12-09T12:57:24.943717+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -4372,7 +3776,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.435748+00:00"
+      "collected_at": "2026-12-09T12:56:56.114755+00:00"
     },
     {
       "title": "Impressora 3D FDM Bambu Lab A1 Bivolt",
@@ -4391,7 +3795,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.505188+00:00"
+      "collected_at": "2026-12-09T12:56:53.630976+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4410,7 +3814,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.603915+00:00"
+      "collected_at": "2026-12-09T12:57:24.782731+00:00"
     },
     {
       "title": "Tablet Samsung Galaxy Tab S10 Lite 5G 1...",
@@ -4429,7 +3833,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.104978+00:00"
+      "collected_at": "2026-12-09T12:56:53.509376+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -4448,7 +3852,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.227472+00:00"
+      "collected_at": "2026-12-09T12:56:49.545339+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
@@ -4467,7 +3871,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:24.757124+00:00"
+      "collected_at": "2026-12-09T12:57:07.840853+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4486,7 +3890,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.684224+00:00"
+      "collected_at": "2026-12-09T12:57:24.831124+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -4505,7 +3909,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.574359+00:00"
+      "collected_at": "2026-12-09T12:56:56.292907+00:00"
     },
     {
       "title": "Notebook  Asus Vivobook Go 15 AMD Ryzen...",
@@ -4524,7 +3928,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:06.337158+00:00"
+      "collected_at": "2026-12-09T12:56:53.568685+00:00"
     },
     {
       "title": "Notebook Lenovo IdeaPad Slim 3 15IRU10 Intel Core 3 100U 8GB SSD 256GB 15,3'' Windows 11 Home",
@@ -4543,7 +3947,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.637981+00:00"
+      "collected_at": "2026-12-09T12:57:02.598727+00:00"
     },
     {
       "title": "Notebook  Asus Vivobook Go 15 AMD Ryzen 5 8GB 256GB SSD Windows 11 Home",
@@ -4562,7 +3966,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:20.674903+00:00"
+      "collected_at": "2026-12-09T12:57:02.609614+00:00"
     },
     {
       "title": "61206-Branco",
@@ -4581,7 +3985,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.638152+00:00"
+      "collected_at": "2026-12-09T12:56:29.435723+00:00"
     },
     {
       "title": "Freezer Vertical Imbera 597 Litros Tripla Ação EVZ21 Max Full Black - 220V",
@@ -4600,7 +4004,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:23.055284+00:00"
+      "collected_at": "2026-12-09T12:57:06.562000+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4619,7 +4023,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.556226+00:00"
+      "collected_at": "2026-12-09T12:56:56.272251+00:00"
+    },
+    {
+      "title": "Smartphone Jovi Y21s 4G 6.8\" Octa Core 256GB Câmera Dupla",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1754.82,
+      "original_price": 1886.9,
+      "reference_price": 1886.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 7.0,
+      "savings": 132.08,
+      "url": "https://www.gazin.com.br/produto/smartphone-jovi-y21s-4g-68-octa-core-256gb-camera-dupla/11401/lilas/quadriband",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:27.082951+00:00"
     },
     {
       "title": "Impressora Multifuncional Epson EcoTank L3351 Colorido Wi-Fi",
@@ -4638,10 +4061,10 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.529810+00:00"
+      "collected_at": "2026-12-09T12:56:26.895377+00:00"
     },
     {
-      "title": "Impressora 3D Bambu Lab A1 Mini Wi-Fi Velocidade 500mm/s",
+      "title": "Impressora 3D Bambu Lab A1 Mini Wi-Fi",
       "source": "Gazin",
       "store_name": "Gazin",
       "price": 2776.78,
@@ -4651,16 +4074,16 @@
       "reference_samples": 1,
       "difference_pct": 7.0,
       "savings": 209.0,
-      "url": "https://www.gazin.com.br/produto/impressora-3d-bambu-lab-a1-mini-wi-fi-velocidade-500mms/11445/branco-cinza/bivolt",
+      "url": "https://www.gazin.com.br/produto/impressora-3d-bambu-lab-a1-mini-wi-fi/11445/branco-cinza/bivolt",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.299286+00:00"
+      "collected_at": "2026-12-09T12:56:26.835838+00:00"
     },
     {
-      "title": "Impressora 3D Bambu Lab A1 Wi-Fi Velocidade 500mm/s",
+      "title": "Impressora 3D Bambu Lab A1 Wi-Fi",
       "source": "Gazin",
       "store_name": "Gazin",
       "price": 3821.74,
@@ -4670,13 +4093,13 @@
       "reference_samples": 1,
       "difference_pct": 7.0,
       "savings": 287.66,
-      "url": "https://www.gazin.com.br/produto/impressora-3d-bambu-lab-a1-wi-fi-velocidade-500mms/11447/branco-cinza/bivolt",
+      "url": "https://www.gazin.com.br/produto/impressora-3d-bambu-lab-a1-wi-fi/11447/branco-cinza/bivolt",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.357203+00:00"
+      "collected_at": "2026-12-09T12:56:26.849672+00:00"
     },
     {
       "title": "Smartphone OPPO A6 Pro 5G 6.57\" Octa Core 256GB 8GB Câmera Dupla",
@@ -4695,7 +4118,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.602064+00:00"
+      "collected_at": "2026-12-09T12:56:26.979880+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Combo AMS Lite Wi-Fi",
@@ -4714,7 +4137,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.329214+00:00"
+      "collected_at": "2026-12-09T12:56:26.806494+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Combo AMS Lite Wi-Fi",
@@ -4733,7 +4156,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:25.393341+00:00"
+      "collected_at": "2026-12-09T12:56:26.821978+00:00"
+    },
+    {
+      "title": "Mais Vendido",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 3429.0,
+      "original_price": 3599.0,
+      "reference_price": 3637.55,
+      "reference_kind": "referência atual",
+      "reference_samples": 13,
+      "difference_pct": 5.7,
+      "savings": 208.55,
+      "url": "https://www.lojatcl.com.br/lava-e-seca-tcl-12kg---7kg-prata-com-cuidado-antialergico-e-refrescar-com-ar-220v-c312wds-33771/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:57:25.072816+00:00"
     },
     {
       "title": "Memória DDR4 16GB 3200MHz Hiksemi Armor, HSC416U32D2",
@@ -4752,7 +4194,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.870115+00:00"
+      "collected_at": "2026-12-09T12:56:49.961552+00:00"
     },
     {
       "title": "Smartphone Motorola Moto G06 Android Te...",
@@ -4771,7 +4213,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.793942+00:00"
+      "collected_at": "2026-12-09T12:56:53.327615+00:00"
     },
     {
       "title": "Smartphone OPPO A5 4G Android Tela 6.67...",
@@ -4790,7 +4232,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.936104+00:00"
+      "collected_at": "2026-12-09T12:56:53.417163+00:00"
     },
     {
       "title": "Smartphone OPPO A60 ColorOS 14 Tela 6.6...",
@@ -4809,7 +4251,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.764709+00:00"
+      "collected_at": "2026-12-09T12:56:53.308502+00:00"
     },
     {
       "title": "Máquina de Costura Singer Facilita Pro...",
@@ -4828,7 +4270,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:05.185296+00:00"
+      "collected_at": "2026-12-09T12:56:52.929773+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4847,7 +4289,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.470096+00:00"
+      "collected_at": "2026-12-09T12:56:56.151011+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4866,7 +4308,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:02.557345+00:00"
+      "collected_at": "2026-12-09T12:56:49.735053+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4885,7 +4327,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:11.591023+00:00"
+      "collected_at": "2026-12-09T12:56:56.314734+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4904,7 +4346,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.880251+00:00"
+      "collected_at": "2026-12-09T12:57:25.000256+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4923,7 +4365,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.900185+00:00"
+      "collected_at": "2026-12-09T12:57:25.038545+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4942,7 +4384,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:55:04.917628+00:00"
+      "collected_at": "2026-12-09T12:57:25.056663+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4961,7 +4403,197 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.968436+00:00"
+      "collected_at": "2026-12-09T12:56:29.647732+00:00"
+    },
+    {
+      "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 839.9,
+      "original_price": null,
+      "reference_price": 609.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfi4ba-acendimento-manual-4-bocas-mesa-inox-forno-481l/7106/preto/sem-voltagem",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.624668+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Suggar Lavamax Eco 20kg Semiautomática com Timer LE200",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 980.9,
+      "original_price": null,
+      "reference_price": 912.24,
+      "reference_kind": "histórico observado",
+      "reference_samples": 32,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-suggar-lavamax-eco-20kg-semiautomatica-com-timer-le200/6756/prata/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.406362+00:00"
+    },
+    {
+      "title": "Cooktop Dako Supreme 5 Bocas Superautomático Mesa de Vidro Mega Chama",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 994.9,
+      "original_price": null,
+      "reference_price": 994.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 15,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/cooktop-dako-supreme-5-bocas-superautomatico-mesa-de-vidro-mega-chama/7097/preto/bivolt",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.494885+00:00"
+    },
+    {
+      "title": "Tanquinho Wanke Tradicional 5kg Semiautomático Agitador Removível",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1052.9,
+      "original_price": null,
+      "reference_price": 1052.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 15,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/tanquinho-wanke-tradicional-5kg-semiautomatico-agitador-removivel/6180/madeira-escura/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.728784+00:00"
+    },
+    {
+      "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1091.9,
+      "original_price": null,
+      "reference_price": 699.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfi4bb-4-bocas-automatico-mesa-de-inox-forno-481l/7171/preto-fosco/bivolt",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.388115+00:00"
+    },
+    {
+      "title": "Micro-ondas Bancada Electrolux 34L Função Tira Odor e Manter Aquecido MEO44",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1095.0,
+      "original_price": null,
+      "reference_price": 1095.0,
+      "reference_kind": "histórico observado",
+      "reference_samples": 15,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/micro-ondas-bancada-electrolux-34l-funcao-tira-odor-e-manter-aquecido-meo44/811/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.781020+00:00"
+    },
+    {
+      "title": "Tanquinho Colormaq EcoMax 20kg Semiautomático Turbilhonamento LCS 20",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1150.9,
+      "original_price": null,
+      "reference_price": 1150.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 15,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/tanquinho-colormaq-ecomax-20kg-semiautomatico-turbilhonamento-lcs-20/7499/prata/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.548028+00:00"
+    },
+    {
+      "title": "Bebedouro de Água Eletrônico Esmaltec 1,8L Sistema Easy Open EGC35B",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1176.9,
+      "original_price": null,
+      "reference_price": 1176.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 20,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/bebedouro-de-agua-eletronico-esmaltec-18l-sistema-easy-open-egc35b/6252/inox/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.765010+00:00"
+    },
+    {
+      "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1435.9,
+      "original_price": null,
+      "reference_price": 899.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/fogao-mueller-5-bocas-mfi5bb-automatico-mesa-de-inox-forno-816l/7226/preto-fosco/bivolt",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.346549+00:00"
+    },
+    {
+      "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2024.9,
+      "original_price": null,
+      "reference_price": 1159.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/fogao-mueller-mfv5bb-5-bocas-automatico-mesa-de-vidro-temperado-com-ultra-chama/6918/preto/bivolt",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.426023+00:00"
     },
     {
       "title": "61928-265241",
@@ -4971,7 +4603,7 @@
       "original_price": null,
       "reference_price": 1961.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 32,
+      "reference_samples": 33,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4980,7 +4612,121 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.517981+00:00"
+      "collected_at": "2026-12-09T12:56:29.387550+00:00"
+    },
+    {
+      "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2778.9,
+      "original_price": null,
+      "reference_price": 1939.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/forno-eletrico-de-embutir-80l-electrolux-efficient-com-perfectcook-360-oe8eh/6465/preto/220-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.510413+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2843.9,
+      "original_price": null,
+      "reference_price": 1689.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-mueller-13kg-automatica-11-programas-mla13/8604/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.564049+00:00"
+    },
+    {
+      "title": "Geladeira Esmaltec 245L Cycle Defrost Inverter ROC31 Pro",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 3183.9,
+      "original_price": null,
+      "reference_price": 1719.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 31,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/geladeira-esmaltec-245l-cycle-defrost-inverter-roc31-pro/8397/branco/110-volts",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.442649+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 3877.9,
+      "original_price": null,
+      "reference_price": 2269.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 88,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-15kg-automatica-cesto-inox-multi-dispenser-bwf15ab/7700/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.316957+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 3909.9,
+      "original_price": null,
+      "reference_price": 2349.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 57,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-electrolux-essential-care-17kg-jetclean-cesto-inox-led17/4798/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.278652+00:00"
+    },
+    {
+      "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 4359.9,
+      "original_price": null,
+      "reference_price": 2239.0,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/freezer-electrolux-315l-1-porta-horizontal-cycle-defrost-inverter-hi330/9000/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.477706+00:00"
     },
     {
       "title": "60933-571765",
@@ -4990,7 +4736,7 @@
       "original_price": null,
       "reference_price": 4769.97,
       "reference_kind": "histórico observado",
-      "reference_samples": 13,
+      "reference_samples": 14,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/notebook-acer-intel-core-i3-1305u-8gb-ddr5-ssd-256gb-15-3-wuxga-ips-linux-ag1551p37dq-571765/p",
@@ -4999,7 +4745,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:53:42.750999+00:00"
+      "collected_at": "2026-12-09T12:56:29.474785+00:00"
     },
     {
       "title": "Placa de Vídeo Asus AMD Radeon RX 9060 XT TUF Gaming OC, 16GB, GDDR6, FSR, Ray Tracing, 90YV0LF0-M0NA00",
@@ -5018,38 +4764,29 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-09T00:54:51.321677+00:00"
-    }
-  ],
-  "active": [
+      "collected_at": "2026-12-09T12:57:25.625719+00:00"
+    },
     {
-      "source": "Loja TCL",
-      "title": "Mais Vendido",
-      "price": 2155.55,
-      "url": "https://www.lojatcl.com.br/ar-condicionado-tcl-split-inverter-9000-btus-frio-hi-wall-smart-funcao-brisa-filtro-6x1-breezein-ai-33646/p",
-      "store_name": "Loja TCL",
-      "official": true,
-      "available": true,
-      "original_price": 2469.0,
-      "product_id": null,
-      "product_key": "sem-marca|mais|vendido",
-      "collected_at": "2026-12-09T00:55:05.159402+00:00",
-      "metadata": {
-        "collector": "retailer",
-        "direct_retailer": true,
-        "catalog_url": "https://www.lojatcl.com.br/"
-      },
-      "baseline_price": 4483.05,
-      "baseline_kind": "mercado_atual",
-      "baseline_samples": 12,
-      "drop_pct": 51.9,
-      "savings": 2327.5,
-      "confidence": "alta",
-      "revalidated": true,
-      "verification_note": "Loja TCL: domínio e preço confirmados novamente",
-      "status": "active"
+      "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 7100.9,
+      "original_price": null,
+      "reference_price": 3879.0,
+      "reference_kind": "histórico observado",
+      "reference_samples": 103,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.gazin.com.br/produto/geladeira-electrolux-490l-frost-free-autosense-inverter-ib7/7491/branco/110-volts",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-09T12:56:41.529094+00:00"
     }
   ],
+  "active": [],
   "notes": [
     "Atualização executada inteiramente nos servidores do GitHub.",
     "As buscas mais pesadas são rotacionadas entre as execuções horárias para manter boa cobertura sem travar a rodada.",
