@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-09T11:22:14.311907Z",
+  "generated_at": "2026-12-10T03:03:43.237285Z",
   "source": "Deal Hunter: Google Flights Explore/Swoop + rechecagem de sinais externos",
   "scan_interval_minutes": 15,
   "origin_codes": [
@@ -8,7 +8,7 @@
     "CGH",
     "VCP",
     "GIG",
-    "MII"
+    "DOU"
   ],
   "hub_codes": [
     "GRU",
@@ -29,15 +29,13 @@
   "active_count": 0,
   "exceptional_count": 0,
   "very_cheap_count": 0,
-  "external_targets": 3,
-  "external_verified": 2,
+  "external_targets": 1,
+  "external_verified": 1,
   "errors": [
-    "discovery MII: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
-    "discovery GRU: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
-    "discovery VCP: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
-    "discovery CGH: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "discovery DOU: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
     "discovery GIG: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
-    "externo GIG-MCO: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result."
+    "discovery CGH: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "discovery VCP: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result."
   ],
   "benchmarks": {
     "domestic": [

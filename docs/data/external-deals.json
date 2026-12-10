@@ -1,21 +1,21 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-09T11:21:59.066222Z",
+  "generated_at": "2026-12-10T03:03:33.998166Z",
   "source": "Sinais públicos de sites especializados em promoções",
-  "signal_count": 11,
+  "signal_count": 17,
   "responding_source_count": 2,
   "source_count": 3,
   "sources": {
     "Secret Flying": {
       "ok": true,
-      "items": 6,
+      "items": 8,
       "status": 200,
       "url": "https://www.secretflying.com/south-america-flight-deals/",
       "message": "ok"
     },
     "Melhores Destinos": {
       "ok": true,
-      "items": 5,
+      "items": 9,
       "status": 200,
       "url": "https://www.melhoresdestinos.com.br/",
       "message": "ok"
@@ -83,23 +83,7 @@
       "origin": "GIG",
       "destination": "MCO",
       "external_signal": true,
-      "availability": "August to September 2027",
-      "airline": "Avianca",
-      "example_dates": [
-        "19th Aug – 2nd Sep",
-        "20th Aug – 1st Sep",
-        "20th Aug – 3rd Sep",
-        "25th Aug – 1st Sep",
-        "25th Aug – 2nd Sep",
-        "25th Aug – 4th Sep",
-        "25th Aug – 5th Sep",
-        "25th Aug – 8th Sep",
-        "26th Aug – 2nd Sep",
-        "26th Aug – 3rd Sep",
-        "26th Aug – 5th Sep",
-        "26th Aug – 6th Sep"
-      ],
-      "error_fare": false
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "Secret Flying",
@@ -113,19 +97,7 @@
       "origin": "GIG",
       "destination": null,
       "external_signal": true,
-      "availability": "February to May 2027",
-      "airline": "Avianca",
-      "example_dates": [
-        "24th Feb – 4th Mar",
-        "26th Feb – 6th Mar",
-        "28th Feb – 8th Mar",
-        "30th Mar – 7th Apr",
-        "23rd Apr – 1st May",
-        "25th Apr – 3rd May",
-        "27th Apr – 5th May",
-        "29th Apr – 7th May"
-      ],
-      "error_fare": false
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "Secret Flying",
@@ -139,27 +111,11 @@
       "origin": "GRU",
       "destination": "ORD",
       "external_signal": true,
-      "availability": "April to May 2027",
-      "airline": "Avianca",
-      "example_dates": [
-        "12th Apr – 1st May",
-        "15th Apr – 1st May",
-        "15th Apr – 2nd May",
-        "15th Apr – 3rd May",
-        "15th Apr – 4th May",
-        "22nd Apr – 1st May",
-        "22nd Apr – 2nd May",
-        "22nd Apr – 3rd May",
-        "22nd Apr – 4th May",
-        "22nd Apr – 6th May",
-        "22nd Apr – 7th May",
-        "22nd Apr – 10th May"
-      ],
-      "error_fare": false
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "Secret Flying",
-      "title": "SUMMER: Business Class from Sao Paulo, Brazil to European cities from only $1002 USD roundtrip (lie-flat seats) (Jul-Aug dates)",
+      "title": "Sao Paulo to",
       "url": "https://www.secretflying.com/posts/business-class-from-sao-paulo-brazil-to-european-cities-from-only-1002-usd-roundtrip/",
       "price": null,
       "currency": null,
@@ -169,26 +125,70 @@
       "origin": null,
       "destination": null,
       "external_signal": true,
-      "availability": "July to August 2020",
-      "airline": "LATAM Airlines",
-      "example_dates": [
-        "26th Jul – 2nd Aug",
-        "27th Jul – 3rd Aug",
-        "31st Jul – 7th Aug",
-        "25th Jul – 1st Aug",
-        "29th Jul – 5th Aug",
-        "30th Jul – 6th Aug"
-      ],
-      "error_fare": false
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "source": "Secret Flying",
+      "title": "Sao Paulo to",
+      "url": "https://www.secretflying.com/posts/business-class-from-sao-paulo-brazil-to-johannesburg-south-africa-from-only-1014-usd-roundtrip/",
+      "price": null,
+      "currency": null,
+      "trip_mode": "unknown",
+      "origin_name": null,
+      "destination_name": null,
+      "origin": null,
+      "destination": null,
+      "external_signal": true,
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "source": "Secret Flying",
+      "title": "Sao Paulo to",
+      "url": "https://www.secretflying.com/posts/business-class-from-sao-paulo-brazil-to-lisbon-portugal-for-only-989-usd-roundtrip/",
+      "price": null,
+      "currency": null,
+      "trip_mode": "unknown",
+      "origin_name": null,
+      "destination_name": null,
+      "origin": null,
+      "destination": null,
+      "external_signal": true,
+      "detail_error": "HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=20)"
     },
     {
       "source": "Melhores Destinos",
-      "title": "há 20 horas Viaje pelo Brasil! Bons preços: voos para Belém do Pará a partir de R$ 442 ida e volta",
+      "title": "Só hoje! Latam e Gol têm passagens aéreas a partir de R$ 286 ida e volta para 53 destinos",
+      "url": "https://www.melhoresdestinos.com.br/promocao/so-hoje-promocao-latam-voos-286-ida-e-volta",
+      "price": 286.0,
+      "currency": "BRL",
+      "trip_mode": "round_trip",
+      "origin_name": null,
+      "destination_name": null,
+      "origin": null,
+      "destination": null,
+      "external_signal": true
+    },
+    {
+      "source": "Melhores Destinos",
+      "title": "há 10 horas Bora pra Minas, uai! Voos para Belo Horizonte em 2027 a partir de R$ 328 ida e volta",
+      "url": "https://www.melhoresdestinos.com.br/promocao/bora-pra-minas-voos-belo-horizonte-383",
+      "price": 328.0,
+      "currency": "BRL",
+      "trip_mode": "round_trip",
+      "origin_name": "há 10 horas Bora pra Minas, uai! Voos",
+      "destination_name": "Belo Horizonte em 2027",
+      "origin": null,
+      "destination": null,
+      "external_signal": true
+    },
+    {
+      "source": "Melhores Destinos",
+      "title": "há 1 dia Viaje pelo Brasil! Bons preços: voos para Belém do Pará a partir de R$ 442 ida e volta",
       "url": "https://www.melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
       "price": 442.0,
       "currency": "BRL",
       "trip_mode": "round_trip",
-      "origin_name": "há 20 horas Viaje pelo Brasil! Bons preços: voos",
+      "origin_name": "há 1 dia Viaje pelo Brasil! Bons preços: voos",
       "destination_name": "Belém do Pará",
       "origin": null,
       "destination": null,
@@ -196,12 +196,25 @@
     },
     {
       "source": "Melhores Destinos",
-      "title": "há 41 minutos Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
+      "title": "há 8 horas Chile! Seleção das passagens mais baratas para Santiago a partir de R$ 1.356 ida e volta",
+      "url": "https://www.melhoresdestinos.com.br/promocao/chile-selecao-das-passagens-mais-baratas-para-santiago-a-partir-de-r-1-356-ida-e-volta",
+      "price": 1356.0,
+      "currency": "BRL",
+      "trip_mode": "round_trip",
+      "origin_name": "há 8 horas Chile! Seleção das passagens mais baratas",
+      "destination_name": "Santiago",
+      "origin": null,
+      "destination": "SCL",
+      "external_signal": true
+    },
+    {
+      "source": "Melhores Destinos",
+      "title": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
       "url": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
       "price": 1901.0,
       "currency": "BRL",
       "trip_mode": "unknown",
-      "origin_name": "há 41 minutos Flórida! Passagens",
+      "origin_name": "Flórida! Passagens",
       "destination_name": "Miami",
       "origin": null,
       "destination": "MIA",
@@ -209,15 +222,28 @@
     },
     {
       "source": "Melhores Destinos",
-      "title": "há 18 horas Big Apple! Passagens de ida e volta para Nova York a partir de R$ 2.749 saindo do Rio e mais cidades",
+      "title": "há 1 dia Big Apple! Passagens de ida e volta para Nova York a partir de R$ 2.749 saindo do Rio e mais cidades",
       "url": "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
       "price": 2749.0,
       "currency": "BRL",
       "trip_mode": "round_trip",
-      "origin_name": "há 18 horas Big Apple! Passagens de ida e volta",
+      "origin_name": "há 1 dia Big Apple! Passagens de ida e volta",
       "destination_name": "Nova York",
       "origin": null,
       "destination": "JFK",
+      "external_signal": true
+    },
+    {
+      "source": "Melhores Destinos",
+      "title": "Espanha! Voos diretos de São Paulo para Madri a partir de R$ 3.406 com bagagem despachada",
+      "url": "https://www.melhoresdestinos.com.br/promocao/espanha-voos-diretos-de-sao-paulo-para-madri-09dez26",
+      "price": 3406.0,
+      "currency": "BRL",
+      "trip_mode": "unknown",
+      "origin_name": "Espanha! Voos diretos de São Paulo",
+      "destination_name": "Madri",
+      "origin": "GRU",
+      "destination": "MAD",
       "external_signal": true
     },
     {
@@ -235,15 +261,15 @@
     },
     {
       "source": "Melhores Destinos",
-      "title": "Cidade Luz na primavera! Passagens de ida e volta para Paris a partir de R$ 4.121 saindo de São Paulo e mais cidades",
-      "url": "https://www.melhoresdestinos.com.br/promocao/cidade-luz-na-primavera-passagens-paris-08dez26",
-      "price": 4121.0,
+      "title": "há 1 hora Japão + Itália! Passagens 2 em 1 para Tóquio com parada em Roma a partir de R$ 7.268 ida e volta",
+      "url": "https://www.melhoresdestinos.com.br/promocao/passagens-2-em-1-japao-italia-7268",
+      "price": 7268.0,
       "currency": "BRL",
       "trip_mode": "round_trip",
-      "origin_name": "Cidade Luz na primavera! Passagens de ida e volta",
-      "destination_name": "Paris",
+      "origin_name": "há 1 hora Japão + Itália! Passagens 2 em 1",
+      "destination_name": "Tóquio com parada em Roma",
       "origin": null,
-      "destination": "CDG",
+      "destination": "FCO",
       "external_signal": true
     }
   ]
