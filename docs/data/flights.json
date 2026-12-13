@@ -1,6 +1,6 @@
 {
   "version": "0.2.0",
-  "generated_at": "2026-12-13T04:54:07.004567Z",
+  "generated_at": "2026-12-13T20:20:34.346062Z",
   "source": "Google Flights via fast-flights + Swoop",
   "algorithm": "Radar robusto: mediana + MAD + percentis + z-score + booking window + histórico + revalidação",
   "origin_count": 11,
@@ -10102,43 +10102,35 @@
   ],
   "new_alerts": [],
   "scan": {
-    "scan_number": 382,
-    "scan_id": "20261213T045407Z-382",
+    "scan_number": 383,
+    "scan_id": "20261213T202034Z-383",
     "origin_codes": [
-      "GRU",
-      "CGH",
-      "VCP"
+      "GIG",
+      "TJL",
+      "ARU"
     ],
     "destination_codes": [
       "FRA"
     ],
     "date_profile": "datas distribuídas até ~9 meses",
     "queries": 30,
-    "regular_results": 12,
+    "regular_results": 7,
     "discovery_results": 0,
     "fallback_results": 0,
-    "results": 12,
+    "results": 7,
     "revalidated": 0,
-    "errors": 18
+    "errors": 10
   },
   "errors": [
-    "GRU-FRA 2026-12-20/2026-12-24: fast-flights: Google document has no flight data script",
-    "GRU-FRA 2027-01-12/2027-01-20: fast-flights: Google returned a provider error",
-    "GRU-FRA 2027-03-13/2027-03-17: fast-flights: Google returned a provider error",
-    "GRU-FRA 2027-06-11/2027-06-15: fast-flights: Google document has no flight data script",
-    "GRU-FRA 2027-06-11/2027-06-19: fast-flights: Google returned a provider error",
-    "GRU-FRA 2027-09-09/2027-09-17: fast-flights: Google returned a provider error",
-    "CGH-FRA 2027-01-12/2027-01-20: fast-flights: Google returned a provider error",
-    "CGH-FRA 2027-03-13/2027-03-17: fast-flights: Google document has no flight data script",
-    "CGH-FRA 2027-03-13/2027-03-21: fast-flights: Google document has no flight data script",
-    "CGH-FRA 2027-09-09/2027-09-13: fast-flights: Google document has no flight data script",
-    "CGH-FRA 2027-06-11/2027-06-19: fast-flights: Google returned a provider error",
-    "CGH-FRA 2027-09-09/2027-09-17: fast-flights: Google returned a provider error",
-    "VCP-FRA 2027-01-12/2027-01-16: fast-flights: Google document has no flight data script",
-    "VCP-FRA 2027-01-12/2027-01-20: fast-flights: Google document has no flight data script",
-    "VCP-FRA 2027-03-13/2027-03-21: fast-flights: Google document has no flight data script",
-    "VCP-FRA 2027-03-13/2027-03-17: fast-flights: Google returned a provider error",
-    "VCP-FRA 2027-06-11/2027-06-15: fast-flights: Google returned a provider error",
-    "VCP-FRA 2027-09-09/2027-09-17: fast-flights: Google document has no flight data script"
+    "GIG-FRA 2026-12-20/2026-12-28: fast-flights: Google returned a provider error",
+    "GIG-FRA 2027-03-13/2027-03-17: fast-flights: Google document has no flight data script",
+    "GIG-FRA 2027-03-13/2027-03-21: fast-flights: Google document has no flight data script",
+    "TJL-FRA 2026-12-20/2026-12-24: fast-flights: Google document has no flight data script",
+    "TJL-FRA 2026-12-20/2026-12-28: fast-flights: Google returned a provider error",
+    "TJL-FRA 2027-03-13/2027-03-17: fast-flights: Google returned a provider error",
+    "TJL-FRA 2027-06-11/2027-06-19: fast-flights: Google document has no flight data script",
+    "ARU-FRA 2026-12-20/2026-12-24: fast-flights: Google returned a provider error",
+    "ARU-FRA 2027-06-11/2027-06-15: fast-flights: Google document has no flight data script",
+    "ARU-FRA 2027-09-09/2027-09-13: fast-flights: Google document has no flight data script"
   ]
 }
