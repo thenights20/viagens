@@ -1555481,6 +1555481,54 @@
           "confirmation": "none",
           "baseline_scope": "histórico geral da rota",
           "record": false
+        },
+        {
+          "origin": "PPB",
+          "destination": "FRA",
+          "departure_date": "2027-09-10",
+          "return_date": "2027-09-18",
+          "airline": "Gol, Lufthansa",
+          "price": 8357.0,
+          "duration": "",
+          "duration_minutes": 0,
+          "stops": "2 escalas",
+          "stops_count": 2,
+          "departure": "",
+          "arrival": "",
+          "url": "https://www.google.com/travel/flights?q=Flights+from+PPB+to+FRA+on+2027-09-10+returning+2027-09-18",
+          "provider": "swoop",
+          "fallback_used": true,
+          "origin_name": "Presidente Venceslau (via Presidente Prudente)",
+          "destination_name": "Frankfurt",
+          "observed_at": "2026-12-14T09:10:02.746567Z",
+          "scan_id": "20261214T091002Z-384",
+          "days_before_departure": 270,
+          "booking_bucket": "61+",
+          "departure_season": "M09",
+          "trip_days": 8,
+          "deal_score": 84,
+          "status": "🔥🔥 SUPER DEAL",
+          "baseline_price": 58708.0,
+          "baseline_kind": "histórico próprio",
+          "discount_pct": 85.8,
+          "savings": 50351.0,
+          "percentile": 0.0,
+          "z_score": -28.59,
+          "history_count": 6,
+          "history_days": 2,
+          "p05": 54525.0,
+          "p10": 54525.0,
+          "p20": 54525.0,
+          "p30": 56616.5,
+          "p50": 58708.0,
+          "lowest_observed": 54525.0,
+          "is_new_low": true,
+          "near_historical_low": true,
+          "confirmation": "none",
+          "baseline_scope": "rota + antecedência 61+",
+          "confirmation_detail": "none",
+          "new_alert": true,
+          "record": true
         }
       ]
     },
@@ -1655617,28 +1655665,27 @@
       ]
     }
   },
-  "last_scan_at": "2026-12-13T20:20:34.346062Z",
+  "last_scan_at": "2026-12-14T09:10:02.746567Z",
   "last_scan": {
-    "scan_number": 383,
-    "scan_id": "20261213T202034Z-383",
+    "scan_number": 384,
+    "scan_id": "20261214T091002Z-384",
     "origin_codes": [
-      "GIG",
-      "TJL",
-      "ARU"
+      "PPB",
+      "MII"
     ],
     "destination_codes": [
       "FRA"
     ],
     "date_profile": "datas distribuídas até ~9 meses",
-    "queries": 30,
-    "regular_results": 7,
+    "queries": 20,
+    "regular_results": 1,
     "discovery_results": 0,
-    "fallback_results": 0,
-    "results": 7,
+    "fallback_results": 1,
+    "results": 1,
     "revalidated": 0,
-    "errors": 10
+    "errors": 24
   },
-  "scan_counter": 383,
+  "scan_counter": 384,
   "alerts": {
     "CGH-PET": {
       "origin": "CGH",
@@ -1659077,6 +1659124,15 @@
       "date": "2026-12-10",
       "departure_date": "2027-01-21",
       "return_date": "2027-01-27"
+    },
+    "PPB-FRA": {
+      "origin": "PPB",
+      "destination": "FRA",
+      "price": 8357.0,
+      "score": 84,
+      "date": "2026-12-14",
+      "departure_date": "2027-09-10",
+      "return_date": "2027-09-18"
     }
   }
 }
