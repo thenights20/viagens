@@ -1,24 +1,26 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-16T06:43:24.235251Z",
+  "generated_at": "2026-12-16T17:37:08.004645Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 0,
-  "strong_count": 0,
-  "critical_count": 0,
+  "active_count": 1,
+  "strong_count": 1,
+  "critical_count": 1,
   "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 0,
-  "queries_this_run": [],
+  "scanner_count": 2,
+  "queries_this_run": [
+    "playstation 5"
+  ],
   "source_health": {
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -34,12 +36,47 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 0,
-      "candidates_seen": 0,
-      "message": "nenhum candidato extremo nesta rodada",
+      "items": 2,
+      "candidates_seen": 2,
+      "message": "scanner rápido",
       "errors": []
     }
   },
-  "validation_errors": [],
-  "bugs": []
+  "validation_errors": [
+    "Amazon Brasil · Base Stand Vertical Compativel C/Playstation 5 Ps5 Slim Fat Pro (Branco): preço não apareceu novamente na página",
+    "Amazon Brasil · Base Stand Vertical Compativel C/Playstation 5 Ps5 Slim Fat Pro (Preto): preço não apareceu novamente na página"
+  ],
+  "bugs": [
+    {
+      "source": "Nagem",
+      "store_name": "Nagem",
+      "title": "Suporte Warrior para Notebook Gamer com 2 Coolers e LED AC267",
+      "price": 142.41,
+      "original_price": 149.9,
+      "reference_price": 149.9,
+      "url": "https://www.nagem.com.br/produto/detalhes/537021/Suporte+Warrior+para+Notebook+Gamer+com+2+Coolers+e+LED+AC267",
+      "category": "Notebooks",
+      "available": true,
+      "trusted": true,
+      "revalidated": false,
+      "collector": "radar-historico",
+      "collected_at": "2026-12-16T06:44:16.808208+00:00",
+      "bug_score": 100,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "Notebook gamer",
+      "baseline_price": 2800.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 94.9,
+      "savings": 2657.59,
+      "reasons": [
+        "95% abaixo de piso conservador da categoria",
+        "preço impossível para a faixa de Notebook gamer",
+        "vendedor/loja com sinal de confiança"
+      ],
+      "first_seen": "2026-12-16T17:37:08.004645Z",
+      "last_seen": "2026-12-16T17:37:08.004645Z",
+      "sightings": 1,
+      "fresh": true
+    }
+  ]
 }
