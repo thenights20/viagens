@@ -1,26 +1,28 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-16T17:37:08.004645Z",
+  "generated_at": "2026-12-16T23:35:25.952808Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
-  "strong_count": 1,
-  "critical_count": 1,
-  "confirmed_count": 0,
+  "active_count": 2,
+  "strong_count": 2,
+  "critical_count": 2,
+  "confirmed_count": 1,
   "sensor_bug_count": 0,
-  "scanner_count": 2,
+  "scanner_count": 5,
   "queries_this_run": [
-    "playstation 5"
+    "microondas",
+    "smart tv 50",
+    "smart tv 65"
   ],
   "source_health": {
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -36,17 +38,50 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 2,
-      "candidates_seen": 2,
+      "items": 5,
+      "candidates_seen": 5,
       "message": "scanner rápido",
       "errors": []
     }
   },
   "validation_errors": [
-    "Amazon Brasil · Base Stand Vertical Compativel C/Playstation 5 Ps5 Slim Fat Pro (Branco): preço não apareceu novamente na página",
-    "Amazon Brasil · Base Stand Vertical Compativel C/Playstation 5 Ps5 Slim Fat Pro (Preto): preço não apareceu novamente na página"
+    "Amazon Brasil · Sanremo - Tampa Plástica para Micro-ondas, Linha Casar: preço não apareceu novamente na página",
+    "Amazon Brasil · Tampa Microondas Anti-Respingo BPA Free com Alça e Ventilação: preço não apareceu novamente na página",
+    "Amazon Brasil · Tampa Protetora para Micro-ondas 26 cm Livre de BPA | Protetor Anti-Respingos Reutilizável com Saída de Vapor | Tampa para Aquecer Alimentos em Plástico Resistente: preço não apareceu novamente na página",
+    "Amazon Brasil · ELG Suporte de Parede Articulado para TV 26 a 65 Polegadas Braço 41,4cm: preço não apareceu novamente na página"
   ],
   "bugs": [
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "ELG Suporte de Parede Articulado para TV 26 a 65 Polegadas Braço 41,4cm",
+      "price": 102.0,
+      "original_price": 132.72,
+      "url": "https://www.amazon.com.br/ELG-FULL40_PRO-Multiarticulado-Movimenta%C3%A7%C3%A3o-Comprimento/dp/B07V59H2JJ/ref=sr_1_42",
+      "search_query": "smart tv 50",
+      "available": true,
+      "trusted": false,
+      "revalidated": true,
+      "collector": "fast-market-scan",
+      "bug_score": 100,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "TV 65 polegadas",
+      "category": "TVs",
+      "baseline_price": 1800.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 94.3,
+      "savings": 1698.0,
+      "reasons": [
+        "94% abaixo de piso conservador da categoria",
+        "preço impossível para a faixa de TV 65 polegadas",
+        "preço reaberto e confirmado"
+      ],
+      "verification_note": "preço confirmado; vendedor precisa conferência manual",
+      "first_seen": "2026-12-16T23:35:25.952808Z",
+      "last_seen": "2026-12-16T23:35:25.952808Z",
+      "sightings": 1,
+      "fresh": true
+    },
     {
       "source": "Nagem",
       "store_name": "Nagem",
@@ -60,7 +95,7 @@
       "trusted": true,
       "revalidated": false,
       "collector": "radar-historico",
-      "collected_at": "2026-12-16T06:44:16.808208+00:00",
+      "collected_at": "2026-12-16T18:07:41.552549+00:00",
       "bug_score": 100,
       "bug_status": "🚨 BUG PROVÁVEL",
       "category_rule": "Notebook gamer",
@@ -74,9 +109,9 @@
         "vendedor/loja com sinal de confiança"
       ],
       "first_seen": "2026-12-16T17:37:08.004645Z",
-      "last_seen": "2026-12-16T17:37:08.004645Z",
-      "sightings": 1,
-      "fresh": true
+      "last_seen": "2026-12-16T23:35:25.952808Z",
+      "sightings": 2,
+      "fresh": false
     }
   ]
 }
