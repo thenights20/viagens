@@ -1,16 +1,16 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-17T10:32:53.334566Z",
+  "generated_at": "2026-12-17T16:57:27.983399Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
-  "strong_count": 1,
-  "critical_count": 1,
-  "confirmed_count": 1,
+  "active_count": 0,
+  "strong_count": 0,
+  "critical_count": 0,
+  "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 1,
+  "scanner_count": 3,
   "queries_this_run": [
-    "notebook gamer"
+    "lava e seca"
   ],
   "source_health": {
     "Magalu": {
@@ -36,47 +36,16 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 1,
-      "candidates_seen": 1,
+      "items": 3,
+      "candidates_seen": 3,
       "message": "scanner rápido",
       "errors": []
     }
   },
   "validation_errors": [
-    "Amazon Brasil · C3Tech Base para notebook Gamer NBC-100BK 17,3\" Refrigerada, 4 Ventiladores, Led Azul, controle de velocidade, regulagem de altura em 5 posições, Display digital em LCD: preço não apareceu novamente na página"
+    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página",
+    "Amazon Brasil · Mop Lava e Seca, conjunto balde esfregão auto espremível, MOP7740, Flash Limp - PP Verde: preço não apareceu novamente na página",
+    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página"
   ],
-  "bugs": [
-    {
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
-      "price": 334.14,
-      "original_price": 6361.9,
-      "reference_price": 6361.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
-      "category": "Eletrodomésticos",
-      "available": true,
-      "trusted": true,
-      "revalidated": true,
-      "collector": "radar-historico",
-      "collected_at": "2026-12-17T06:06:32.092661+00:00",
-      "bug_score": 100,
-      "bug_status": "🚨 BUG PROVÁVEL",
-      "category_rule": "Geladeira",
-      "baseline_price": 6361.9,
-      "baseline_kind": "histórico/mercado",
-      "drop_pct": 94.7,
-      "savings": 6027.76,
-      "reasons": [
-        "95% abaixo de histórico/mercado",
-        "preço impossível para a faixa de Geladeira",
-        "preço reaberto e confirmado",
-        "vendedor/loja com sinal de confiança"
-      ],
-      "first_seen": "2026-12-17T10:32:53.334566Z",
-      "last_seen": "2026-12-17T10:32:53.334566Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ]
+  "bugs": []
 }
