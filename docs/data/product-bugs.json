@@ -1,29 +1,27 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-17T20:53:50.910764Z",
+  "generated_at": "2026-12-18T00:01:39.574210Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 0,
-  "strong_count": 0,
-  "critical_count": 0,
-  "confirmed_count": 0,
+  "active_count": 4,
+  "strong_count": 1,
+  "critical_count": 1,
+  "confirmed_count": 1,
   "sensor_bug_count": 0,
-  "scanner_count": 10,
+  "scanner_count": 25,
   "queries_this_run": [
-    "geladeira",
-    "lava e seca",
-    "nintendo switch 2",
-    "notebook gamer"
+    "estante tv",
+    "painel tv"
   ],
   "source_health": {
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -39,23 +37,141 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 10,
-      "candidates_seen": 10,
+      "items": 25,
+      "candidates_seen": 25,
       "message": "scanner rápido",
       "errors": []
     }
   },
   "validation_errors": [
-    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página",
-    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página",
-    "Amazon Brasil · Neutralizador De Odores, Soin, Secar, Geladeira, 38 Gramas: preço não apareceu novamente na página",
-    "Amazon Brasil · Pastilhas Efervescentes para Limpeza de Máquina de Lavar | Kit 12 Pastilhas | Remove Resíduos e Reduz Odores | Lava e Seca: preço não apareceu novamente na página",
-    "Amazon Brasil · C3Tech Base para notebook Gamer NBC-100BK 17,3\" Refrigerada, 4 Ventiladores, Led Azul, controle de velocidade, regulagem de altura em 5 posições, Display digital em LCD: preço não apareceu novamente na página",
-    "Amazon Brasil · Kit 3 Potes Herméticos para Geladeira com Escorredor Removível, Organizadores de Alimentos, Frutas e Verduras, Recipientes para Armazenamento e Organização da Cozinha: preço não apareceu novamente na página",
-    "Amazon Brasil · C3Tech Base para Notebook Gamer NBC-70BK ate 15,6\" Preto Com 5 opções de inclinação 6 ventiladores Painel digital para controle iluminação em LED: preço não apareceu novamente na página",
-    "Amazon Brasil · Cartão Nintendo Switch 2 Samsung microSD Express 256 GB: preço não apareceu novamente na página",
-    "Amazon Brasil · Mario Kart World - Nintendo Switch 2: preço não apareceu novamente na página",
-    "Amazon Brasil · Mario Kart World - Nintendo Switch 2: preço não apareceu novamente na página"
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel de TV Noruega Moderno Até 50 Polegadas com Prateleira Decorativa Cor: Off/Freijo: preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel TV até 55 Polegadas Matt com porta Off white/Nature - JM Casa dos Moveis: preço não apareceu novamente na página"
   ],
-  "bugs": []
+  "bugs": [
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend)",
+      "price": 208.9,
+      "original_price": 219.9,
+      "url": "https://www.amazon.com.br/Painel-Frisado-Polegadas-Prateleira-120x90/dp/B0HK5JKNM1/ref=sr_1_8",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": true,
+      "collector": "fast-market-scan",
+      "bug_score": 97,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 79.1,
+      "savings": 791.1,
+      "reasons": [
+        "79% abaixo de piso conservador da categoria",
+        "preço impossível para a faixa de TV 50 polegadas",
+        "preço reaberto e confirmado"
+      ],
+      "verification_note": "preço confirmado; vendedor precisa conferência manual",
+      "first_seen": "2026-12-18T00:01:39.574210Z",
+      "last_seen": "2026-12-18T00:01:39.574210Z",
+      "sightings": 1,
+      "fresh": true
+    },
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Suspenso Para Tv sala quarto Até 50 Polegadas (OFF NATURE)",
+      "price": 272.65,
+      "original_price": 287.0,
+      "url": "https://www.amazon.com.br/Painel-Suspenso-quarto-Polegadas-NATURE/dp/B0H3WL7RV3/ref=sr_1_5",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": false,
+      "collector": "fast-market-scan",
+      "bug_score": 66,
+      "bug_status": "🟢 SUSPEITO",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 72.7,
+      "savings": 727.35,
+      "reasons": [
+        "73% abaixo de piso conservador da categoria",
+        "muito abaixo do piso conservador de TV 50 polegadas"
+      ],
+      "first_seen": "2026-12-18T00:01:39.574210Z",
+      "last_seen": "2026-12-18T00:01:39.574210Z",
+      "sightings": 1,
+      "fresh": true
+    },
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Suspenso Para Tv sala quarto Até 50 Polegadas (OFF NATURE)",
+      "price": 272.65,
+      "original_price": 287.0,
+      "url": "https://www.amazon.com.br/Painel-Suspenso-quarto-Polegadas-NATURE/dp/B0H3WL7RV3/ref=cs_sr_dp",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": false,
+      "collector": "fast-market-scan",
+      "bug_score": 66,
+      "bug_status": "🟢 SUSPEITO",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 72.7,
+      "savings": 727.35,
+      "reasons": [
+        "73% abaixo de piso conservador da categoria",
+        "muito abaixo do piso conservador de TV 50 polegadas"
+      ],
+      "first_seen": "2026-12-18T00:01:39.574210Z",
+      "last_seen": "2026-12-18T00:01:39.574210Z",
+      "sightings": 1,
+      "fresh": true
+    },
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Âmbar Para TVs Até 65 Polegadas - Bechara Off-White/Cinamomo/Ripado",
+      "price": 508.24,
+      "original_price": 574.98,
+      "url": "https://www.amazon.com.br/Painel-paraTv-Polegadas-Offwhite-Cinamomo/dp/B084ZTZYPS/ref=sr_1_46",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": false,
+      "collector": "fast-market-scan",
+      "bug_score": 66,
+      "bug_status": "🟢 SUSPEITO",
+      "category_rule": "TV 65 polegadas",
+      "category": "TVs",
+      "baseline_price": 1800.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 71.8,
+      "savings": 1291.76,
+      "reasons": [
+        "72% abaixo de piso conservador da categoria",
+        "muito abaixo do piso conservador de TV 65 polegadas"
+      ],
+      "first_seen": "2026-12-18T00:01:39.574210Z",
+      "last_seen": "2026-12-18T00:01:39.574210Z",
+      "sightings": 1,
+      "fresh": true
+    }
+  ]
 }
