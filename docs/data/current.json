@@ -1,16 +1,16 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-19T06:29:24.730997+00:00",
+  "generated_at": "2026-12-19T13:26:51.889881+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 1,
-  "observed_count": 208,
-  "product_count": 206,
-  "tracked_count": 39,
+  "active_count": 3,
+  "observed_count": 299,
+  "product_count": 298,
+  "tracked_count": 50,
   "configured_source_count": 15,
-  "responding_source_count": 7,
+  "responding_source_count": 8,
   "source_health": {
     "Shopee": {
       "ok": false,
@@ -18,9 +18,9 @@
       "items": 0
     },
     "Mercado Livre": {
-      "ok": false,
-      "message": "API 403: autenticação Mercado Livre não configurada",
-      "items": 0
+      "ok": true,
+      "message": "navegador",
+      "items": 97
     },
     "Amazon Brasil": {
       "ok": false,
@@ -30,17 +30,12 @@
     "Fast Shop": {
       "ok": true,
       "message": "vendedor oficial confirmado no produto",
-      "items": 8
+      "items": 5
     },
     "Magalu": {
       "ok": false,
       "message": "nenhum item do vendedor oficial",
       "items": 0
-    },
-    "Fujioka": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 16
     },
     "Gazin": {
       "ok": true,
@@ -52,19 +47,14 @@
       "message": "nenhum item carregado",
       "items": 0
     },
+    "Fujioka": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 17
+    },
     "Casas Bahia": {
       "ok": false,
       "message": "nenhum candidato oficial",
-      "items": 0
-    },
-    "Miranda": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 18
-    },
-    "Pichau": {
-      "ok": false,
-      "message": "nenhum item carregado",
       "items": 0
     },
     "Dufrio": {
@@ -72,15 +62,25 @@
       "message": "varejista direto",
       "items": 59
     },
-    "Loja TCL": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 24
+    "Pichau": {
+      "ok": false,
+      "message": "nenhum item carregado",
+      "items": 0
     },
     "TerabyteShop": {
       "ok": true,
       "message": "varejista direto",
       "items": 36
+    },
+    "Loja TCL": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 20
+    },
+    "Miranda": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 18
     },
     "KaBuM!": {
       "ok": false,
@@ -487,7 +487,7 @@
       "original_price": 1653.86,
       "reference_price": 2544.32,
       "reference_kind": "histórico observado",
-      "reference_samples": 70,
+      "reference_samples": 69,
       "difference_pct": 56.8,
       "savings": 1444.33,
       "url": "https://www.terabyteshop.com.br/produto/27612/processador-intel-core-i5-14400f-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400f",
@@ -496,7 +496,45 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": true,
-      "collected_at": "2026-12-19T06:27:12.454154+00:00"
+      "collected_at": "2026-12-19T13:24:27.297470+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1399.99,
+      "original_price": 1933.9,
+      "reference_price": 3176.46,
+      "reference_kind": "histórico observado",
+      "reference_samples": 63,
+      "difference_pct": 55.9,
+      "savings": 1776.47,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-19T13:24:27.774800+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 14700F, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 3643.54,
+      "reference_price": 3643.54,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 47.9,
+      "savings": 1743.55,
+      "url": "https://www.terabyteshop.com.br/produto/27113/processador-intel-core-i7-14700f-34-ghz-54ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-19T13:24:27.521371+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001084WOF",
@@ -517,7 +555,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.615120+00:00"
+      "collected_at": "2026-12-19T13:24:27.439376+00:00"
     },
     {
       "title": "Processador AMD Ryzen 9 7900X 4.7GHz (5.6GHz Turbo), 12-Cores 24-Threads, AM5, Sem Cooler, 100-100000589WOF",
@@ -538,7 +576,91 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.291682+00:00"
+      "collected_at": "2026-12-19T13:24:27.902497+00:00"
+    },
+    {
+      "title": "iPhone 15 Pro Max",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-15-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D25767840%26applied_value_name%3DiPhone+15+Pro+Max%26applied_value_order%3D19%26applied_value_results%3D21%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.626129+00:00"
+    },
+    {
+      "title": "iPhone 14 Pro Max",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-14-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D13188535%26applied_value_name%3DiPhone+14+Pro+Max%26applied_value_order%3D15%26applied_value_results%3D21%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.645619+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro Max",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-18-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D87388216%26applied_value_name%3DiPhone+18+Pro+Max%26applied_value_order%3D28%26applied_value_results%3D18%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.669847+00:00"
+    },
+    {
+      "title": "iPhone 17 Pro",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-17-pro/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D59462442%26applied_value_name%3DiPhone+17+Pro%26applied_value_order%3D25%26applied_value_results%3D18%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.697889+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG AI Smart Inverter Voice Frio S3UQ12JA31E.EB2GAM1 - 220V",
@@ -560,7 +682,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:00.029888+00:00"
+      "collected_at": "2026-12-19T13:24:05.602161+00:00"
     },
     {
       "title": "Processador Intel Core i9 12900KF 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900KF",
@@ -579,7 +701,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.828349+00:00"
+      "collected_at": "2026-12-19T13:24:27.675132+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 7 265F Otimizado para IA, 2.4Ghz (5.3Ghz Turbo), Série 2, 20-Cores 20-Threads, LGA 1851, BX80768265F",
@@ -598,7 +720,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.935378+00:00"
+      "collected_at": "2026-12-19T13:24:27.741397+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -617,7 +739,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.506602+00:00"
+      "collected_at": "2026-12-19T13:24:06.172670+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700F 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700F",
@@ -636,7 +758,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.811852+00:00"
+      "collected_at": "2026-12-19T13:24:27.656370+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900K, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900K",
@@ -655,7 +777,45 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.530349+00:00"
+      "collected_at": "2026-12-19T13:24:27.374284+00:00"
+    },
+    {
+      "title": "iPhone Air 1 TB - Branco-nuvem - somente eSIM - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 6299.0,
+      "original_price": 13499.0,
+      "reference_price": 13499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 53.3,
+      "savings": 7200.0,
+      "url": "https://www.mercadolivre.com.br/iphone-air-1tb-branco-nuvem-somente-esim-distribuidor-autorizado/p/MLB1054107091#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB4199957665&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.473662+00:00"
+    },
+    {
+      "title": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 5669.0,
+      "original_price": 11999.0,
+      "reference_price": 11999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 52.8,
+      "savings": 6330.0,
+      "url": "https://www.mercadolivre.com.br/iphone-air-512gb-dourado-claro-somente-esim-distribuidor-autorizado/p/MLB1054107103#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5687309386&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.450579+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900KF, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900KF",
@@ -674,7 +834,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.261198+00:00"
+      "collected_at": "2026-12-19T13:24:27.874249+00:00"
     },
     {
       "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
@@ -693,7 +853,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.655990+00:00"
+      "collected_at": "2026-12-19T13:23:41.851666+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700K 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler, BX8071512700K",
@@ -712,7 +872,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.445678+00:00"
+      "collected_at": "2026-12-19T13:24:28.000613+00:00"
+    },
+    {
+      "title": "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 3636.0,
+      "original_price": 7209.0,
+      "reference_price": 7209.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 49.6,
+      "savings": 3573.0,
+      "url": "https://www.mercadolivre.com.br/apple-iphone-15-128-gb-azul-distribuidor-autorizado/p/MLB1027172667#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB4408547152&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.493329+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 9600X, 3.9GHz (5.4GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100001405WOF - Open Box",
@@ -731,7 +910,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.043651+00:00"
+      "collected_at": "2026-12-19T13:24:27.807571+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 225, Otimizado para IA, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851, BX80768225",
@@ -750,7 +929,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.513748+00:00"
+      "collected_at": "2026-12-19T13:24:27.358051+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
@@ -769,7 +948,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.329488+00:00"
+      "collected_at": "2026-12-19T13:23:42.329830+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 9 285K, Otimizado para IA, 3.7 Ghz (5.7Ghz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285K",
@@ -788,7 +967,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.019204+00:00"
+      "collected_at": "2026-12-19T13:24:27.791343+00:00"
+    },
+    {
+      "title": "Apple iPhone 15 (256 GB) - Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 4369.0,
+      "original_price": 8095.0,
+      "reference_price": 8095.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 46.0,
+      "savings": 3726.0,
+      "url": "https://www.mercadolivre.com.br/apple-iphone-15-256-gb-preto-distribuidor-autorizado/p/MLB1027172669#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=9&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5144702975&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.534738+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
@@ -807,7 +1005,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.119224+00:00"
+      "collected_at": "2026-12-19T13:24:05.893595+00:00"
+    },
+    {
+      "title": "iPhone 16e (128 GB) - Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 3157.0,
+      "original_price": 5799.0,
+      "reference_price": 5799.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 45.6,
+      "savings": 2642.0,
+      "url": "https://www.mercadolivre.com.br/iphone-16e-128-gb-preto-distribuidor-autorizado/p/MLB1046215784#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB3986439067&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.328944+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 250KF Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250KF",
@@ -826,7 +1043,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.845087+00:00"
+      "collected_at": "2026-12-19T13:24:27.692463+00:00"
+    },
+    {
+      "title": "Smartphone OPPO A6 Pro 5G 6.57\" Octa Core 256GB 8GB Câmera Dupla",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 4276.14,
+      "original_price": 4598.0,
+      "reference_price": 7655.0,
+      "reference_kind": "referência atual",
+      "reference_samples": 3,
+      "difference_pct": 44.1,
+      "savings": 3378.86,
+      "url": "https://www.gazin.com.br/produto/smartphone-oppo-a6-pro-5g-657-octa-core-256gb-8gb-camera-dupla/11420/azul/quadriband",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:23:23.679536+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
@@ -845,7 +1081,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.914309+00:00"
+      "collected_at": "2026-12-19T13:23:42.717302+00:00"
     },
     {
       "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
@@ -864,7 +1100,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.581671+00:00"
+      "collected_at": "2026-12-19T13:23:42.954895+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -883,26 +1119,957 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.131672+00:00"
+      "collected_at": "2026-12-19T13:23:42.221538+00:00"
     },
     {
-      "title": "Use o cupom PRESENTE",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 3059.1,
-      "original_price": 4199.0,
-      "reference_price": 5328.55,
-      "reference_kind": "histórico observado",
-      "reference_samples": 84,
-      "difference_pct": 42.6,
-      "savings": 2269.45,
-      "url": "https://www.lojatcl.com.br/smart-tv-semp-65-polegadas-led-4k-s62r-roku-tv-wi-fi-hdr10-dolby-audio-brilho-ate-280-nits-65s62r-33496/p",
+      "title": "Celulares e Telefones",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://www.mercadolivre.com.br/c/celulares-e-telefones",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.101584+00:00"
+      "collected_at": "2026-12-19T13:20:35.791314+00:00"
+    },
+    {
+      "title": "Celulares e Smartphones",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.836433+00:00"
+    },
+    {
+      "title": "Celulares e TelefonesCelulares e Smartphones",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone#results",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.864274+00:00"
+    },
+    {
+      "title": "Mais de 5% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_5-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D5-100%26applied_value_name%3DMais+de+5%25+OFF%26applied_value_order%3D1%26applied_value_results%3D68%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.891042+00:00"
+    },
+    {
+      "title": "Mais de 10% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_10-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D10-100%26applied_value_name%3DMais+de+10%25+OFF%26applied_value_order%3D2%26applied_value_results%3D53%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.916959+00:00"
+    },
+    {
+      "title": "Mais de 15% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_15-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D15-100%26applied_value_name%3DMais+de+15%25+OFF%26applied_value_order%3D3%26applied_value_results%3D43%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.953618+00:00"
+    },
+    {
+      "title": "Mais de 20% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_20-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D20-100%26applied_value_name%3DMais+de+20%25+OFF%26applied_value_order%3D4%26applied_value_results%3D30%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:35.982315+00:00"
+    },
+    {
+      "title": "Mais de 25% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_25-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D25-100%26applied_value_name%3DMais+de+25%25+OFF%26applied_value_order%3D5%26applied_value_results%3D14%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.035592+00:00"
+    },
+    {
+      "title": "Mais de 30% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_30-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D30-100%26applied_value_name%3DMais+de+30%25+OFF%26applied_value_order%3D6%26applied_value_results%3D12%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.082123+00:00"
+    },
+    {
+      "title": "Mais de 40% OFF",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Discount_40-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescontos%26applied_filter_order%3D3%26applied_value_id%3D40-100%26applied_value_name%3DMais+de+40%25+OFF%26applied_value_order%3D7%26applied_value_results%3D11%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.099662+00:00"
+    },
+    {
+      "title": "Parcelamento sem juros",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Installments_NoInterest_NoIndex_True#applied_filter_id%3Dinstallments%26applied_filter_name%3DPagamento%26applied_filter_order%3D5%26applied_value_id%3Dno_interest%26applied_value_name%3DParcelamento+sem+juros%26applied_value_order%3D1%26applied_value_results%3D1146%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.151157+00:00"
+    },
+    {
+      "title": "Full",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Frete_Full_NoIndex_True#applied_filter_id%3Dshipping%26applied_filter_name%3DTipo+de+envio%26applied_filter_order%3D6%26applied_value_id%3Dfulfillment%26applied_value_name%3DFull%26applied_value_order%3D1%26applied_value_results%3D37%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.173652+00:00"
+    },
+    {
+      "title": "Grátis",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_CustoFrete_Gratis_NoIndex_True#applied_filter_id%3Dshipping_cost%26applied_filter_name%3DCusto+de+envio%26applied_filter_order%3D7%26applied_value_id%3Dfree%26applied_value_name%3DGr%C3%A1tis%26applied_value_order%3D1%26applied_value_results%3D2298%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.191855+00:00"
+    },
+    {
+      "title": "Somente lojas oficiais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_Loja_all_NoIndex_True#applied_filter_id%3Dofficial_store%26applied_filter_name%3DLojas+oficiais%26applied_filter_order%3D8%26applied_value_id%3Dall%26applied_value_name%3DSomente+lojas+oficiais%26applied_value_order%3D1%26applied_value_results%3D377%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.242532+00:00"
+    },
+    {
+      "title": "São Paulo",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUFNBT085N2E4#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUFNBT085N2E4%26applied_value_name%3DS%C3%A3o+Paulo%26applied_value_order%3D25%26applied_value_results%3D524%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.266681+00:00"
+    },
+    {
+      "title": "Minas Gerais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUE1JTlMxNTAyZA#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUE1JTlMxNTAyZA%26applied_value_name%3DMinas+Gerais%26applied_value_order%3D12%26applied_value_results%3D181%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.286240+00:00"
+    },
+    {
+      "title": "Rio de Janeiro",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUFJJT08xODM5Zg#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUFJJT08xODM5Zg%26applied_value_name%3DRio+de+Janeiro%26applied_value_order%3D18%26applied_value_results%3D172%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.302490+00:00"
+    },
+    {
+      "title": "Rio Grande do Sul",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUFJJT0xkYzM0#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUFJJT0xkYzM0%26applied_value_name%3DRio+Grande+do+Sul%26applied_value_order%3D20%26applied_value_results%3D112%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.337087+00:00"
+    },
+    {
+      "title": "Bahia",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUEJBSEFlYmEx#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUEJBSEFlYmEx%26applied_value_name%3DBahia%26applied_value_order%3D4%26applied_value_results%3D84%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.362039+00:00"
+    },
+    {
+      "title": "Santa Catarina",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUFNBTkE5Nzc4#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUFNBTkE5Nzc4%26applied_value_name%3DSanta+Catarina%26applied_value_order%3D23%26applied_value_results%3D68%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.377268+00:00"
+    },
+    {
+      "title": "Paraná",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUFBBUkExODBlZA#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUFBBUkExODBlZA%26applied_value_name%3DParan%C3%A1%26applied_value_order%3D13%26applied_value_results%3D52%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.390116+00:00"
+    },
+    {
+      "title": "Ceará",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUENFQUExNzkyZQ#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUENFQUExNzkyZQ%26applied_value_name%3DCear%C3%A1%26applied_value_order%3D5%26applied_value_results%3D48%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.403143+00:00"
+    },
+    {
+      "title": "Mato Grosso",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_NoIndex_True_pickup*state_TUxCUE1BVE9jZDY0#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetirada+gr%C3%A1tis%26applied_filter_order%3D9%26applied_value_id%3DTUxCUE1BVE9jZDY0%26applied_value_name%3DMato+Grosso%26applied_value_order%3D10%26applied_value_results%3D40%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.419351+00:00"
+    },
+    {
+      "title": "Mostrar mais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone_FiltersAvailableSidebar?filter=pickup_state",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.434685+00:00"
+    },
+    {
+      "title": "256 a 511 GB",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_INTERNAL*MEMORY_256GB-512GB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMem%C3%B3ria+interna%26applied_filter_order%3D10%26applied_value_id%3D%5B256GB-512GB%29%26applied_value_name%3D256+a+511+GB%26applied_value_order%3D3%26applied_value_results%3D132%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.489190+00:00"
+    },
+    {
+      "title": "512 a 1 TB",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_INTERNAL*MEMORY_512GB-1TB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMem%C3%B3ria+interna%26applied_filter_order%3D10%26applied_value_id%3D%5B512GB-1TB%29%26applied_value_name%3D512+a+1+TB%26applied_value_order%3D4%26applied_value_results%3D60%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.514409+00:00"
+    },
+    {
+      "title": "1 TB",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_INTERNAL*MEMORY_1TB-2TB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMem%C3%B3ria+interna%26applied_filter_order%3D10%26applied_value_id%3D%5B1TB-2TB%29%26applied_value_name%3D1+TB%26applied_value_order%3D1%26applied_value_results%3D24%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.533537+00:00"
+    },
+    {
+      "title": "2 TB ou mais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_INTERNAL*MEMORY_2TB-*_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMem%C3%B3ria+interna%26applied_filter_order%3D10%26applied_value_id%3D%5B2TB-*%29%26applied_value_name%3D2+TB+ou+mais%26applied_value_order%3D2%26applied_value_results%3D12%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.557021+00:00"
+    },
+    {
+      "title": "iPhone 13",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-13/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D11159139%26applied_value_name%3DiPhone+13%26applied_value_order%3D9%26applied_value_results%3D45%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.580611+00:00"
+    },
+    {
+      "title": "iPhone 11",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone/iphone-11/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D7739079%26applied_value_name%3DiPhone+11%26applied_value_order%3D4%26applied_value_results%3D27%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.603299+00:00"
+    },
+    {
+      "title": "iPhone 16",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-16/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D41954949%26applied_value_name%3DiPhone+16%26applied_value_order%3D20%26applied_value_results%3D18%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.736283+00:00"
+    },
+    {
+      "title": "iPhone 14",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-14/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D13188538%26applied_value_name%3DiPhone+14%26applied_value_order%3D12%26applied_value_results%3D18%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.752479+00:00"
+    },
+    {
+      "title": "iPhone Duo",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-duo/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D11%26applied_value_id%3D89101372%26applied_value_name%3DiPhone+Duo%26applied_value_order%3D38%26applied_value_results%3D15%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.766911+00:00"
+    },
+    {
+      "title": "Mostrar mais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone_FiltersAvailableSidebar?filter=MODEL",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.781427+00:00"
+    },
+    {
+      "title": "iPhone 14",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-14/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D13876686%26applied_value_name%3DiPhone+14%26applied_value_order%3D4%26applied_value_results%3D54%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.795564+00:00"
+    },
+    {
+      "title": "iPhone 17",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-17/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D59610203%26applied_value_name%3DiPhone+17%26applied_value_order%3D7%26applied_value_results%3D51%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.812089+00:00"
+    },
+    {
+      "title": "iPhone 13",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-13/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D13834194%26applied_value_name%3DiPhone+13%26applied_value_order%3D3%26applied_value_results%3D51%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.827272+00:00"
+    },
+    {
+      "title": "iPhone 15",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-15/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D25320927%26applied_value_name%3DiPhone+15%26applied_value_order%3D5%26applied_value_results%3D48%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.846936+00:00"
+    },
+    {
+      "title": "iPhone 16",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-16/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D42068752%26applied_value_name%3DiPhone+16%26applied_value_order%3D6%26applied_value_results%3D39%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.863155+00:00"
+    },
+    {
+      "title": "iPhone 18",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone-18/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D87255226%26applied_value_name%3DiPhone+18%26applied_value_order%3D8%26applied_value_results%3D36%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.881021+00:00"
+    },
+    {
+      "title": "iPhone",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D58993%26applied_value_name%3DiPhone%26applied_value_order%3D2%26applied_value_results%3D12%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.899092+00:00"
+    },
+    {
+      "title": "Apple",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/apple/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D9863001%26applied_value_name%3DApple%26applied_value_order%3D1%26applied_value_results%3D6%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.917948+00:00"
+    },
+    {
+      "title": "iPhone 7",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/linha-iphone-7/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DLinha%26applied_filter_order%3D12%26applied_value_id%3D7364137%26applied_value_name%3DiPhone+7%26applied_value_order%3D9%26applied_value_results%3D6%26is_custom%3Dfalse",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.932713+00:00"
+    },
+    {
+      "title": "Mostrar mais",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone_FiltersAvailableSidebar?filter=LINE",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.949166+00:00"
+    },
+    {
+      "title": "Melhores vendedores",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/iphone/iphone_BestSellers_YES_NoIndex_True#applied_filter_id%3Dpower_seller%26applied_filter_name%3DFiltro+MercadoL%C3%ADderes%26applied_filter_order%3D1%26applied_value_id%3Dyes%26applied_value_name%3DMelhores+vendedores%26applied_value_order%3D1%26applied_value_results%3D225%26is_custom%3Dfalse",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.975266+00:00"
+    },
+    {
+      "title": "iphone 11",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone-11#D[R:iphone,P:1,Q:12]",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:36.993837+00:00"
+    },
+    {
+      "title": "iphone 8",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone-8#D[R:iphone,P:2,Q:12]",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.037552+00:00"
+    },
+    {
+      "title": "iphone xr",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone-xr#D[R:iphone,P:3,Q:12]",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.083688+00:00"
+    },
+    {
+      "title": "iphone 8 plus",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone-8-plus#D[R:iphone,P:4,Q:12]",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.115439+00:00"
+    },
+    {
+      "title": "iphone 13",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 2000.0,
+      "original_price": 3500.0,
+      "reference_price": 3500.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.9,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/iphone-13#D[R:iphone,P:5,Q:12]",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.217551+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
@@ -921,7 +2088,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.779655+00:00"
+      "collected_at": "2026-12-19T13:23:41.986979+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
@@ -940,7 +2107,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.734805+00:00"
+      "collected_at": "2026-12-19T13:23:41.902178+00:00"
     },
     {
       "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
@@ -959,7 +2126,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.760682+00:00"
+      "collected_at": "2026-12-19T13:23:43.033670+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -978,7 +2145,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.892936+00:00"
+      "collected_at": "2026-12-19T13:23:42.071334+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
@@ -997,7 +2164,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.965716+00:00"
+      "collected_at": "2026-12-19T13:23:42.122261+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 250K Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250K",
@@ -1016,7 +2183,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.665524+00:00"
+      "collected_at": "2026-12-19T13:24:27.504622+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1035,7 +2202,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:23.818416+00:00"
+      "collected_at": "2026-12-19T13:23:22.494363+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1054,7 +2221,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:24.060148+00:00"
+      "collected_at": "2026-12-19T13:23:22.669588+00:00"
     },
     {
       "title": "Processador Intel Core i7 14700KF, 3.4 GHz (5.6GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700KF",
@@ -1073,7 +2240,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.226483+00:00"
+      "collected_at": "2026-12-19T13:24:27.857408+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900F, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900F",
@@ -1092,7 +2259,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.188456+00:00"
+      "collected_at": "2026-12-19T13:24:27.840435+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
@@ -1111,7 +2278,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.534250+00:00"
+      "collected_at": "2026-12-19T13:23:42.462058+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1130,7 +2297,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.609235+00:00"
+      "collected_at": "2026-12-19T13:24:46.624844+00:00"
     },
     {
       "title": "Processador Intel Core i5 12400F, 2.5GHz (4.4GHz Turbo), 12ª Geração, 6-Cores 12-Threads, LGA 1700, Com Cooler, BX8071512400F",
@@ -1149,7 +2316,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.437450+00:00"
+      "collected_at": "2026-12-19T13:24:27.281073+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1168,7 +2335,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.047194+00:00"
+      "collected_at": "2026-12-19T13:23:42.171555+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 7600X 4.7GHz (5.3GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100000593WOF",
@@ -1178,7 +2345,7 @@
       "original_price": 1491.9,
       "reference_price": 2305.44,
       "reference_kind": "histórico observado",
-      "reference_samples": 81,
+      "reference_samples": 80,
       "difference_pct": 39.3,
       "savings": 905.45,
       "url": "https://www.terabyteshop.com.br/produto/22262/processador-amd-ryzen-5-7600x-47ghz-53ghz-turbo-6-cores-12-threads-am5-100-100000593wof",
@@ -1187,7 +2354,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.632604+00:00"
+      "collected_at": "2026-12-19T13:24:27.454701+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700KF 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler BX8071512700KF",
@@ -1206,7 +2373,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.410676+00:00"
+      "collected_at": "2026-12-19T13:24:27.981042+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 8700G, 4.2GHz (5.1GHz Turbo), 8-Cores 16-Threads, AM5, 100-100001236SBX",
@@ -1225,7 +2392,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.896138+00:00"
+      "collected_at": "2026-12-19T13:24:27.724768+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 7 270K Plus, Otimizado para IA, (5.5Ghz Turbo), 24-Cores 24-Threads, LGA 1851, BX80768270K",
@@ -1244,7 +2411,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.580316+00:00"
+      "collected_at": "2026-12-19T13:24:27.423574+00:00"
     },
     {
       "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
@@ -1263,7 +2430,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.458499+00:00"
+      "collected_at": "2026-12-19T13:23:42.880560+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 8400F, 4.2GHz (4.7GHz Turbo), 6-Cores 12-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100001591BOX",
@@ -1282,7 +2449,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.648715+00:00"
+      "collected_at": "2026-12-19T13:24:27.471401+00:00"
+    },
+    {
+      "title": "Apple iPhone 16 (256 GB) - Rosa - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 5393.0,
+      "original_price": 8599.0,
+      "reference_price": 8599.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.3,
+      "savings": 3206.0,
+      "url": "https://www.mercadolivre.com.br/apple-iphone-16-256-gb-rosa-distribuidor-autorizado/p/MLB1040287790#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5217693736&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.406109+00:00"
     },
     {
       "title": "Processador Intel Core i5 12400, 2.5GHz (4.4GHz Turbo), 12ª Geração, 6-Cores 12-Threads, LGA 1700, Com Cooler, BX8071512400",
@@ -1301,7 +2487,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.563627+00:00"
+      "collected_at": "2026-12-19T13:24:27.407147+00:00"
     },
     {
       "title": "Processador Intel Core i5 12600K 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600K",
@@ -1320,7 +2506,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.379051+00:00"
+      "collected_at": "2026-12-19T13:24:27.962826+00:00"
     },
     {
       "title": "Processador Intel Core i7 14700, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700",
@@ -1339,26 +2525,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.496882+00:00"
-    },
-    {
-      "title": "iPhone 16 Apple 6,1\" 256GB Câmera Dupla",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 6659.0,
-      "original_price": 10393.28,
-      "reference_price": 10393.28,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 35.9,
-      "savings": 3734.28,
-      "url": "https://www.gazin.com.br/produto/iphone-16-apple-61-256gb-camera-dupla/11414/preto/quadriband",
-      "category": "Smartphones",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:26.233134+00:00"
+      "collected_at": "2026-12-19T13:24:27.341347+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -1368,7 +2535,7 @@
       "original_price": 4699.0,
       "reference_price": 5328.55,
       "reference_kind": "histórico observado",
-      "reference_samples": 84,
+      "reference_samples": 90,
       "difference_pct": 35.3,
       "savings": 1882.45,
       "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
@@ -1377,7 +2544,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.037375+00:00"
+      "collected_at": "2026-12-19T13:24:46.570398+00:00"
     },
     {
       "title": "Processador Intel Core i5 12600KF 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600KF",
@@ -1396,7 +2563,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.354767+00:00"
+      "collected_at": "2026-12-19T13:24:27.938285+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1415,7 +2582,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.122366+00:00"
+      "collected_at": "2026-12-19T13:24:05.125272+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1434,7 +2601,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.558150+00:00"
+      "collected_at": "2026-12-19T13:24:06.212057+00:00"
     },
     {
       "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
@@ -1453,7 +2620,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.755325+00:00"
+      "collected_at": "2026-12-19T13:23:42.611525+00:00"
     },
     {
       "title": "Processador Intel Core i5 14600K, 3.5 GHz (5.3GHz Turbo), 14ª Geração, 14-Cores 20-Threads, LGA 1700, BX8071514600K",
@@ -1463,7 +2630,7 @@
       "original_price": 2756.63,
       "reference_price": 3021.2,
       "reference_kind": "histórico observado",
-      "reference_samples": 71,
+      "reference_samples": 70,
       "difference_pct": 33.8,
       "savings": 1021.21,
       "url": "https://www.terabyteshop.com.br/produto/26271/processador-intel-core-i5-14600k-35-ghz-53ghz-turbo-14-geracao-14-cores-20-threads-lga-1700-bx8071514600k",
@@ -1472,7 +2639,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.741218+00:00"
+      "collected_at": "2026-12-19T13:24:27.581934+00:00"
     },
     {
       "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
@@ -1491,7 +2658,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.814179+00:00"
+      "collected_at": "2026-12-19T13:23:43.107655+00:00"
     },
     {
       "title": "Notebook ASUS V16, NVIDIA RTX5050, Core 5, 16GB, 512GB SSD, Tela 16\" LCD LED FHD, Matte Black - V3607VH-RP106W",
@@ -1510,7 +2677,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:05.940796+00:00"
+      "collected_at": "2026-12-19T13:20:50.181825+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
@@ -1529,7 +2696,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.182405+00:00"
+      "collected_at": "2026-12-19T13:23:42.814614+00:00"
     },
     {
       "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
@@ -1548,7 +2715,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.977029+00:00"
+      "collected_at": "2026-12-19T13:23:42.752068+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1567,7 +2734,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.571411+00:00"
+      "collected_at": "2026-12-19T13:24:46.595106+00:00"
     },
     {
       "title": "Freezer Horizontal Imbera Dupla Ação 360 Litros HF360 Branco - 220V",
@@ -1586,7 +2753,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.399466+00:00"
+      "collected_at": "2026-12-19T13:24:06.104347+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1605,7 +2772,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.507330+00:00"
+      "collected_at": "2026-12-19T13:23:44.818479+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1624,7 +2791,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.575196+00:00"
+      "collected_at": "2026-12-19T13:23:44.913939+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1643,7 +2810,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.656511+00:00"
+      "collected_at": "2026-12-19T13:23:45.037543+00:00"
     },
     {
       "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
@@ -1662,26 +2829,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.182836+00:00"
-    },
-    {
-      "title": "Refrigerador Side by Side Electrolux 2 Portas Frost Free 624 Litros AutoSense Inox Look - ES60S",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 7819.0,
-      "original_price": 11389.0,
-      "reference_price": 11389.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 31.3,
-      "savings": 3570.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-electrolux-2-portas-frost-free-624-litros-autosense-inox-look---es60s-exes60s_prd-197769/p",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:30.345000+00:00"
+      "collected_at": "2026-12-19T13:24:05.953208+00:00"
     },
     {
       "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
@@ -1700,7 +2848,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.812308+00:00"
+      "collected_at": "2026-12-19T13:23:42.019014+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1719,7 +2867,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.845659+00:00"
+      "collected_at": "2026-12-19T13:23:42.045646+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
@@ -1738,29 +2886,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.198020+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Connect Wi-Fi Frio AS-12TW2RLD - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1999.0,
-      "original_price": 2854.98,
-      "reference_price": 2854.98,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.0,
-      "savings": 855.98,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-connect-wi-fi-frio-as-12tw2rld-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.463512+00:00"
+      "collected_at": "2026-12-19T13:23:42.283671+00:00"
     },
     {
       "title": "Smart TV LG QNED Mini LED AI 4K 85\" Polegadas com Recurso para Jogos, Google Assistente e Wi-Fi - 85QNED70BSA",
@@ -1782,7 +2908,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:18.145565+00:00"
+      "collected_at": "2026-12-19T13:21:04.264277+00:00"
     },
     {
       "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
@@ -1803,7 +2929,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:18.042706+00:00"
+      "collected_at": "2026-12-19T13:21:04.183325+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Voice +IA Frio S3NQ09AA31F.EB2GAM1 - 220V",
@@ -1825,7 +2951,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.930723+00:00"
+      "collected_at": "2026-12-19T13:24:05.696730+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -1847,7 +2973,49 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.853941+00:00"
+      "collected_at": "2026-12-19T13:24:04.908669+00:00"
+    },
+    {
+      "title": "iPhone 17 Pro 512GB - Azul-profundo - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 9809.0,
+      "original_price": 12999.0,
+      "reference_price": 12999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 24.5,
+      "savings": 3190.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-pro-512gb-azul-profundo-distribuidor-autorizado/p/MLB1055308802#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=13&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB4200188179&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.612085+00:00"
+    },
+    {
+      "title": "iPhone 17e 256GB Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 4434.0,
+      "original_price": 5799.0,
+      "reference_price": 5799.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 23.5,
+      "savings": 1365.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17e-256gb-preto-distribuidor-autorizado/p/MLB1066130044#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=10&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB6844828954&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 256GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.555391+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 9700X, 3.8GHz (5.5GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001404WOF",
@@ -1868,7 +3036,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.546999+00:00"
+      "collected_at": "2026-12-19T13:24:27.390490+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -1890,7 +3058,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.022159+00:00"
+      "collected_at": "2026-12-19T13:24:05.012737+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -1912,7 +3080,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.883391+00:00"
+      "collected_at": "2026-12-19T13:24:04.929701+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
@@ -1934,7 +3102,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.051269+00:00"
+      "collected_at": "2026-12-19T13:24:05.835537+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
@@ -1956,29 +3124,30 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.373509+00:00"
+      "collected_at": "2026-12-19T13:24:12.389624+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Hi-Efficiency Frio AS-12TW2RLUHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2049.01,
-      "original_price": 2595.9,
-      "reference_price": 2595.9,
+      "title": "iPhone 17 Pro Max 256GB - Laranja-cósmico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 9815.0,
+      "original_price": 12499.0,
+      "reference_price": 12499.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 21.1,
-      "savings": 546.89,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-hi-efficiency-frio-as-12tw2rluhb00e-220v.html",
-      "category": "Climatização",
+      "difference_pct": 21.5,
+      "savings": 2684.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-pro-max-256gb-laranja-cosmico-distribuidor-autorizado/p/MLB1055308620#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=20&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB4200316101&sid=search",
+      "category": "Smartphones",
       "tracked": true,
       "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
+        "iPhone 16 Pro Max 256GB",
+        "iPhone 17 256GB",
+        "iPhone 17 Pro Max"
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:00.085898+00:00"
+      "collected_at": "2026-12-19T13:20:37.772658+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
@@ -2000,7 +3169,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:05.216331+00:00"
+      "collected_at": "2026-12-19T13:24:12.358739+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -2022,7 +3191,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:09.653447+00:00"
+      "collected_at": "2026-12-19T13:24:17.272201+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
@@ -2044,7 +3213,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.097016+00:00"
+      "collected_at": "2026-12-19T13:24:05.054365+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -2066,7 +3235,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:09.631524+00:00"
+      "collected_at": "2026-12-19T13:24:17.250845+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Hi-Efficiency Frio AS-18TW2RWPHB00E - 220V",
@@ -2088,7 +3257,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.974880+00:00"
+      "collected_at": "2026-12-19T13:24:04.969884+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2110,7 +3279,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.012412+00:00"
+      "collected_at": "2026-12-19T13:24:05.751967+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2132,7 +3301,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.967015+00:00"
+      "collected_at": "2026-12-19T13:24:05.720489+00:00"
+    },
+    {
+      "title": "iPhone 17 Pro 256GB - Laranja-cósmico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 9378.0,
+      "original_price": 11499.0,
+      "reference_price": 11499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.4,
+      "savings": 2121.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-pro-256gb-laranja-cosmico-distribuidor-autorizado/p/MLB1055308774#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=12&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5687361430&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 256GB",
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.593929+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agratto Zen Top Frio ZICST9F-02 - 220V",
@@ -2154,7 +3345,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.353149+00:00"
+      "collected_at": "2026-12-19T13:24:05.777344+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
@@ -2176,28 +3367,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:05.305940+00:00"
+      "collected_at": "2026-12-19T13:24:12.430631+00:00"
     },
     {
-      "title": "Smart TV TCL 75 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 75Q7DPRO",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 7298.1,
-      "original_price": 8799.0,
-      "reference_price": 8799.0,
+      "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1979.01,
+      "original_price": 2376.6,
+      "reference_price": 2376.6,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 17.1,
-      "savings": 1500.9,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-75q7dpro-33491/p",
-      "category": "TVs",
+      "difference_pct": 16.7,
+      "savings": 397.59,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-agratto-zen-top-frio-zicst12f-02-220v.html",
+      "category": "Climatização",
       "tracked": true,
       "watch_terms": [
-        "Smart TV 75 polegadas"
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.207513+00:00"
+      "collected_at": "2026-12-19T13:24:05.811302+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
@@ -2219,7 +3411,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:05.243651+00:00"
+      "collected_at": "2026-12-19T13:24:12.330834+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2241,7 +3433,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.580073+00:00"
+      "collected_at": "2026-12-19T13:24:05.651810+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
@@ -2263,7 +3455,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.997221+00:00"
+      "collected_at": "2026-12-19T13:24:05.033738+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
@@ -2285,7 +3477,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.912770+00:00"
+      "collected_at": "2026-12-19T13:24:04.991048+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
@@ -2307,29 +3499,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.050546+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Kyn Top Frio KNICST12F-02 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1939.0,
-      "original_price": 2298.06,
-      "reference_price": 2298.06,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.6,
-      "savings": 359.06,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-agrato-kyn-top-frio-knicst12f-02-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.413919+00:00"
+      "collected_at": "2026-12-19T13:24:05.081926+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
@@ -2351,7 +3521,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.831578+00:00"
+      "collected_at": "2026-12-19T13:24:05.574028+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2373,20 +3543,20 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.871865+00:00"
+      "collected_at": "2026-12-19T13:24:05.675101+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus Frio AS-09TW2RLRCK00E - 220V",
+      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATBXB-D6DNA3B - 220V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2127.72,
-      "reference_price": 2127.72,
+      "price": 2299.0,
+      "original_price": 2718.3,
+      "reference_price": 2718.3,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 15.4,
-      "savings": 328.71,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-hisense-eco-plus-frio-as-09tw2rlrck00e-220v.html",
+      "savings": 419.3,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-gwc09atbxb-d6dna3b-220v.html",
       "category": "Climatização",
       "tracked": true,
       "watch_terms": [
@@ -2395,20 +3565,20 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.435188+00:00"
+      "collected_at": "2026-12-19T13:24:05.532144+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Agrato Kyn Top Frio KNICST9F-02 - 220V",
+      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATCXB-D6DNA3D - 220V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2120.58,
-      "reference_price": 2120.58,
+      "price": 2299.0,
+      "original_price": 2718.3,
+      "reference_price": 2718.3,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 15.2,
-      "savings": 321.57,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-agrato-kyn-top-frio-knicst9f-02-220v.html",
+      "difference_pct": 15.4,
+      "savings": 419.3,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-cb590n13700-220v.html",
       "category": "Climatização",
       "tracked": true,
       "watch_terms": [
@@ -2417,7 +3587,50 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.501149+00:00"
+      "collected_at": "2026-12-19T13:24:05.553070+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 30000 BTUs Hisense Hi-Efficiency Frio AS-30TW2RKZHB00E - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 4799.0,
+      "original_price": 5635.5,
+      "reference_price": 5635.5,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 14.8,
+      "savings": 836.5,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-30000-btus-hisense-hi-efficiency-frio-as-30tw2rkzhb00e-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:24:05.428012+00:00"
+    },
+    {
+      "title": "iPhone 17 Pro 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 12441.0,
+      "original_price": 14499.0,
+      "reference_price": 14499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 14.2,
+      "savings": 2058.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-pro-1tb-prateado-distribuidor-autorizado/p/MLB1055308808#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=21&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5687296506&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.789950+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2439,29 +3652,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.451862+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Elgin Eco III Frio 45HJFI09C2WG - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1849.0,
-      "original_price": 2065.5,
-      "reference_price": 2065.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 10.5,
-      "savings": 216.5,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-elgin-eco-iii-frio-45hjfi09c2wg-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.603683+00:00"
+      "collected_at": "2026-12-19T13:24:15.975272+00:00"
     },
     {
       "title": "Monitor Gamer TCL DLED 27\" Wide Full HD HDMI 27P1AD",
@@ -2482,7 +3673,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:26.134777+00:00"
+      "collected_at": "2026-12-19T13:23:23.924593+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -2504,7 +3695,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.613748+00:00"
+      "collected_at": "2026-12-19T13:23:23.550930+00:00"
+    },
+    {
+      "title": "iPhone 17 Pro Max 512GB - Laranja-cósmico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 13204.0,
+      "original_price": 13999.0,
+      "reference_price": 13999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.7,
+      "savings": 795.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-pro-max-512gb-laranja-cosmico-distribuidor-autorizado/p/MLB1055308659#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=40&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5687051716&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:38.188556+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -2526,7 +3738,92 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.782290+00:00"
+      "collected_at": "2026-12-19T13:24:51.497476+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro Max 256GB Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 12609.0,
+      "original_price": 12999.0,
+      "reference_price": 12999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 390.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-max-256gb-preto-distribuidor-autorizado/p/MLB1077855502#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5214725561&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 16 Pro Max 256GB",
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.628976+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro Max 512GB Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 14064.0,
+      "original_price": 14499.0,
+      "reference_price": 14499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 435.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-max-512gb-preto-distribuidor-autorizado/p/MLB1077855516#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5214724717&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.576006+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro Max 1TB Glacial - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 16974.0,
+      "original_price": 17499.0,
+      "reference_price": 17499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 525.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-max-1tb-glacial-distribuidor-autorizado/p/MLB1077855641#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=18&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5214721245&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.732394+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro Max 2TB Glacial - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 21339.0,
+      "original_price": 21999.0,
+      "reference_price": 21999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 660.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-max-2tb-glacial-distribuidor-autorizado/p/MLB1077871087#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5214725521&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.926744+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
@@ -2545,7 +3842,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.487468+00:00"
+      "collected_at": "2026-12-19T13:23:42.428813+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -2564,7 +3861,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.712446+00:00"
+      "collected_at": "2026-12-19T13:23:53.396578+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -2583,7 +3880,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.585168+00:00"
+      "collected_at": "2026-12-19T13:24:06.231147+00:00"
+    },
+    {
+      "title": "62360-353906",
+      "source": "Fujioka",
+      "store_name": "Fujioka",
+      "price": 4977.05,
+      "original_price": 6949.0,
+      "reference_price": 6949.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 28.4,
+      "savings": 1971.95,
+      "url": "https://www.fujioka.com.br/smart-tv-samsung-75-miniled-4k-m75h-2026-dlg-120hz-one-ui-tizen-gaming-hub-3-hdmi-wifi-bluetooth-un75m75hagxzd-353906/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:23:53.612041+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -2602,7 +3918,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.519671+00:00"
+      "collected_at": "2026-12-19T13:24:46.485572+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 7700X 4.5GHz (5.4GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100000591WOF",
@@ -2621,7 +3937,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.323414+00:00"
+      "collected_at": "2026-12-19T13:24:27.921242+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -2640,7 +3956,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.652824+00:00"
+      "collected_at": "2026-12-19T13:24:46.673597+00:00"
     },
     {
       "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
@@ -2659,26 +3975,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:17.967841+00:00"
-    },
-    {
-      "title": "Smart TV 4K TCL Advanced QD-Mini LED 98” Polegadas com Google TV, 144Hz VRR, Controle Preciso de Iluminação e Tela HVA",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 12999.0,
-      "original_price": 17979.0,
-      "reference_price": 17979.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.7,
-      "savings": 4980.0,
-      "url": "https://site.fastshop.com.br/smart-tv-4k-tcl-advanced-qd-mini-led-98%E2%80%9D-polegadas-com-google-tv--144hz-vrr--controle-preciso-de-iluminacao-e-tela-hva--tk98p8lpto_prd-183605/p",
-      "category": "TVs",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:17.862564+00:00"
+      "collected_at": "2026-12-19T13:21:04.156502+00:00"
     },
     {
       "title": "Freezer Vertical Multitemperatura Metalfrio 557 Litros VM50AH All Black 220V",
@@ -2697,7 +3994,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.210288+00:00"
+      "collected_at": "2026-12-19T13:24:05.266980+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -2716,7 +4013,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.072199+00:00"
+      "collected_at": "2026-12-19T13:24:04.951020+00:00"
     },
     {
       "title": "Freezer Horizontal 1 Porta Consul 309 Litros CHA31FB Branco - 220V",
@@ -2735,7 +4032,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.432734+00:00"
+      "collected_at": "2026-12-19T13:24:06.122507+00:00"
+    },
+    {
+      "title": "Colchão King Size Molas Gazin Sweet Dream II 193x203",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2499.9,
+      "original_price": 3210.9,
+      "reference_price": 3434.14,
+      "reference_kind": "histórico observado",
+      "reference_samples": 140,
+      "difference_pct": 27.2,
+      "savings": 934.24,
+      "url": "https://www.gazin.com.br/produto/colchao-king-size-molas-gazin-sweet-dream-ii-193x203/11410/grafite/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:23:23.984447+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
@@ -2754,7 +4070,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.426000+00:00"
+      "collected_at": "2026-12-19T13:23:42.381250+00:00"
+    },
+    {
+      "title": "iPhone 17 256 GB - Sálvia - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 5828.0,
+      "original_price": 7999.0,
+      "reference_price": 7999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 27.1,
+      "savings": 2171.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-256gb-salvia-distribuidor-autorizado/p/MLB1055308843#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB6545162768&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.346251+00:00"
+    },
+    {
+      "title": "iPhone Air 256 GB - Branco-nuvem - somente eSIM - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 7655.0,
+      "original_price": 10499.0,
+      "reference_price": 10499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 27.1,
+      "savings": 2844.0,
+      "url": "https://www.mercadolivre.com.br/iphone-air-256gb-branco-nuvem-somente-esim-distribuidor-autorizado/p/MLB1054107099#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=17&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5687051718&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.711635+00:00"
     },
     {
       "title": "62341-353892",
@@ -2773,7 +4127,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.199652+00:00"
+      "collected_at": "2026-12-19T13:23:44.326493+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -2792,7 +4146,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.548238+00:00"
+      "collected_at": "2026-12-19T13:24:46.545466+00:00"
     },
     {
       "title": "Freezer Horizontal Fricon 142 Litros HCEB142 Branco - 110V",
@@ -2811,7 +4165,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.142654+00:00"
+      "collected_at": "2026-12-19T13:24:05.145281+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -2830,7 +4184,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.082077+00:00"
+      "collected_at": "2026-12-19T13:24:46.641142+00:00"
     },
     {
       "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
@@ -2849,7 +4203,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.545072+00:00"
+      "collected_at": "2026-12-19T13:23:42.928803+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -2868,7 +4222,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.547389+00:00"
+      "collected_at": "2026-12-19T13:23:53.079035+00:00"
     },
     {
       "title": "62343-353899",
@@ -2887,7 +4241,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.761804+00:00"
+      "collected_at": "2026-12-19T13:23:53.446694+00:00"
     },
     {
       "title": "62025-177003",
@@ -2906,7 +4260,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.580899+00:00"
+      "collected_at": "2026-12-19T13:23:53.132435+00:00"
     },
     {
       "title": "62018-177000",
@@ -2925,7 +4279,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.612231+00:00"
+      "collected_at": "2026-12-19T13:23:53.258915+00:00"
     },
     {
       "title": "62359-353903",
@@ -2944,7 +4298,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.643528+00:00"
+      "collected_at": "2026-12-19T13:23:53.339643+00:00"
     },
     {
       "title": "62019-177001",
@@ -2963,7 +4317,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:39.811667+00:00"
+      "collected_at": "2026-12-19T13:23:53.511926+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
@@ -2982,26 +4336,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:40.797351+00:00"
-    },
-    {
-      "title": "Use o cupom PRESENTE",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 47393.1,
-      "original_price": 61999.0,
-      "reference_price": 61999.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.6,
-      "savings": 14605.9,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-sqd-mini-led-4k-x11l-wifi-bluetooth-google-tv-hdr10--ultra-slim-85x11l-33451/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.162787+00:00"
+      "collected_at": "2026-12-19T13:23:42.639919+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
@@ -3020,7 +4355,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:42.045838+00:00"
+      "collected_at": "2026-12-19T13:23:43.448953+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700",
@@ -3030,7 +4365,7 @@
       "original_price": 3043.9,
       "reference_price": 3529.4,
       "reference_kind": "histórico observado",
-      "reference_samples": 71,
+      "reference_samples": 70,
       "difference_pct": 23.5,
       "savings": 829.41,
       "url": "https://www.terabyteshop.com.br/produto/20212/processador-intel-core-i7-12700-21ghz-49ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700",
@@ -3039,26 +4374,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.724726+00:00"
-    },
-    {
-      "title": "Refrigerador Side By Side LG de 03 Portas Frost Free com 628 Litros InstaView Inox Look - GC-X267GL5",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 17099.0,
-      "original_price": 22339.0,
-      "reference_price": 22339.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.5,
-      "savings": 5240.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-lg-de-03-portas-frost-free-com-628-litros-instaview-inox-look---gc-x267gl5-lggcx267gl5pa_prd-170092/p",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:30.381036+00:00"
+      "collected_at": "2026-12-19T13:24:27.565519+00:00"
     },
     {
       "title": "Processador Intel Core i9 12900K 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900K",
@@ -3077,7 +4393,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.492821+00:00"
+      "collected_at": "2026-12-19T13:24:28.019225+00:00"
+    },
+    {
+      "title": "iPhone 17 512 GB - Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 6544.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 23.0,
+      "savings": 1955.0,
+      "url": "https://www.mercadolivre.com.br/iphone-17-512gb-preto-distribuidor-autorizado/p/MLB1055309030#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB6624256706&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.366939+00:00"
     },
     {
       "title": "Ilha para Congelados Fricon 3,03 Metros Dupla Ação 1163 Litros ICED1163 Preto - 220V",
@@ -3096,7 +4431,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.189507+00:00"
+      "collected_at": "2026-12-19T13:24:05.165270+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100000592SBX",
@@ -3115,7 +4450,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.862614+00:00"
+      "collected_at": "2026-12-19T13:24:27.708881+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -3134,7 +4469,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.614463+00:00"
+      "collected_at": "2026-12-19T13:24:06.253978+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3153,26 +4488,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.061203+00:00"
-    },
-    {
-      "title": "Colchão Cama Box Gazin Molas Queen Size Primeline HR 158x198",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3449.9,
-      "original_price": 4399.9,
-      "reference_price": 4399.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.6,
-      "savings": 950.0,
-      "url": "https://www.gazin.com.br/produto/colchao-cama-box-gazin-molas-queen-size-primeline-hr-158x198/11407/chumbo-escuro/sem-voltagem",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:26.294027+00:00"
+      "collected_at": "2026-12-19T13:24:46.504680+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3191,7 +4507,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.485845+00:00"
+      "collected_at": "2026-12-19T13:24:46.444599+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3210,7 +4526,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.536895+00:00"
+      "collected_at": "2026-12-19T13:24:06.193931+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3229,7 +4545,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.712039+00:00"
+      "collected_at": "2026-12-19T13:24:51.439596+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3248,7 +4564,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.632796+00:00"
+      "collected_at": "2026-12-19T13:24:46.656590+00:00"
     },
     {
       "title": "Vitrine Neutra Gelopar Aurora Preta GRNA-140R - 220V",
@@ -3267,7 +4583,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.286278+00:00"
+      "collected_at": "2026-12-19T13:24:05.185664+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
@@ -3286,7 +4602,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.145468+00:00"
+      "collected_at": "2026-12-19T13:24:05.930448+00:00"
     },
     {
       "title": "Freezer Horizontal 1 Tampa Consul Dupla Ação 307 Litros CHA31MB Branco 110V",
@@ -3305,7 +4621,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.358507+00:00"
+      "collected_at": "2026-12-19T13:24:06.074876+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
@@ -3324,7 +4640,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:23.951914+00:00"
+      "collected_at": "2026-12-19T13:23:22.589640+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3343,7 +4659,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:22.856115+00:00"
+      "collected_at": "2026-12-19T13:23:22.036469+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3362,7 +4678,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.183746+00:00"
+      "collected_at": "2026-12-19T13:24:46.526301+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3381,7 +4697,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.369855+00:00"
+      "collected_at": "2026-12-19T13:24:46.356728+00:00"
     },
     {
       "title": "Geladeira TCL 589 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3400,7 +4716,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.390328+00:00"
+      "collected_at": "2026-12-19T13:24:46.374150+00:00"
     },
     {
       "title": "Expositora Refrigerada Imbera 485 Litros VRS16S Branca - Inverter Bivolt",
@@ -3419,7 +4735,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.167233+00:00"
+      "collected_at": "2026-12-19T13:24:05.287802+00:00"
     },
     {
       "title": "Geladeira Comercial 4 Portas Gelopar GREP-4P 1044 Litros Aço Inox - 220V",
@@ -3438,7 +4754,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.306888+00:00"
+      "collected_at": "2026-12-19T13:24:05.307856+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
@@ -3457,7 +4773,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.085345+00:00"
+      "collected_at": "2026-12-19T13:24:05.859211+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3476,7 +4792,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.762829+00:00"
+      "collected_at": "2026-12-19T13:24:51.472929+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
@@ -3495,7 +4811,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.217149+00:00"
+      "collected_at": "2026-12-19T13:24:05.972034+00:00"
     },
     {
       "title": "Cervejeira Imbera 810 Litros 2 Portas CCV480S Full Black - 220V",
@@ -3514,7 +4830,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.259410+00:00"
+      "collected_at": "2026-12-19T13:24:05.224877+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
@@ -3533,7 +4849,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.274413+00:00"
+      "collected_at": "2026-12-19T13:24:06.017961+00:00"
     },
     {
       "title": "Freezer Vertical Imbera 594 Litros Tripla Ação EVZ21 MAX Branco - 220V",
@@ -3552,7 +4868,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.326995+00:00"
+      "collected_at": "2026-12-19T13:24:05.244328+00:00"
+    },
+    {
+      "title": "Apple iPhone 16 (128 GB) - Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 5199.0,
+      "original_price": 6399.0,
+      "reference_price": 6399.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.8,
+      "savings": 1200.0,
+      "url": "https://www.mercadolivre.com.br/apple-iphone-16-128-gb-preto-distribuidor-autorizado/p/MLB1040287808#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=45&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB3883905749&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:38.505652+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -3571,7 +4906,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.480206+00:00"
+      "collected_at": "2026-12-19T13:24:15.996749+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3590,7 +4925,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.426371+00:00"
+      "collected_at": "2026-12-19T13:24:15.953637+00:00"
     },
     {
       "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
@@ -3609,7 +4944,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:41.656912+00:00"
+      "collected_at": "2026-12-19T13:23:43.002633+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3628,7 +4963,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.143510+00:00"
+      "collected_at": "2026-12-19T13:24:46.458526+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
@@ -3647,7 +4982,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.297745+00:00"
+      "collected_at": "2026-12-19T13:24:06.037436+00:00"
     },
     {
       "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
@@ -3666,7 +5001,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.329615+00:00"
+      "collected_at": "2026-12-19T13:24:06.056323+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -3685,7 +5020,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.652973+00:00"
+      "collected_at": "2026-12-19T13:24:51.387572+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 512GB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 13282.0,
+      "original_price": 15999.0,
+      "reference_price": 15999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.0,
+      "savings": 2717.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-512gb-prateado-distribuidor-autorizado/p/MLB1066159915#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415753014&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.548929+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Estelar - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 14515.0,
+      "original_price": 16399.0,
+      "reference_price": 17491.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 17.0,
+      "savings": 2976.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-estelar-distribuidor-autorizado/p/MLB1066159886#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415765886&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.506425+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -3704,7 +5077,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.872399+00:00"
+      "collected_at": "2026-12-19T13:24:51.555014+00:00"
+    },
+    {
+      "title": "Colchão Cama Box Gazin Molas King Size Sweet Dream II 193x203",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 3199.9,
+      "original_price": 3809.9,
+      "reference_price": 3809.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 16.0,
+      "savings": 610.0,
+      "url": "https://www.gazin.com.br/produto/colchao-cama-box-gazin-molas-king-size-sweet-dream-ii-193x203/11412/sem-cor/sem-voltagem",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:23:24.042177+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -3723,7 +5115,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.393176+00:00"
+      "collected_at": "2026-12-19T13:24:15.932402+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -3742,7 +5134,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.739444+00:00"
+      "collected_at": "2026-12-19T13:24:51.455162+00:00"
+    },
+    {
+      "title": "Quente e Frio",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2399.01,
+      "original_price": 2843.76,
+      "reference_price": 2843.76,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.6,
+      "savings": 444.75,
+      "url": "https://www.dufrio.com.br/ar-condicionado-inverter-9000-btus-midea-ecomaster-ia-quentefrio-42ezvqc09m5-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:24:05.473667+00:00"
+    },
+    {
+      "title": "Quente e Frio",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2399.01,
+      "original_price": 2843.76,
+      "reference_price": 2843.76,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.6,
+      "savings": 444.75,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-midea-ia-ecomaster-quentefrio-42ezvqa09m5-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:24:05.495062+00:00"
     },
     {
       "title": "62064-Branco",
@@ -3761,26 +5191,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.161257+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1949.01,
-      "original_price": 2307.24,
-      "reference_price": 2307.24,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.5,
-      "savings": 358.23,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-agratto-zen-top-quentefrio-zicst9qf-02-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.549194+00:00"
+      "collected_at": "2026-12-19T13:23:44.264724+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3799,7 +5210,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:57.952159+00:00"
+      "collected_at": "2026-12-19T13:24:05.104453+00:00"
+    },
+    {
+      "title": "iPhone Duo 2 TB — Branco-estrela - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 26349.0,
+      "original_price": 30999.0,
+      "reference_price": 30999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.0,
+      "savings": 4650.0,
+      "url": "https://www.mercadolivre.com.br/iphone-duo-2-tb-branco-estrela-distribuidor-autorizado/p/MLB1077712451#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB8014696556&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.841028+00:00"
     },
     {
       "title": "Refrigerador Linha Horizon Multi Door Haier 687 Litros, Switch Zone, Day Light, Inox Escuro - HTD700",
@@ -3818,7 +5248,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:24:30.365380+00:00"
+      "collected_at": "2026-12-19T13:21:17.944754+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -3837,7 +5267,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.350883+00:00"
+      "collected_at": "2026-12-19T13:24:46.341060+00:00"
     },
     {
       "title": "Freezer Vertical Imbera 597 Litros Tripla Ação EVZ21 Max Full Black - 220V",
@@ -3856,7 +5286,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:58.231742+00:00"
+      "collected_at": "2026-12-19T13:24:05.205594+00:00"
+    },
+    {
+      "title": "MacBook Pro 16 polegadas: Apple M5 Pro chip com 18-núcleos CPU e 20-núcleos GPU, 24GB, 1TB SSD - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 29178.0,
+      "original_price": 33999.0,
+      "reference_price": 33999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 14.2,
+      "savings": 4821.0,
+      "url": "https://www.mercadolivre.com.br/macbook-pro-16-polegadas-apple-m5-pro-chip-com-18-nucleos-cpu-e-20-nucleos-gpu-24gb-1tb-ssd-prateado-distribuidor-autorizado/p/MLB1066159924#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=15&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416297390&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.388879+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -3875,7 +5324,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.614806+00:00"
+      "collected_at": "2026-12-19T13:24:51.373226+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3894,26 +5343,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.590244+00:00"
-    },
-    {
-      "title": "Use o cupom PRESENTE",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 6299.1,
-      "original_price": 7249.0,
-      "reference_price": 7249.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 13.1,
-      "savings": 949.9,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-85p7l-33310/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.122859+00:00"
+      "collected_at": "2026-12-19T13:24:46.610454+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -3932,7 +5362,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.362309+00:00"
+      "collected_at": "2026-12-19T13:24:15.911298+00:00"
     },
     {
       "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
@@ -3951,7 +5381,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:59.249667+00:00"
+      "collected_at": "2026-12-19T13:24:05.990819+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 17439.0,
+      "original_price": 19877.0,
+      "reference_price": 19877.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 12.3,
+      "savings": 2438.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159885#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415791900&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.214925+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -3970,7 +5419,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.826851+00:00"
+      "collected_at": "2026-12-19T13:24:51.525955+00:00"
     },
     {
       "title": "61206-Branco",
@@ -3989,7 +5438,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.363302+00:00"
+      "collected_at": "2026-12-19T13:23:44.487589+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 15596.0,
+      "original_price": 16078.0,
+      "reference_price": 17491.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 10.8,
+      "savings": 1895.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159865#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416064076&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.269814+00:00"
+    },
+    {
+      "title": "Quente e Frio",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2949.01,
+      "original_price": 3295.62,
+      "reference_price": 3295.62,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 10.5,
+      "savings": 346.61,
+      "url": "https://www.dufrio.com.br/ar-condicionado-inverter-12000-btus-midea-ecomaster-ia-quentefrio-42ezvqc12m5-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:24:05.451785+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 9 285, Otimizado para IA, 2.5GHz (5.6GHz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285",
@@ -4008,7 +5495,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:12.961819+00:00"
+      "collected_at": "2026-12-19T13:24:27.758289+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 8 núcleos, Neural Engine de 16 núcleos, 512GB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 12884.0,
+      "original_price": 14316.0,
+      "reference_price": 14316.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 10.0,
+      "savings": 1432.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-8nucleos-neuralengine-de-16nucleos-512gb-azul-ceu-distribuidor-autorizado/p/MLB1066159867#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416412974&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.199166+00:00"
+    },
+    {
+      "title": "iPhone Duo de 256 GB — Céu noturno - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 19799.0,
+      "original_price": 21999.0,
+      "reference_price": 21999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 10.0,
+      "savings": 2200.0,
+      "url": "https://www.mercadolivre.com.br/iphone-duo-de-256-gb-ceu-noturno-distribuidor-autorizado/p/MLB1077712479#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB7616021098&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.756426+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4027,7 +5552,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.803453+00:00"
+      "collected_at": "2026-12-19T13:24:51.511592+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
@@ -4046,7 +5571,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:24.214913+00:00"
+      "collected_at": "2026-12-19T13:23:22.790679+00:00"
     },
     {
       "title": "Impressora Multifuncional Epson EcoTank L3351 Colorido Wi-Fi",
@@ -4065,7 +5590,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.909941+00:00"
+      "collected_at": "2026-12-19T13:23:23.727286+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
@@ -4084,7 +5609,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:23.100030+00:00"
+      "collected_at": "2026-12-19T13:23:22.215597+00:00"
     },
     {
       "title": "Caixa de Som Portátil JBL Cove M1 110W Bluetooth Auracast",
@@ -4103,7 +5628,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.506428+00:00"
+      "collected_at": "2026-12-19T13:23:23.425976+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Wi-Fi",
@@ -4122,7 +5647,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.393714+00:00"
+      "collected_at": "2026-12-19T13:23:23.311422+00:00"
     },
     {
       "title": "Freezer Philco 200L 1 Porta Vertical Degelo Manual PFV20B",
@@ -4141,7 +5666,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.702924+00:00"
+      "collected_at": "2026-12-19T13:23:23.612234+00:00"
     },
     {
       "title": "Ar Condicionado Split Hi Wall TCL 9.000 BTUs Filtro HD e Modo Eco Frio",
@@ -4160,7 +5685,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:24.809452+00:00"
+      "collected_at": "2026-12-19T13:23:23.042552+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Wi-Fi",
@@ -4179,26 +5704,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.454709+00:00"
-    },
-    {
-      "title": "Smartphone OPPO A6 Pro 5G 6.57\" Octa Core 256GB 8GB Câmera Dupla",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 4276.14,
-      "original_price": 4598.0,
-      "reference_price": 4598.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 7.0,
-      "savings": 321.86,
-      "url": "https://www.gazin.com.br/produto/smartphone-oppo-a6-pro-5g-657-octa-core-256gb-8gb-camera-dupla/11420/azul/quadriband",
-      "category": "Smartphones",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.813565+00:00"
+      "collected_at": "2026-12-19T13:23:23.374510+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Combo AMS Lite Wi-Fi",
@@ -4217,7 +5723,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.204830+00:00"
+      "collected_at": "2026-12-19T13:23:23.256655+00:00"
     },
     {
       "title": "Bicicleta Elétrica Aro 24 EcoFlash Lite 800W Freio a Disco",
@@ -4236,7 +5742,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:26.063292+00:00"
+      "collected_at": "2026-12-19T13:23:23.860745+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Combo AMS Lite Wi-Fi",
@@ -4255,7 +5761,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.304863+00:00"
+      "collected_at": "2026-12-19T13:23:23.287916+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 5 i5-13420H Linux 8GB 256GB SSD 15.6\" AG15-71P-54J6",
@@ -4274,7 +5780,83 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:25.989339+00:00"
+      "collected_at": "2026-12-19T13:23:23.791795+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 16267.0,
+      "original_price": 16770.0,
+      "reference_price": 17491.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 7.0,
+      "savings": 1224.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-azul-ceu-distribuidor-autorizado/p/MLB1066159929#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415652882&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.619578+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Índigo - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-indigo-distribuidor-autorizado/p/MLB1066172745#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416141998&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.134503+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Blush - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-blush-distribuidor-autorizado/p/MLB1066172744#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415678524&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.151496+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Amarelo-cítrico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-amarelo-citrico-distribuidor-autorizado/p/MLB1066172743#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416064058&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.174387+00:00"
     },
     {
       "title": "Memória DDR4 16GB 3200MHz Hiksemi Armor, HSC416U32D2",
@@ -4293,7 +5875,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.676022+00:00"
+      "collected_at": "2026-12-19T13:24:16.165845+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4312,7 +5894,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.683248+00:00"
+      "collected_at": "2026-12-19T13:24:51.401233+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4331,7 +5913,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:50.540381+00:00"
+      "collected_at": "2026-12-19T13:24:16.042647+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4350,7 +5932,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:56.848985+00:00"
+      "collected_at": "2026-12-19T13:24:51.539841+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4369,7 +5951,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.407452+00:00"
+      "collected_at": "2026-12-19T13:24:46.387227+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4388,7 +5970,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.425581+00:00"
+      "collected_at": "2026-12-19T13:24:46.401226+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4407,7 +5989,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.445139+00:00"
+      "collected_at": "2026-12-19T13:24:46.415732+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4426,7 +6008,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:18.465041+00:00"
+      "collected_at": "2026-12-19T13:24:46.430096+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4445,7 +6027,159 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.632471+00:00"
+      "collected_at": "2026-12-19T13:23:44.987215+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro de 256 GB — Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 11639.0,
+      "original_price": 11999.0,
+      "reference_price": 11999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 360.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-de-256-gb-preto-distribuidor-autorizado/p/MLB1077872085#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=15&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5210800959&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.659393+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro de 512 GB — Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 13094.0,
+      "original_price": 13499.0,
+      "reference_price": 13499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 405.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-de-512-gb-prateado-distribuidor-autorizado/p/MLB1077872061#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=16&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5210801971&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.690647+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro 1 TB — Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 16004.0,
+      "original_price": 16499.0,
+      "reference_price": 16499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 495.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-1-tb-preto-distribuidor-autorizado/p/MLB1079055543#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB5210801853&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:38.014329+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 17544.0,
+      "original_price": 18087.0,
+      "reference_price": 18087.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 543.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159879#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416348566&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.252409+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 18115.0,
+      "original_price": 18676.0,
+      "reference_price": 18676.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 561.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-azul-ceu-distribuidor-autorizado/p/MLB1066159949#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415791870&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.370162+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Estelar - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 18648.0,
+      "original_price": 19225.0,
+      "reference_price": 19225.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 577.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-estelar-distribuidor-autorizado/p/MLB1066159922#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=20&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6415843426&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.456113+00:00"
+    },
+    {
+      "title": "iPhone 18 Pro 2 TB — Preto - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 20369.0,
+      "original_price": 20999.0,
+      "reference_price": 20999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 630.0,
+      "url": "https://www.mercadolivre.com.br/iphone-18-pro-2-tb-preto-distribuidor-autorizado/p/MLB1077855557#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=36&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB7616019200&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:38.068392+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Meia‑noite - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 20450.0,
+      "original_price": 21083.0,
+      "reference_price": 21083.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 633.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-meianoite-distribuidor-autorizado/p/MLB1066159880#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6416154762&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.234110+00:00"
     },
     {
       "title": "61928-265241",
@@ -4455,7 +6189,7 @@
       "original_price": null,
       "reference_price": 2087.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 54,
+      "reference_samples": 55,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4464,7 +6198,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.234661+00:00"
+      "collected_at": "2026-12-19T13:23:44.427215+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900",
@@ -4483,7 +6217,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:27:13.120385+00:00"
+      "collected_at": "2026-12-19T13:24:27.823882+00:00"
     },
     {
       "title": "60933-571765",
@@ -4493,7 +6227,7 @@
       "original_price": null,
       "reference_price": 4769.97,
       "reference_kind": "histórico observado",
-      "reference_samples": 35,
+      "reference_samples": 36,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/notebook-acer-intel-core-i3-1305u-8gb-ddr5-ssd-256gb-15-3-wuxga-ips-linux-ag1551p37dq-571765/p",
@@ -4502,7 +6236,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-19T06:26:30.410391+00:00"
+      "collected_at": "2026-12-19T13:23:44.586770+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 512GB - Meia‑noite - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 16999.0,
+      "original_price": null,
+      "reference_price": 13282.0,
+      "reference_kind": "referência atual",
+      "reference_samples": 3,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-512gb-meianoite-distribuidor-autorizado/p/MLB1066159894#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=product&tracking_id=68636257-a801-4ef2-85da-039a847fe2e4&overlay_label_capability=not_apply&wid=MLB6478050730&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:21:04.704322+00:00"
+    },
+    {
+      "title": "iPhone Duo de 512 GB — Branco-estrela - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 23499.0,
+      "original_price": null,
+      "reference_price": 8050.0,
+      "reference_kind": "referência atual",
+      "reference_samples": 5,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.mercadolivre.com.br/iphone-duo-de-512-gb-branco-estrela-distribuidor-autorizado/p/MLB1077712458#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=product&tracking_id=9023278d-8d76-4f69-a409-e695c1330fdc&overlay_label_capability=not_apply&wid=MLB8014164434&sid=search",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-19T13:20:37.511675+00:00"
     }
   ],
   "active": [
@@ -4517,7 +6289,7 @@
       "original_price": 1653.86,
       "product_id": null,
       "product_key": "sem-marca|bx8071514400f|14400f",
-      "collected_at": "2026-12-19T06:27:12.454154+00:00",
+      "collected_at": "2026-12-19T13:24:27.297470+00:00",
       "metadata": {
         "collector": "retailer",
         "direct_retailer": true,
@@ -4525,9 +6297,63 @@
       },
       "baseline_price": 2544.32,
       "baseline_kind": "historico",
-      "baseline_samples": 70,
+      "baseline_samples": 69,
       "drop_pct": 56.8,
       "savings": 1444.33,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    },
+    {
+      "source": "TerabyteShop",
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "price": 1399.99,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 1933.9,
+      "product_id": null,
+      "product_key": "sem-marca|bx80768245k|245k",
+      "collected_at": "2026-12-19T13:24:27.774800+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/processadores"
+      },
+      "baseline_price": 3176.46,
+      "baseline_kind": "historico",
+      "baseline_samples": 63,
+      "drop_pct": 55.9,
+      "savings": 1776.47,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    },
+    {
+      "source": "TerabyteShop",
+      "title": "Processador Intel Core i7 14700F, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700F",
+      "price": 1899.99,
+      "url": "https://www.terabyteshop.com.br/produto/27113/processador-intel-core-i7-14700f-34-ghz-54ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700f",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 3643.54,
+      "product_id": null,
+      "product_key": "sem-marca|bx8071514700f|14700f",
+      "collected_at": "2026-12-19T13:24:27.521371+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/processadores"
+      },
+      "baseline_price": 3529.4,
+      "baseline_kind": "historico",
+      "baseline_samples": 74,
+      "drop_pct": 46.2,
+      "savings": 1629.41,
       "confidence": "media",
       "revalidated": true,
       "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
