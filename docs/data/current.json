@@ -1,16 +1,16 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-20T13:36:35.257700+00:00",
+  "generated_at": "2026-12-20T18:39:08.843193+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 0,
-  "observed_count": 224,
-  "product_count": 223,
-  "tracked_count": 80,
+  "active_count": 2,
+  "observed_count": 179,
+  "product_count": 179,
+  "tracked_count": 27,
   "configured_source_count": 15,
-  "responding_source_count": 9,
+  "responding_source_count": 7,
   "source_health": {
     "Shopee": {
       "ok": false,
@@ -18,11 +18,16 @@
       "items": 0
     },
     "Mercado Livre": {
-      "ok": true,
-      "message": "navegador",
-      "items": 3
+      "ok": false,
+      "message": "API 403: autenticação Mercado Livre não configurada",
+      "items": 0
     },
     "Amazon Brasil": {
+      "ok": false,
+      "message": "nenhum item do vendedor oficial",
+      "items": 0
+    },
+    "Magalu": {
       "ok": false,
       "message": "nenhum item do vendedor oficial",
       "items": 0
@@ -30,22 +35,22 @@
     "Fast Shop": {
       "ok": true,
       "message": "vendedor oficial confirmado no produto",
-      "items": 7
+      "items": 3
     },
-    "Magalu": {
+    "Casas Bahia": {
       "ok": false,
-      "message": "nenhum item do vendedor oficial",
+      "message": "nenhum candidato oficial",
       "items": 0
+    },
+    "Fujioka": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 16
     },
     "Gazin": {
       "ok": true,
       "message": "varejista direto",
       "items": 47
-    },
-    "Fujioka": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 17
     },
     "Nagem": {
       "ok": false,
@@ -57,11 +62,6 @@
       "message": "varejista direto",
       "items": 18
     },
-    "Casas Bahia": {
-      "ok": false,
-      "message": "nenhum candidato oficial",
-      "items": 0
-    },
     "Pichau": {
       "ok": false,
       "message": "nenhum item carregado",
@@ -70,12 +70,12 @@
     "Dufrio": {
       "ok": true,
       "message": "varejista direto",
-      "items": 36
+      "items": 39
     },
     "Loja TCL": {
       "ok": true,
       "message": "varejista direto",
-      "items": 20
+      "items": 24
     },
     "TerabyteShop": {
       "ok": true,
@@ -83,9 +83,9 @@
       "items": 32
     },
     "KaBuM!": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 44
+      "ok": false,
+      "message": "https://www.kabum.com.br/hardware/processadores: TimeoutException; https://www.kabum.com.br/hardware/placa-de-video-vga: TimeoutException; https://www.kabum.com.br/computadores/monitores: TimeoutException",
+      "items": 0
     }
   },
   "thresholds": {
@@ -120,7 +120,6 @@
       "Monitores",
       "Notebooks",
       "Outros",
-      "Placas de vídeo",
       "Processadores",
       "Smartphones",
       "TVs",
@@ -481,6 +480,44 @@
   ],
   "products": [
     {
+      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 334.14,
+      "original_price": 6361.9,
+      "reference_price": 6361.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 94.7,
+      "savings": 6027.76,
+      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-20T18:36:23.809413+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1399.99,
+      "original_price": 1933.9,
+      "reference_price": 3176.46,
+      "reference_kind": "histórico observado",
+      "reference_samples": 55,
+      "difference_pct": 55.9,
+      "savings": 1776.47,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-20T18:36:48.260536+00:00"
+    },
+    {
       "title": "Processador AMD Ryzen 9 7900X 4.7GHz (5.6GHz Turbo), 12-Cores 24-Threads, AM5, Sem Cooler, 100-100000589WOF",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
@@ -499,28 +536,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.315857+00:00"
-    },
-    {
-      "title": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1079.1,
-      "original_price": null,
-      "reference_price": 1960.8,
-      "reference_kind": "histórico observado",
-      "reference_samples": 15,
-      "difference_pct": 45.0,
-      "savings": 881.7,
-      "url": "https://www.kabum.com.br/produto/943392/monitor-gamer-tcl-25-qd-mini-led-300hz-25g64",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor TCL 25G64 300Hz Mini LED"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.719351+00:00"
+      "collected_at": "2026-12-20T18:36:48.060307+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001084WOF",
@@ -541,50 +557,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.601486+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Agon Quad 32” Aoc Wqhd, 180hz, 0.5ms Com 3.500:1 De Contraste - Cq32g4e/57 - Bivolt",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1115.1,
-      "original_price": null,
-      "reference_price": 1704.54,
-      "reference_kind": "histórico observado",
-      "reference_samples": 9,
-      "difference_pct": 34.6,
-      "savings": 589.44,
-      "url": "https://www.kabum.com.br/produto/924049/monitor-gamer-curvo-agon-quad-32-aoc-wqhd-180hz-0-5ms-com-3-500-1-de-contraste-cq32g4e-57-bivolt",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.527861+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 12000 BTUs LG AI Smart Inverter Voice Frio S3UQ12JA31E.EB2GAM1 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2199.0,
-      "original_price": 3172.2,
-      "reference_price": 3172.2,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.7,
-      "savings": 973.2,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-12000-btus-lg-ai-smart-inverter-voice-frio-s3uq12ja31e-eb2gam1-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.966624+00:00"
+      "collected_at": "2026-12-20T18:36:47.821058+00:00"
     },
     {
       "title": "Processador Intel Core i9 12900KF 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900KF",
@@ -603,7 +576,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.876538+00:00"
+      "collected_at": "2026-12-20T18:36:48.176012+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 7 265F Otimizado para IA, 2.4Ghz (5.3Ghz Turbo), Série 2, 20-Cores 20-Threads, LGA 1851, BX80768265F",
@@ -622,7 +595,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.002074+00:00"
+      "collected_at": "2026-12-20T18:36:48.143143+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -641,7 +614,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.207350+00:00"
+      "collected_at": "2026-12-20T18:36:35.754286+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700F 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700F",
@@ -660,7 +633,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.845761+00:00"
+      "collected_at": "2026-12-20T18:36:48.159544+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900KF, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900KF",
@@ -679,7 +652,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.285491+00:00"
+      "collected_at": "2026-12-20T18:36:48.339576+00:00"
     },
     {
       "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
@@ -698,7 +671,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:32.790025+00:00"
+      "collected_at": "2026-12-20T18:36:23.597260+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700K 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler, BX8071512700K",
@@ -717,7 +690,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.471942+00:00"
+      "collected_at": "2026-12-20T18:36:48.403525+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 9600X, 3.9GHz (5.4GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100001405WOF - Open Box",
@@ -736,7 +709,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.126396+00:00"
+      "collected_at": "2026-12-20T18:36:48.293270+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 225, Otimizado para IA, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851, BX80768225",
@@ -755,7 +728,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.535158+00:00"
+      "collected_at": "2026-12-20T18:36:47.760590+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
@@ -774,7 +747,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.086012+00:00"
+      "collected_at": "2026-12-20T18:36:24.205918+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 9 285K, Otimizado para IA, 3.7 Ghz (5.7Ghz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285K",
@@ -793,7 +766,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.091634+00:00"
+      "collected_at": "2026-12-20T18:36:48.277039+00:00"
+    },
+    {
+      "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1599.01,
+      "original_price": 2941.68,
+      "reference_price": 2941.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 45.6,
+      "savings": 1342.67,
+      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-consul-121-litros-cvu18gb-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.512153+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 250KF Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250KF",
@@ -812,7 +804,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.909120+00:00"
+      "collected_at": "2026-12-20T18:36:48.191485+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
@@ -831,7 +823,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.089197+00:00"
+      "collected_at": "2026-12-20T18:36:24.752118+00:00"
     },
     {
       "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
@@ -850,7 +842,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.525881+00:00"
+      "collected_at": "2026-12-20T18:36:25.097686+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -869,7 +861,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.663605+00:00"
+      "collected_at": "2026-12-20T18:36:24.032542+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
@@ -888,26 +880,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.058405+00:00"
+      "collected_at": "2026-12-20T18:36:23.655270+00:00"
     },
     {
-      "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2289.0,
-      "original_price": 3925.9,
-      "reference_price": 3925.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.7,
-      "savings": 1636.9,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-18-kg-automatica-digital-bwf18/9621/branco/110-volts",
+      "title": "Use o cupom PRESENTE",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 3059.1,
+      "original_price": 4199.0,
+      "reference_price": 5273.1,
+      "reference_kind": "referência atual",
+      "reference_samples": 6,
+      "difference_pct": 42.0,
+      "savings": 2214.0,
+      "url": "https://www.lojatcl.com.br/smart-tv-semp-65-polegadas-led-4k-s62r-roku-tv-wi-fi-hdr10-dolby-audio-brilho-ate-280-nits-65s62r-33496/p",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:32.908063+00:00"
+      "collected_at": "2026-12-20T18:36:52.002054+00:00"
     },
     {
       "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
@@ -926,26 +918,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.757000+00:00"
-    },
-    {
-      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 3729.0,
-      "original_price": 6361.9,
-      "reference_price": 6361.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.4,
-      "savings": 2632.9,
-      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.237295+00:00"
+      "collected_at": "2026-12-20T18:36:25.220542+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
@@ -964,7 +937,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.335817+00:00"
+      "collected_at": "2026-12-20T18:36:23.892370+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 5 250K Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250K",
@@ -983,7 +956,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.668240+00:00"
+      "collected_at": "2026-12-20T18:36:47.874800+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1002,7 +975,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.251584+00:00"
+      "collected_at": "2026-12-20T18:36:02.021262+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1021,7 +994,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.401347+00:00"
+      "collected_at": "2026-12-20T18:36:02.267699+00:00"
     },
     {
       "title": "Processador Intel Core i7 14700KF, 3.4 GHz (5.6GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700KF",
@@ -1040,7 +1013,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.224685+00:00"
+      "collected_at": "2026-12-20T18:36:48.101531+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2449.0,
+      "original_price": 4111.9,
+      "reference_price": 4111.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.4,
+      "savings": 1662.9,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-electrolux-essential-care-17kg-jetclean-cesto-inox-led17/4798/branco/220-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:24.647797+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900F, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900F",
@@ -1059,7 +1051,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.191848+00:00"
+      "collected_at": "2026-12-20T18:36:48.324287+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
@@ -1078,7 +1070,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.542208+00:00"
+      "collected_at": "2026-12-20T18:36:24.437983+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1097,7 +1089,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.974164+00:00"
+      "collected_at": "2026-12-20T18:36:52.494888+00:00"
     },
     {
       "title": "Processador Intel Core i5 12400F, 2.5GHz (4.4GHz Turbo), 12ª Geração, 6-Cores 12-Threads, LGA 1700, Com Cooler, BX8071512400F",
@@ -1107,7 +1099,7 @@
       "original_price": 1583.06,
       "reference_price": 1658.32,
       "reference_kind": "histórico observado",
-      "reference_samples": 59,
+      "reference_samples": 58,
       "difference_pct": 39.7,
       "savings": 658.33,
       "url": "https://www.terabyteshop.com.br/produto/20072/processador-intel-core-i5-12400f-25ghz-44ghz-turbo-12-geracao-6-cores-12-threads-lga-1700-bx8071512400f",
@@ -1116,7 +1108,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.391560+00:00"
+      "collected_at": "2026-12-20T18:36:47.686737+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1135,7 +1127,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.485566+00:00"
+      "collected_at": "2026-12-20T18:36:23.973291+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700KF 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler BX8071512700KF",
@@ -1154,26 +1146,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.437674+00:00"
-    },
-    {
-      "title": "Refrigerador Electrolux de 02 Portas Frost Free com 492 Litros AutoSense Efficient Inverse Preto - IB7BT",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 4639.0,
-      "original_price": 7599.0,
-      "reference_price": 7599.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 39.0,
-      "savings": 2960.0,
-      "url": "https://site.fastshop.com.br/refrigerador-electrolux-de-02-portas-frost-free-com-492-litros-autosense-efficient-inverse-preto---ib7bt-exib7bt_prd-198234/p",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:57.940807+00:00"
+      "collected_at": "2026-12-20T18:36:48.387253+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 8700G, 4.2GHz (5.1GHz Turbo), 8-Cores 16-Threads, AM5, 100-100001236SBX",
@@ -1192,7 +1165,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.973063+00:00"
+      "collected_at": "2026-12-20T18:36:48.228727+00:00"
     },
     {
       "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
@@ -1211,7 +1184,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.397034+00:00"
+      "collected_at": "2026-12-20T18:36:24.962800+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 8400F, 4.2GHz (4.7GHz Turbo), 6-Cores 12-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100001591BOX",
@@ -1230,7 +1203,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.645758+00:00"
+      "collected_at": "2026-12-20T18:36:48.043866+00:00"
     },
     {
       "title": "Processador Intel Core i5 12400, 2.5GHz (4.4GHz Turbo), 12ª Geração, 6-Cores 12-Threads, LGA 1700, Com Cooler, BX8071512400",
@@ -1249,7 +1222,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.581009+00:00"
+      "collected_at": "2026-12-20T18:36:47.800369+00:00"
     },
     {
       "title": "Processador Intel Core i5 12600K 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600K",
@@ -1268,7 +1241,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.408351+00:00"
+      "collected_at": "2026-12-20T18:36:48.371367+00:00"
     },
     {
       "title": "Processador Intel Core i7 14700, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700",
@@ -1287,7 +1260,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.512151+00:00"
+      "collected_at": "2026-12-20T18:36:47.738239+00:00"
     },
     {
       "title": "Processador Intel Core i5 12600KF 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600KF",
@@ -1306,7 +1279,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.375686+00:00"
+      "collected_at": "2026-12-20T18:36:48.355492+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas King Size Primeline HR 193x203",
@@ -1325,7 +1298,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:14.340347+00:00"
+      "collected_at": "2026-12-20T18:36:05.589268+00:00"
+    },
+    {
+      "title": "Use o cupom PRESENTE",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 3446.1,
+      "original_price": 4699.0,
+      "reference_price": 5273.1,
+      "reference_kind": "referência atual",
+      "reference_samples": 6,
+      "difference_pct": 34.6,
+      "savings": 1827.0,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:51.939766+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1344,7 +1336,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.282185+00:00"
+      "collected_at": "2026-12-20T18:36:35.773501+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1363,7 +1355,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.406893+00:00"
+      "collected_at": "2026-12-20T18:36:35.813698+00:00"
     },
     {
       "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
@@ -1382,7 +1374,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.899972+00:00"
+      "collected_at": "2026-12-20T18:36:24.610147+00:00"
     },
     {
       "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
@@ -1401,26 +1393,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.915173+00:00"
-    },
-    {
-      "title": "Use o cupom PRESENTE",
-      "source": "Loja TCL",
-      "store_name": "Loja TCL",
-      "price": 3446.1,
-      "original_price": 4699.0,
-      "reference_price": 5188.33,
-      "reference_kind": "histórico observado",
-      "reference_samples": 114,
-      "difference_pct": 33.6,
-      "savings": 1742.23,
-      "url": "https://www.lojatcl.com.br/smart-tv-tcl-65-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-65p7l-33308/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.875318+00:00"
+      "collected_at": "2026-12-20T18:36:25.273942+00:00"
     },
     {
       "title": "Notebook ASUS V16, NVIDIA RTX5050, Core 5, 16GB, 512GB SSD, Tela 16\" LCD LED FHD, Matte Black - V3607VH-RP106W",
@@ -1439,7 +1412,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:26.439135+00:00"
+      "collected_at": "2026-12-20T18:33:30.612781+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
@@ -1458,7 +1431,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.301877+00:00"
+      "collected_at": "2026-12-20T18:36:24.865510+00:00"
     },
     {
       "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
@@ -1477,7 +1450,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.147914+00:00"
+      "collected_at": "2026-12-20T18:36:24.791628+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1496,7 +1469,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.911200+00:00"
+      "collected_at": "2026-12-20T18:36:52.449649+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Imbera Dupla Ação 360 Litros HF360 Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2299.0,
+      "original_price": 3391.5,
+      "reference_price": 3391.5,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 32.2,
+      "savings": 1092.5,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-imbera-dupla-acao-360-litros-hf360-branco-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.686167+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1515,7 +1507,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.898519+00:00"
+      "collected_at": "2026-12-20T18:36:10.736126+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1534,7 +1526,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:30.030374+00:00"
+      "collected_at": "2026-12-20T18:36:10.786645+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1553,26 +1545,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:30.238306+00:00"
+      "collected_at": "2026-12-20T18:36:10.848369+00:00"
     },
     {
-      "title": "Refrigerador Side by Side Electrolux 2 Portas Frost Free 624 Litros AutoSense Inox Look - ES60S",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 7819.0,
-      "original_price": 11389.0,
-      "reference_price": 11389.0,
+      "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1699.01,
+      "original_price": 2471.46,
+      "reference_price": 2471.46,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 31.3,
-      "savings": 3570.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-electrolux-2-portas-frost-free-624-litros-autosense-inox-look---es60s-exes60s_prd-197769/p",
-      "category": "Eletrodomésticos",
+      "savings": 772.45,
+      "url": "https://www.dufrio.com.br/freezer-vertical-consul-159-litros-cvu18mb-branco-220v-220v.html",
+      "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:57.959134+00:00"
+      "collected_at": "2026-12-20T18:36:35.551058+00:00"
     },
     {
       "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
@@ -1591,7 +1583,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.106714+00:00"
+      "collected_at": "2026-12-20T18:36:23.704922+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1610,7 +1602,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.169955+00:00"
+      "collected_at": "2026-12-20T18:36:23.753665+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
@@ -1629,71 +1621,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:33.845412+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Connect Wi-Fi Frio AS-12TW2RLD - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1999.0,
-      "original_price": 2854.98,
-      "reference_price": 2854.98,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 30.0,
-      "savings": 855.98,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-connect-wi-fi-frio-as-12tw2rld-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:00.054589+00:00"
-    },
-    {
-      "title": "Smart TV 4K TCL 85\" Polegadas Top Premium SQD-Mini LED com Google TV, 144Hz VRR, Controle Preciso de Iluminação e Tela HVA - 85Q7DPRO",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 11799.0,
-      "original_price": 16319.0,
-      "reference_price": 16319.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.7,
-      "savings": 4520.0,
-      "url": "https://site.fastshop.com.br/smart-tv-4k-tcl-85--polegadas-top-premium-sqd-mini-led-com-google-tv--144hz-vrr--controle-preciso-de-iluminacao-e-tela-hva---85q7dpro-tk85q7dpropto_prd-185452/p",
-      "category": "TVs",
-      "tracked": true,
-      "watch_terms": [
-        "Smart TV 85 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:43.060506+00:00"
-    },
-    {
-      "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 16599.0,
-      "original_price": 22959.0,
-      "reference_price": 22959.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.7,
-      "savings": 6360.0,
-      "url": "https://site.fastshop.com.br/smart-tv-lg-qned-evo-mini-led-ai-4k-qned85-100--polegadas-2026-lg100qned8ttn_prd-173935/p",
-      "category": "TVs",
-      "tracked": true,
-      "watch_terms": [
-        "Smart TV 85 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:42.833907+00:00"
+      "collected_at": "2026-12-20T18:36:24.098503+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Voice +IA Frio S3NQ09AA31F.EB2GAM1 - 220V",
@@ -1715,7 +1643,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.495578+00:00"
+      "collected_at": "2026-12-20T18:36:35.363509+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -1737,7 +1665,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.212012+00:00"
+      "collected_at": "2026-12-20T18:36:34.955342+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -1759,7 +1687,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.841498+00:00"
+      "collected_at": "2026-12-20T18:36:34.999433+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -1781,29 +1709,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.266121+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS ROG Strix com Mode Triple, 27\", (4k 240HZ, QHD 400HZ Ou FHD 488HZ), 1ms, HDR10, G-Sync, USB-C, Preto - XG27UCMG",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 3999.99,
-      "original_price": null,
-      "reference_price": 5111.1,
-      "reference_kind": "histórico observado",
-      "reference_samples": 5,
-      "difference_pct": 21.7,
-      "savings": 1111.11,
-      "url": "https://www.kabum.com.br/produto/1017208/monitor-gamer-asus-rog-strix-com-mode-triple-27-4k-240hz-qhd-400hz-ou-fhd-488hz-1ms-hdr10-g-sync-usb-c-preto-xg27ucmg",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.398630+00:00"
+      "collected_at": "2026-12-20T18:36:34.979603+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
@@ -1825,73 +1731,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.045109+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1749.0,
-      "original_price": 2228.7,
-      "reference_price": 2228.7,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.5,
-      "savings": 479.7,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-hisense-eco-plus-ii-frio-as-09tw2rurck00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:05.868213+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Hi-Efficiency Frio AS-12TW2RLUHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2049.01,
-      "original_price": 2595.9,
-      "reference_price": 2595.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.1,
-      "savings": 546.89,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-hi-efficiency-frio-as-12tw2rluhb00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:00.091076+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2199.0,
-      "original_price": 2786.64,
-      "reference_price": 2786.64,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.1,
-      "savings": 587.64,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-9000-btus-lg-dual-inverter-compact-ia-frio-s3nq09aaqac-eb2gam1-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:05.831811+00:00"
+      "collected_at": "2026-12-20T18:36:35.466523+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -1913,7 +1753,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:10.736312+00:00"
+      "collected_at": "2026-12-20T18:36:45.652068+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
@@ -1935,7 +1775,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.370011+00:00"
+      "collected_at": "2026-12-20T18:36:35.144867+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -1957,7 +1797,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:10.676962+00:00"
+      "collected_at": "2026-12-20T18:36:45.625417+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Hi-Efficiency Frio AS-18TW2RWPHB00E - 220V",
@@ -1979,7 +1819,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.992927+00:00"
+      "collected_at": "2026-12-20T18:36:35.083232+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2001,7 +1841,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.705035+00:00"
+      "collected_at": "2026-12-20T18:36:35.402756+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2023,7 +1863,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.589671+00:00"
+      "collected_at": "2026-12-20T18:36:35.383733+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 9700X, 3.8GHz (5.5GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001404WOF",
@@ -2044,7 +1884,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.557057+00:00"
+      "collected_at": "2026-12-20T18:36:47.780787+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agratto Zen Top Frio ZICST9F-02 - 220V",
@@ -2066,29 +1906,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.818831+00:00"
+      "collected_at": "2026-12-20T18:36:35.426002+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 3149.01,
-      "original_price": 3839.28,
-      "reference_price": 3839.28,
+      "title": "Smart TV TCL 75 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 75Q7DPRO",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 7298.1,
+      "original_price": 8799.0,
+      "reference_price": 8799.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 18.0,
-      "savings": 690.27,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-18000-btus-agratto-liv-top-frio-lcst18f-02i-220v.html",
-      "category": "Climatização",
+      "difference_pct": 17.1,
+      "savings": 1500.9,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-75-polegadas-sqd-mini-led-4k-q7d-pro-wifi-bluetooth-google-tv-hdr10--144-hz-75q7dpro-33491/p",
+      "category": "TVs",
       "tracked": true,
       "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
+        "Smart TV 75 polegadas"
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:05.917292+00:00"
+      "collected_at": "2026-12-20T18:36:52.101133+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
@@ -2110,29 +1949,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.952384+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2049.01,
-      "original_price": 2452.08,
-      "reference_price": 2452.08,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 16.4,
-      "savings": 403.07,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-midea-ai-airvolution-frio-42efvcb09m5-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:05.798533+00:00"
+      "collected_at": "2026-12-20T18:36:35.445704+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2154,7 +1971,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.135140+00:00"
+      "collected_at": "2026-12-20T18:36:35.299220+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
@@ -2176,7 +1993,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.940783+00:00"
+      "collected_at": "2026-12-20T18:36:35.018106+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
@@ -2198,7 +2015,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.705895+00:00"
+      "collected_at": "2026-12-20T18:36:35.123787+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
@@ -2220,29 +2037,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.797827+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Kyn Top Frio KNICST12F-02 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1939.0,
-      "original_price": 2298.06,
-      "reference_price": 2298.06,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.6,
-      "savings": 359.06,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-agrato-kyn-top-frio-knicst12f-02-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:00.015983+00:00"
+      "collected_at": "2026-12-20T18:36:35.102251+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
@@ -2264,7 +2059,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.256545+00:00"
+      "collected_at": "2026-12-20T18:36:35.318809+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2286,50 +2081,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:58.343332+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus Frio AS-09TW2RLRCK00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2127.72,
-      "reference_price": 2127.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.4,
-      "savings": 328.71,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-hisense-eco-plus-frio-as-09tw2rlrck00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:00.132500+00:00"
-    },
-    {
-      "title": "Monitor Gamer Dell Alienware 25\", FHD, 320Hz, 0,5ms, IPS, DisplayPort e HDMI, FreeSync, Ajuste de Altura, Preto - AW2525HM",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2499.99,
-      "original_price": null,
-      "reference_price": 2941.17,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 15.0,
-      "savings": 441.18,
-      "url": "https://www.kabum.com.br/produto/947297/monitor-gamer-dell-alienware-25-fhd-320hz-0-5ms-ips-displayport-e-hdmi-freesync-ajuste-de-altura-preto-aw2525hm",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.567708+00:00"
+      "collected_at": "2026-12-20T18:36:35.340160+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2351,49 +2103,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.813802+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Husky Boreal 27\", FHD, 260Hz, 1ms, Adaptive Sync, VA, DisplayPort e HDMI, HDR - HMG00627PT",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1199.9,
-      "original_price": null,
-      "reference_price": 1333.22,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 10.0,
-      "savings": 133.32,
-      "url": "https://www.kabum.com.br/produto/873591/monitor-gamer-curvo-husky-boreal-27-fhd-260hz-1ms-adaptive-sync-va-displayport-e-hdmi-hdr-hmg00627pt",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.964463+00:00"
-    },
-    {
-      "title": "Monitor Gamer Gigabyte 27\", QHD, 200Hz, 0.5ms, IPS, Adaptive-Sync, G-Sync, FreeSync Premium, HDR 10, USB-C, Altura Ajustável - G27Q2",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1499.99,
-      "original_price": null,
-      "reference_price": 1666.66,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 10.0,
-      "savings": 166.67,
-      "url": "https://www.kabum.com.br/produto/994947/monitor-gamer-gigabyte-27-qhd-200hz-0-5ms-ips-adaptive-sync-g-sync-freesync-premium-hdr-10-usb-c-altura-ajustavel-g27q2",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.486500+00:00"
+      "collected_at": "2026-12-20T18:36:28.957488+00:00"
     },
     {
       "title": "Monitor Gamer TCL DLED 27\" Wide Full HD HDMI 27P1AD",
@@ -2414,7 +2124,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:14.154200+00:00"
+      "collected_at": "2026-12-20T18:36:05.149929+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -2436,49 +2146,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.590208+00:00"
-    },
-    {
-      "title": "Monitor Gamer Alienware 25\" 320Hz - Aw2525hm",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1926.06,
-      "original_price": 2049.0,
-      "reference_price": 2049.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 6.0,
-      "savings": 122.94,
-      "url": "https://www.kabum.com.br/produto/941806/monitor-gamer-alienware-25-320hz-aw2525hm",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.125914+00:00"
-    },
-    {
-      "title": "Monitor Gamer Alienware 32\" 4k QD-OLED, com Tecnologia Quantum Dot e Tela Curva 1700R - Aw3225qf",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 8543.66,
-      "original_price": 9089.0,
-      "reference_price": 9089.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 6.0,
-      "savings": 545.34,
-      "url": "https://www.kabum.com.br/produto/534732/monitor-gamer-alienware-32-4k-qd-oled-aw3225qf",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.615891+00:00"
+      "collected_at": "2026-12-20T18:36:04.418145+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -2500,762 +2168,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.123033+00:00"
-    },
-    {
-      "title": "Monitor Gamer Husky Boreal 25\", FHD, 200Hz, 1ms, IPS, Adaptive Sync, DisplayPort e HDMI, HDR - HMG00325PT",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 941.17,
-      "original_price": null,
-      "reference_price": 941.17,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/873588/monitor-gamer-husky-boreal-25-fhd-200hz-1ms-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00325pt",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.378628+00:00"
-    },
-    {
-      "title": "Monitor Concórdia Gamer Curvo 27\" CZ270F, 100Hz, LED FULL HD, HDMI, VGA, SRGB 99%",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1006.88,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/504136/monitor-gamer-curvo-concordia-27-100hz-led-full-hd-hdmi-vga-cz270f",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.242744+00:00"
-    },
-    {
-      "title": "Monitor Gamer Acer Nitro KG270 P0bi, 27\" FHD, 144Hz, 1ms, HDMI, Preto - UM.HX0AA.011",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1111.1,
-      "original_price": null,
-      "reference_price": 1111.1,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1049978/monitor-gamer-acer-nitro-kg270-p0bi-27-fhd-144hz-1ms-hdmi-preto-um-hx0aa-011",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.556595+00:00"
-    },
-    {
-      "title": "Monitor Gamer Rise Mode Prime 27\", Full HD, 240Hz, 1ms, IPS , FreeSync, HDR 400 HDMI e DisplayPort, Preto - RM-MOG-27F240FH-B",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1111.1,
-      "original_price": null,
-      "reference_price": 1055.55,
-      "reference_kind": "histórico observado",
-      "reference_samples": 6,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/957187/monitor-gamer-rise-mode-prime-27-full-hd-240hz-1ms-ips-freesync-hdr-400-hdmi-e-displayport-preto-rm-mog-27f240fh-b",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.030715+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Rise Mode Prime 27\", Full HD, 240Hz, 1ms, VA, FreeSync, HDR 400 HDMI e DisplayPort, Preto - RM-MOG-27C240FH-B",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1111.1,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/957188/monitor-gamer-curvo-rise-mode-prime-27-full-hd-240hz-1ms-va-freesync-hdr-400-hdmi-e-displayport-preto-rm-mog-27c240fh-b",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.461488+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IPS, VRR, G-Sync Comp, FreeSync Premium, HDR10, Som Integrado, Preto - VG249QM5F",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1176.46,
-      "original_price": null,
-      "reference_price": 1058.81,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017201/monitor-gamer-asus-tuf-23-8-full-hd-260hz-0-3ms-fast-ips-vrr-g-sync-comp-freesync-premium-hdr10-som-integrado-preto-vg249qm5f",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer Ultrawide 49 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.180986+00:00"
-    },
-    {
-      "title": "Monitor Ultrawide Lg 29\" Fhd 100hz Ips 1ms Dp HDMI Usb-c Maxx Audio - 29wq600b",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1259.1,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/717759/monitor-lg-29-ultrawid-100hz-1ms-fhd-branco-29wq600b-w-awzm",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 29 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.698565+00:00"
-    },
-    {
-      "title": "Monitor Gamer MSI MAG 272PF X24, 27\", Full HD, 240Hz, Rapid IPS, 0.5ms, FreeSync Premium, Ajuste de Altura, Speakers, Preto - 272PF X24",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1444.43,
-      "original_price": null,
-      "reference_price": 1444.43,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1049931/monitor-gamer-msi-mag-272pf-x24-27-fhd-rapid-ips-240hz-05ms-hdmi-displayport-adaptive-sync-ai-vision-preto-272pf-x24",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.619282+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS TUF Gaming Series 5, 27\", Full HD, Fast IPS, 260Hz, 0.3ms, HDR10, FreeSync, Preto - VG279QM5F",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1578.95,
-      "original_price": null,
-      "reference_price": 1578.95,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017202/monitor-gamer-asus-tuf-gaming-series-5-27-full-hd-fast-ips-260hz-03ms-hdr10-freesync-preto-vg279qm5f",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.124142+00:00"
-    },
-    {
-      "title": "Monitor Gamer LG UltraGear 27\", FHD, 180Hz, 1ms, IPS, DP e HDMI, HDR10, FreeSync, G-Sync - 27GS60F-B",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1684.2,
-      "original_price": null,
-      "reference_price": 1684.2,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/620992/monitor-gamer-lg-ultragear-27-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-27gs60f-b",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.202062+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo AOC 32\", QHD, 180Hz, 0.5ms, Fast VA, Adaptive Sync, HDR, Preto - CQ32G4E",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1704.54,
-      "original_price": null,
-      "reference_price": 1704.54,
-      "reference_kind": "histórico observado",
-      "reference_samples": 9,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/909133/monitor-gamer-curvo-aoc-32-qhd-180hz-0-5ms-fast-va-adaptive-sync-hdr-preto-cq32g4e",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.800612+00:00"
-    },
-    {
-      "title": "Monitor Gamer TCL 27\" DLED, Full HD, Até 300Hz, 0.5ms, IPS, HDR 400, HDMI e DP, Branco - 27P1AD",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1777.77,
-      "original_price": null,
-      "reference_price": 1777.77,
-      "reference_kind": "histórico observado",
-      "reference_samples": 5,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1078218/monitor-gamer-tcl-27-dled-full-hd-ate-300hz-0-5ms-ips-hdr-400-hdmi-e-dp-branco-27p1ad",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.221664+00:00"
-    },
-    {
-      "title": "Monitor Gamer AOC 24.5\", Full HD, 310Hz, 0.3ms, Fast IPS, G-Sync, HDR 400, Altura Ajustável, Preto - 25G4S/P",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1831.84,
-      "original_price": null,
-      "reference_price": 1831.84,
-      "reference_kind": "histórico observado",
-      "reference_samples": 5,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/909134/monitor-gamer-aoc-24-5-full-hd-310hz-0-3ms-fast-ips-g-sync-hdr-400-altura-ajustavel-preto-25g4s-p",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.889794+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS TUF 27\", QHD, 255Hz, 0.3ms, Fast IPS, G-Sync Comp, FreeSync Premium, HDR10, Som Integrado - VG27AQME5F",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1888.88,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017203/monitor-gamer-asus-tuf-27-qhd-255hz-0-3ms-fast-ips-g-sync-comp-freesync-premium-hdr10-som-integrado-vg27aqme5f",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.092824+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Acer EDT320Q S3BIIPX Nitro 32\" FHD LED, IPS, 180Hz, 1Ms, HDMI, Freesync, VESA - UM.JE0AA.305",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1888.88,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/635049/monitor-gamer-curvo-acer-edt320q-s3biipx-nitro-32-fhd-led-ips-180hz-1ms-hdmi-freesync-vesa-um-je0aa-305",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.635660+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo AOC 27\", Full HD, 280Hz, 0.3ms, Fast VA, Adaptive-Sync, HDR 10, Altura Ajustável, Preto - C27G4Z/P",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1891.0,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/909135/monitor-gamer-curvo-aoc-27-full-hd-280hz-0-3ms-fast-va-adaptive-sync-hdr-10-altura-ajustavel-preto-c27g4z-p",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.334501+00:00"
-    },
-    {
-      "title": "Monitor Gamer Gigabyte 27\", QHD, 180Hz, 1ms, IPS, VRR, FreeSync, HDR Ready, Preto - GS27QA-AS",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2000.0,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/613323/monitor-gamer-gigabyte-27-qhd-180hz-1ms-ips-vrr-freesync-hdr-ready-preto-gs27qa-as",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.308612+00:00"
-    },
-    {
-      "title": "Monitor Gamer TCL Mini LED 25\", 300Hz, 1ms, HDR 600, Altura Ajustável - 25G64",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2178.67,
-      "original_price": null,
-      "reference_price": 1960.8,
-      "reference_kind": "histórico observado",
-      "reference_samples": 15,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/929597/monitor-gamer-tcl-mini-led-25-300hz-1ms-hdr-600-altura-ajustavel-25g64",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor TCL 25G64 300Hz Mini LED"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.674356+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Acer ED343CUR J0bmiippx 34\", VA, UWQHD, 120Hz, 1ms, FreeSync, HDMI, DisplayPort, Preto - UM.CE3AA.003",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2222.21,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1069297/monitor-gamer-curvo-acer-ed343cur-j0bmiippx-34-va-uwqhd-120hz-1ms-freesync-hdmi-displayport-preto-umce3aa003",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 34 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.680296+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS ROG Strix 27\", QHD, 180Hz, 1ms, Fast IPS, VRR, G-Sync, FreeSync, HDR 400, USB-C, Altura Ajustável - XG27ACS",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2333.32,
-      "original_price": null,
-      "reference_price": 2333.32,
-      "reference_kind": "histórico observado",
-      "reference_samples": 6,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/626864/monitor-gamer-asus-rog-strix-27-qhd-180hz-1ms-fast-ips-vrr-g-sync-freesync-hdr-400-usb-c-altura-ajustavel-xg27acs",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.531283+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS ROG Strix 27\", QHD, 220Hz, 0.3ms, Fast IPS, VRR, G-Sync, FreeSync, HDR 400, Altura Ajustável - XG27ACSR",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2352.93,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017204/monitor-gamer-asus-rog-strix-27-qhd-220hz-0-3ms-fast-ips-vrr-g-sync-freesync-hdr-400-altura-ajustavel-xg27acsr",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.505260+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Husky Boreal 34\", WQHD, Ultrawide, 200Hz, 1ms, Adaptive Sync, DisplayPort e HDMI, HDR - HMG00234PT",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2422.21,
-      "original_price": null,
-      "reference_price": 2422.21,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/871300/monitor-gamer-curvo-husky-boreal-34-wqhd-ultrawide-200hz-1ms-adaptive-sync-displayport-e-hdmi-hdr-hmg00234pt",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 29 polegadas",
-        "Monitor Gamer Ultrawide 34 polegadas",
-        "Monitor Gamer Ultrawide 49 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.866575+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo AOC Agon 34\", Ultrawide, WQHD, 180Hz, 0.5ms, Fast VA, Adaptive-Sync, Altura Ajustável, Preto - U34G4C",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2444.43,
-      "original_price": null,
-      "reference_price": 2444.43,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/909137/monitor-gamer-curvo-aoc-agon-34-ultrawide-wqhd-180hz-0-5ms-fast-va-adaptive-sync-altura-ajustavel-preto-u34g4c",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 29 polegadas",
-        "Monitor Gamer Ultrawide 34 polegadas",
-        "Monitor Gamer Ultrawide 49 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.941691+00:00"
-    },
-    {
-      "title": "Monitor Gamer ASUS TUF 27\", QHD, 320Hz, 0.3ms, Fast IPS, FreeSync, Altura Ajustável, Som Integrado - VG27AQML5F",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2777.77,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017205/monitor-gamer-asus-tuf-27-qhd-320hz-03ms-fast-ips-freesync-altura-ajustavel-som-integrado-vg27aqml5f",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas",
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.737724+00:00"
-    },
-    {
-      "title": "Monitor Gamer Dell Alienware 27\" AW2726DL, Quad HD, 280Hz, G-Sync, Preto - 210-BWQM",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2888.88,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1065240/monitor-gamer-dell-alienware-27-aw2726dl-quad-hd-280hz-g-sync-preto-210-bwqm",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.049845+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo Gigabyte 34\", QHD, 200Hz, 1ms, VA, Adaptive-Sync, FreeSync Premium, HDR 400, Som Integrado, Preto - G34WQC2",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2941.17,
-      "original_price": null,
-      "reference_price": 2941.17,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/994951/monitor-gamer-curvo-gigabyte-34-qhd-200hz-1ms-va-adaptive-sync-freesync-premium-hdr-400-som-integrado-preto-g34wqc2",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 34 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.421009+00:00"
-    },
-    {
-      "title": "Monitor Gamer Curvo ASUS TUF 34\", WQHD, 250Hz, 0.5ms, Fast VA, FreeSync Premium, Altura Ajustável, Som Integrado, Preto - VG34WQML5A",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 3333.32,
-      "original_price": null,
-      "reference_price": 3333.32,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/952751/monitor-gamer-curvo-asus-tuf-34-wqhd-250hz-0-5ms-fast-va-freesync-premium-altura-ajustavel-som-integrado-preto-vg34wqml5a",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer Ultrawide 34 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.219897+00:00"
-    },
-    {
-      "title": "Monitor Gamer Gigabyte QD-OLED 27\", QHD, 240Hz, 0.03ms, IA, G-Sync, FreeSync, HDR 10, USB-C, Altura Ajustável, Preto - GO27Q24",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 4444.43,
-      "original_price": null,
-      "reference_price": 4444.43,
-      "reference_kind": "histórico observado",
-      "reference_samples": 8,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/994955/monitor-gamer-gigabyte-qd-oled-27-qhd-240hz-003ms-ia-g-sync-freesync-hdr-10-usb-c-altura-ajustavel-preto-go27q24",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor OLED 27 polegadas",
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.104954+00:00"
-    },
-    {
-      "title": "Monitor Gamer Husky Boreal OLED 27\", QHD, 240Hz, RGB, DisplayPort e HDMI, 1.07B Cores, Ajuste de Ângulo, Preto - HMG00727",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 4888.88,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/987422/monitor-gamer-husky-boreal-oled-27-qhd-240hz-rgb-displayport-e-hdmi-107b-cores-ajuste-de-angulo-preto-hmg00727",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor OLED 27 polegadas",
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.072996+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Palit RTX 5060 Ti DUAL NVIDIA GeForce 8GB GDDR7",
-      "source": "Mercado Livre",
-      "store_name": "KaBuM!",
-      "price": 5057.0,
-      "original_price": null,
-      "reference_price": 4199.99,
-      "reference_kind": "histórico observado",
-      "reference_samples": 28,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.mercadolivre.com.br/placa-de-video-palit-rtx-5060-ti-dual-nvidia-geforce-8gb-gddr7/p/MLB50318503#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=35&type=product&tracking_id=3d89a441-d2fe-426b-a477-8d26e03d2589&overlay_label_capability=not_apply&wid=MLB5220186463&sid=search",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:06.481212+00:00"
-    },
-    {
-      "title": "Placa de vídeo Gigabyte Eagle Ice Oc Rtx5060 Ti 8gb Gdrr7",
-      "source": "Mercado Livre",
-      "store_name": "KaBuM!",
-      "price": 5211.0,
-      "original_price": null,
-      "reference_price": 4635.32,
-      "reference_kind": "histórico observado",
-      "reference_samples": 6,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.mercadolivre.com.br/placa-de-video-gigabyte-eagle-ice-oc-rtx5060-ti-8gb-gdrr7/p/MLB53229832#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=15&type=product&tracking_id=3d89a441-d2fe-426b-a477-8d26e03d2589&overlay_label_capability=not_apply&wid=MLB7510068628&sid=search",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:06.045420+00:00"
-    },
-    {
-      "title": "Monitor Gamer Alienware 32 De 240 Hz - Aw3226dm",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 5499.0,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1062716/monitor-gamer-alienware-32-de-240-hz-aw3226dm",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 32 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.476634+00:00"
-    },
-    {
-      "title": "Monitor Gamer Gigabyte OLED 27\", QHD, 280Hz, 0.03ms, G-Sync, FreeSync, HDR 500, USB-C, Altura Ajustável, Som Integrado - MO27Q28G-SA",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 5681.81,
-      "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/912223/monitor-gamer-gigabyte-oled-27-qhd-280hz-0-03ms-g-sync-freesync-hdr-500-usb-c-altura-ajustavel-som-integrado-mo27q28g-sa",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor OLED 27 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.285284+00:00"
-    },
-    {
-      "title": "Monitor Gamer AOC Agon 27\", Quad HD, OLED, 240Hz, 0.03ms, G-Sync, Preto - Q27G4ZDR",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 5882.34,
-      "original_price": null,
-      "reference_price": 5882.34,
-      "reference_kind": "histórico observado",
-      "reference_samples": 5,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1065227/monitor-gamer-aoc-agon-27-quad-hd-oled-240hz-003ms-g-sync-preto-q27g4zdr",
-      "category": "Monitores",
-      "tracked": true,
-      "watch_terms": [
-        "Monitor OLED 27 polegadas",
-        "Monitor Gamer 24 polegadas",
-        "Monitor Gamer 27 polegadas"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.181033+00:00"
-    },
-    {
-      "title": "Placa De Vídeo Gigabyte Rtx 5060 Ti Gaming Oc 8gb Gddr7",
-      "source": "Mercado Livre",
-      "store_name": "KaBuM!",
-      "price": 6588.0,
-      "original_price": null,
-      "reference_price": 4199.99,
-      "reference_kind": "histórico observado",
-      "reference_samples": 28,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.mercadolivre.com.br/placa-de-video-gigabyte-rtx-5060-ti-gaming-oc-8gb-gddr7/p/MLB50520345#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=12&type=product&tracking_id=3d89a441-d2fe-426b-a477-8d26e03d2589&overlay_label_capability=not_apply&wid=MLB7499683550&sid=search",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:05.982669+00:00"
+      "collected_at": "2026-12-20T18:36:36.309627+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
@@ -3274,7 +2187,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.427977+00:00"
+      "collected_at": "2026-12-20T18:36:24.386555+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -3293,7 +2206,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:39.990935+00:00"
+      "collected_at": "2026-12-20T18:36:20.502274+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -3312,26 +2225,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.448620+00:00"
-    },
-    {
-      "title": "62360-353906",
-      "source": "Fujioka",
-      "store_name": "Fujioka",
-      "price": 4977.05,
-      "original_price": 6949.0,
-      "reference_price": 6949.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 28.4,
-      "savings": 1971.95,
-      "url": "https://www.fujioka.com.br/smart-tv-samsung-75-miniled-4k-m75h-2026-dlg-120hz-one-ui-tizen-gaming-hub-3-hdmi-wifi-bluetooth-un75m75hagxzd-353906/p",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:40.165932+00:00"
+      "collected_at": "2026-12-20T18:36:35.831988+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3350,7 +2244,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.757635+00:00"
+      "collected_at": "2026-12-20T18:36:52.392199+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 7700X 4.5GHz (5.4GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100000591WOF",
@@ -3369,7 +2263,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.344817+00:00"
+      "collected_at": "2026-12-20T18:36:48.121498+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3388,26 +2282,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:21.059443+00:00"
-    },
-    {
-      "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 8999.0,
-      "original_price": 12449.0,
-      "reference_price": 12449.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.7,
-      "savings": 3450.0,
-      "url": "https://site.fastshop.com.br/samsung-vision-ai-tv-65--oled-4k-s85h-2027-sgqn65s85hgfp_prd-193678/p",
-      "category": "TVs",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:42.883212+00:00"
+      "collected_at": "2026-12-20T18:36:52.536551+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3426,7 +2301,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.888072+00:00"
+      "collected_at": "2026-12-20T18:36:35.036804+00:00"
     },
     {
       "title": "Processador Intel Core i5 14600K, 3.5 GHz (5.3GHz Turbo), 14ª Geração, 14-Cores 20-Threads, LGA 1700, BX8071514600K",
@@ -3445,7 +2320,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.745901+00:00"
+      "collected_at": "2026-12-20T18:36:48.001555+00:00"
+    },
+    {
+      "title": "Freezer Horizontal 1 Porta Consul 309 Litros CHA31FB Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2399.01,
+      "original_price": 3295.62,
+      "reference_price": 3295.62,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 27.2,
+      "savings": 896.61,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-1-porta-consul-309-litros-cha31fb-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.704478+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
@@ -3464,7 +2358,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.274939+00:00"
+      "collected_at": "2026-12-20T18:36:24.309416+00:00"
     },
     {
       "title": "62341-353892",
@@ -3483,7 +2377,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.483311+00:00"
+      "collected_at": "2026-12-20T18:36:10.522959+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3502,7 +2396,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.844130+00:00"
+      "collected_at": "2026-12-20T18:36:52.422444+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3521,7 +2415,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:21.003262+00:00"
+      "collected_at": "2026-12-20T18:36:51.977905+00:00"
     },
     {
       "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
@@ -3540,7 +2434,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.475450+00:00"
+      "collected_at": "2026-12-20T18:36:25.065900+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -3559,7 +2453,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:39.855835+00:00"
+      "collected_at": "2026-12-20T18:36:20.415299+00:00"
     },
     {
       "title": "62343-353899",
@@ -3578,7 +2472,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:40.093892+00:00"
+      "collected_at": "2026-12-20T18:36:20.559350+00:00"
     },
     {
       "title": "62025-177003",
@@ -3597,7 +2491,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:39.899291+00:00"
+      "collected_at": "2026-12-20T18:36:20.444409+00:00"
     },
     {
       "title": "62018-177000",
@@ -3616,7 +2510,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:39.948683+00:00"
+      "collected_at": "2026-12-20T18:36:20.474357+00:00"
     },
     {
       "title": "62359-353903",
@@ -3635,7 +2529,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:40.036509+00:00"
+      "collected_at": "2026-12-20T18:36:20.531555+00:00"
     },
     {
       "title": "62019-177001",
@@ -3654,26 +2548,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:40.135856+00:00"
+      "collected_at": "2026-12-20T18:36:20.585210+00:00"
     },
     {
-      "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 2449.0,
-      "original_price": 3205.0,
-      "reference_price": 3205.0,
+      "title": "Refrigerador Linha Casa Side by Side Haier 523 Litros, Multi Air Flow, Duplo Inverter, Inox - HSS541",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 6999.0,
+      "original_price": 9199.0,
+      "reference_price": 9199.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 23.9,
+      "savings": 2200.0,
+      "url": "https://site.fastshop.com.br/refrigerador-linha-casa-side-by-side-haier-523-litros--multi-air-flow--duplo-inverter--inox---hss541-6xhss541ahds8_prd-170710/p",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:33:55.996281+00:00"
+    },
+    {
+      "title": "Use o cupom PRESENTE",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 47393.1,
+      "original_price": 61999.0,
+      "reference_price": 61999.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 23.6,
-      "savings": 756.0,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-electrolux-essential-care-17kg-jetclean-cesto-inox-led17/4798/branco/110-volts",
+      "savings": 14605.9,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-sqd-mini-led-4k-x11l-wifi-bluetooth-google-tv-hdr10--ultra-slim-85x11l-33451/p",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:34.948593+00:00"
+      "collected_at": "2026-12-20T18:36:52.058966+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
@@ -3692,7 +2605,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:36.058531+00:00"
+      "collected_at": "2026-12-20T18:36:25.386444+00:00"
     },
     {
       "title": "Processador Intel Core i7 12700 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700",
@@ -3702,7 +2615,7 @@
       "original_price": 3043.9,
       "reference_price": 3529.4,
       "reference_kind": "histórico observado",
-      "reference_samples": 68,
+      "reference_samples": 67,
       "difference_pct": 23.5,
       "savings": 829.41,
       "url": "https://www.terabyteshop.com.br/produto/20212/processador-intel-core-i7-12700-21ghz-49ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700",
@@ -3711,26 +2624,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.724745+00:00"
-    },
-    {
-      "title": "Refrigerador Side By Side LG de 03 Portas Frost Free com 628 Litros InstaView Inox Look - GC-X267GL5",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 17099.0,
-      "original_price": 22339.0,
-      "reference_price": 22339.0,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.5,
-      "savings": 5240.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-lg-de-03-portas-frost-free-com-628-litros-instaview-inox-look---gc-x267gl5-lggcx267gl5pa_prd-170092/p",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:30:57.996073+00:00"
+      "collected_at": "2026-12-20T18:36:47.940312+00:00"
     },
     {
       "title": "Processador Intel Core i9 12900K 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900K",
@@ -3749,7 +2643,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.506618+00:00"
+      "collected_at": "2026-12-20T18:36:48.419429+00:00"
     },
     {
       "title": "Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100000592SBX",
@@ -3768,7 +2662,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.944448+00:00"
+      "collected_at": "2026-12-20T18:36:48.209244+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -3787,7 +2681,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.485554+00:00"
+      "collected_at": "2026-12-20T18:36:35.851109+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3806,7 +2700,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.786078+00:00"
+      "collected_at": "2026-12-20T18:36:51.957892+00:00"
     },
     {
       "title": "Colchão Cama Box Gazin Molas Queen Size Primeline HR 158x198",
@@ -3825,7 +2719,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:14.238215+00:00"
+      "collected_at": "2026-12-20T18:36:05.419674+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3844,7 +2738,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.679403+00:00"
+      "collected_at": "2026-12-20T18:36:52.364092+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3863,7 +2757,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:59.340064+00:00"
+      "collected_at": "2026-12-20T18:36:35.794364+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3882,7 +2776,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.013379+00:00"
+      "collected_at": "2026-12-20T18:36:36.253531+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3901,7 +2795,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:21.028832+00:00"
+      "collected_at": "2026-12-20T18:36:52.517323+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1599.01,
+      "original_price": 2014.5,
+      "reference_price": 2014.5,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 20.6,
+      "savings": 415.49,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.531551+00:00"
+    },
+    {
+      "title": "Freezer Horizontal 1 Tampa Consul Dupla Ação 307 Litros CHA31MB Branco 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2049.01,
+      "original_price": 2569.38,
+      "reference_price": 2569.38,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 20.3,
+      "savings": 520.37,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-1-tampa-consul-dupla-acao-307-litros-cha31mb-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.667602+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
@@ -3920,7 +2852,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.335197+00:00"
+      "collected_at": "2026-12-20T18:36:02.123369+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3939,7 +2871,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:11.680545+00:00"
+      "collected_at": "2026-12-20T18:36:01.568277+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3958,7 +2890,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.813552+00:00"
+      "collected_at": "2026-12-20T18:36:52.079604+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3977,7 +2909,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.503636+00:00"
+      "collected_at": "2026-12-20T18:36:52.246396+00:00"
     },
     {
       "title": "Geladeira TCL 589 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3996,7 +2928,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.528331+00:00"
+      "collected_at": "2026-12-20T18:36:52.266250+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1399.0,
+      "original_price": 1741.14,
+      "reference_price": 1741.14,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 19.7,
+      "savings": 342.14,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.487464+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -4015,7 +2966,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.080125+00:00"
+      "collected_at": "2026-12-20T18:36:36.292761+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1799.01,
+      "original_price": 2227.68,
+      "reference_price": 2227.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 19.2,
+      "savings": 428.67,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.570821+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2338.86,
+      "reference_price": 2338.86,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.8,
+      "savings": 439.86,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.607975+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -4034,7 +3023,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.872103+00:00"
+      "collected_at": "2026-12-20T18:36:28.978731+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -4053,7 +3042,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.733852+00:00"
+      "collected_at": "2026-12-20T18:36:28.936365+00:00"
     },
     {
       "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
@@ -4072,7 +3061,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:35.662024+00:00"
+      "collected_at": "2026-12-20T18:36:25.159553+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4091,7 +3080,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.715896+00:00"
+      "collected_at": "2026-12-20T18:36:52.039440+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2307.24,
+      "reference_price": 2307.24,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.7,
+      "savings": 408.24,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.627600+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2307.24,
+      "reference_price": 2307.24,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.7,
+      "savings": 408.24,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.646397+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -4110,7 +3137,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.935021+00:00"
+      "collected_at": "2026-12-20T18:36:36.217421+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -4129,7 +3156,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.284734+00:00"
+      "collected_at": "2026-12-20T18:36:36.372716+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -4148,7 +3175,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.649310+00:00"
+      "collected_at": "2026-12-20T18:36:28.913269+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -4167,7 +3194,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.046372+00:00"
+      "collected_at": "2026-12-20T18:36:36.274171+00:00"
     },
     {
       "title": "62064-Branco",
@@ -4186,7 +3213,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.405713+00:00"
+      "collected_at": "2026-12-20T18:36:10.488216+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4205,7 +3232,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.318453+00:00"
+      "collected_at": "2026-12-20T18:36:35.062295+00:00"
+    },
+    {
+      "title": "Notebook ASUS, Intel Core Ultra 9, 32GB, 1TB, Tela de 14” OLED Touch, W11 Home, Antrim Gray - UX5406AA-SU185W",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 16999.0,
+      "original_price": 19999.0,
+      "reference_price": 19999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 15.0,
+      "savings": 3000.0,
+      "url": "https://site.fastshop.com.br/notebook-asus--intel-core-ultra-9--32gb--1tb--tela-de-14%E2%80%9D-oled-touch--w11-home--antrim-gray---ux5406aa-su185w-ux5406aacnzb_prd-189048/p",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:33:30.757916+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -4224,7 +3270,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.473047+00:00"
+      "collected_at": "2026-12-20T18:36:52.227587+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -4243,7 +3289,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.893910+00:00"
+      "collected_at": "2026-12-20T18:36:36.200412+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4262,7 +3308,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.940948+00:00"
+      "collected_at": "2026-12-20T18:36:52.472390+00:00"
+    },
+    {
+      "title": "Use o cupom PRESENTE",
+      "source": "Loja TCL",
+      "store_name": "Loja TCL",
+      "price": 6299.1,
+      "original_price": 7249.0,
+      "reference_price": 7249.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 13.1,
+      "savings": 949.9,
+      "url": "https://www.lojatcl.com.br/smart-tv-tcl-85-polegadas-qled-4k-p7l-wifi-bluetooth-google-tv-hdr10--120-hz-vrr-aipq-85p7l-33310/p",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:52.021283+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -4281,7 +3346,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.574547+00:00"
+      "collected_at": "2026-12-20T18:36:28.891317+00:00"
+    },
+    {
+      "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1849.0,
+      "original_price": 2115.48,
+      "reference_price": 2115.48,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 12.6,
+      "savings": 266.48,
+      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-philco-140-litros-pfv165b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-20T18:36:35.588974+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -4300,7 +3384,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.193745+00:00"
+      "collected_at": "2026-12-20T18:36:36.345746+00:00"
     },
     {
       "title": "61206-Branco",
@@ -4319,7 +3403,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.677935+00:00"
+      "collected_at": "2026-12-20T18:36:10.619109+00:00"
     },
     {
       "title": "Processador Intel Core Ultra 9 285, Otimizado para IA, 2.5GHz (5.6GHz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285",
@@ -4338,7 +3422,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.028648+00:00"
+      "collected_at": "2026-12-20T18:36:48.244709+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4357,7 +3441,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.156331+00:00"
+      "collected_at": "2026-12-20T18:36:36.326888+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
@@ -4376,7 +3460,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.507839+00:00"
+      "collected_at": "2026-12-20T18:36:02.478768+00:00"
     },
     {
       "title": "Impressora Multifuncional Epson EcoTank L3351 Colorido Wi-Fi",
@@ -4395,7 +3479,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.962554+00:00"
+      "collected_at": "2026-12-20T18:36:04.877549+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
@@ -4414,7 +3498,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.024449+00:00"
+      "collected_at": "2026-12-20T18:36:01.737499+00:00"
     },
     {
       "title": "Caixa de Som Portátil JBL Cove M1 110W Bluetooth Auracast",
@@ -4433,7 +3517,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.499909+00:00"
+      "collected_at": "2026-12-20T18:36:04.334154+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Wi-Fi",
@@ -4452,7 +3536,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.402657+00:00"
+      "collected_at": "2026-12-20T18:36:04.255307+00:00"
     },
     {
       "title": "Freezer Philco 200L 1 Porta Vertical Degelo Manual PFV20B",
@@ -4471,7 +3555,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.669510+00:00"
+      "collected_at": "2026-12-20T18:36:04.492051+00:00"
     },
     {
       "title": "Ar Condicionado Split Hi Wall TCL 9.000 BTUs Filtro HD e Modo Eco Frio",
@@ -4490,7 +3574,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:12.846716+00:00"
+      "collected_at": "2026-12-20T18:36:03.401548+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Wi-Fi",
@@ -4509,7 +3593,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.451979+00:00"
+      "collected_at": "2026-12-20T18:36:04.301911+00:00"
     },
     {
       "title": "Smartphone OPPO A6 Pro 5G 6.57\" Octa Core 256GB 8GB Câmera Dupla",
@@ -4528,7 +3612,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.787861+00:00"
+      "collected_at": "2026-12-20T18:36:04.637955+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Combo AMS Lite Wi-Fi",
@@ -4547,7 +3631,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.234574+00:00"
+      "collected_at": "2026-12-20T18:36:04.082613+00:00"
     },
     {
       "title": "Bicicleta Elétrica Aro 24 EcoFlash Lite 800W Freio a Disco",
@@ -4566,7 +3650,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:14.077031+00:00"
+      "collected_at": "2026-12-20T18:36:04.981398+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Combo AMS Lite Wi-Fi",
@@ -4585,7 +3669,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.323776+00:00"
+      "collected_at": "2026-12-20T18:36:04.170922+00:00"
     },
     {
       "title": "Notebook Acer Aspire Go 5 i5-13420H Linux 8GB 256GB SSD 15.6\" AG15-71P-54J6",
@@ -4604,7 +3688,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:13.867684+00:00"
+      "collected_at": "2026-12-20T18:36:04.747511+00:00"
     },
     {
       "title": "Processador AMD Ryzen 5 7600X 4.7GHz (5.3GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100000593WOF",
@@ -4614,7 +3698,7 @@
       "original_price": 1491.9,
       "reference_price": 1491.9,
       "reference_kind": "histórico observado",
-      "reference_samples": 78,
+      "reference_samples": 77,
       "difference_pct": 6.2,
       "savings": 91.91,
       "url": "https://www.terabyteshop.com.br/produto/22262/processador-amd-ryzen-5-7600x-47ghz-53ghz-turbo-6-cores-12-threads-am5-100-100000593wof",
@@ -4623,7 +3707,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:19.622076+00:00"
+      "collected_at": "2026-12-20T18:36:47.847719+00:00"
     },
     {
       "title": "Memória DDR4 16GB 3200MHz Hiksemi Armor, HSC416U32D2",
@@ -4642,7 +3726,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:49.337036+00:00"
+      "collected_at": "2026-12-20T18:36:29.207110+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4661,7 +3745,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:56.980016+00:00"
+      "collected_at": "2026-12-20T18:36:36.235427+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4680,7 +3764,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:48.986533+00:00"
+      "collected_at": "2026-12-20T18:36:29.019243+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4699,7 +3783,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:57.251813+00:00"
+      "collected_at": "2026-12-20T18:36:36.359877+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4718,7 +3802,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.560118+00:00"
+      "collected_at": "2026-12-20T18:36:52.283163+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4737,7 +3821,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.587737+00:00"
+      "collected_at": "2026-12-20T18:36:52.305540+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4756,7 +3840,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.611801+00:00"
+      "collected_at": "2026-12-20T18:36:52.322806+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4775,7 +3859,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.649568+00:00"
+      "collected_at": "2026-12-20T18:36:52.346477+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4794,45 +3878,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:30.180782+00:00"
-    },
-    {
-      "title": "Monitor Gamer MSI MAG 25\", Full HD, 200Hz, 0.5ms, Rapid IPS, FreeSync Premium, HDR Ready, Preto - MAG 255F E20",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1111.1,
-      "original_price": null,
-      "reference_price": 1111.1,
-      "reference_kind": "histórico observado",
-      "reference_samples": 5,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/993242/monitor-gamer-msi-mag-25-full-hd-200hz-0-5ms-rapid-ips-freesync-premium-hdr-ready-preto-mag-255f-e20",
-      "category": "Monitores",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:29.823013+00:00"
-    },
-    {
-      "title": "Monitor Portátil ASUS ZenScreen 15.6\"\", Full HD, IPS, HDMI, USB Type-C, Filtro Blue Light, Anti-reflexo - MB16AHVE",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 1176.46,
-      "original_price": null,
-      "reference_price": 1176.46,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017206/monitor-portatil-asus-zenscreen-15-6-full-hd-ips-hdmi-usb-type-c-filtro-blue-light-anti-reflexo-mb16ahve",
-      "category": "Monitores",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.073810+00:00"
+      "collected_at": "2026-12-20T18:36:10.828670+00:00"
     },
     {
       "title": "61928-265241",
@@ -4842,7 +3888,7 @@
       "original_price": null,
       "reference_price": 2087.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 60,
+      "reference_samples": 61,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4851,26 +3897,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.576297+00:00"
+      "collected_at": "2026-12-20T18:36:10.573546+00:00"
     },
     {
-      "title": "Monitor Profissional ASUS ProArt 24\"\", Full HD, IPS, Altura Ajustável, Som Integrado - PA249CGV",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 2705.87,
+      "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 2289.0,
       "original_price": null,
-      "reference_price": null,
-      "reference_kind": null,
-      "reference_samples": 0,
+      "reference_price": 2289.0,
+      "reference_kind": "histórico observado",
+      "reference_samples": 68,
       "difference_pct": 0.0,
       "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/1017209/monitor-profissional-asus-proart-24-full-hd-ips-altura-ajustavel-som-integrado-pa249cgv",
-      "category": "Monitores",
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-18-kg-automatica-digital-bwf18/9621/branco/110-volts",
+      "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.356752+00:00"
+      "collected_at": "2026-12-20T18:36:23.619209+00:00"
     },
     {
       "title": "Processador Intel Core i9 14900, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900",
@@ -4878,7 +3924,7 @@
       "store_name": "TerabyteShop",
       "price": 3999.99,
       "original_price": null,
-      "reference_price": 3199.99,
+      "reference_price": 3474.99,
       "reference_kind": "histórico observado",
       "reference_samples": 38,
       "difference_pct": 0.0,
@@ -4889,7 +3935,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:34:20.159210+00:00"
+      "collected_at": "2026-12-20T18:36:48.308821+00:00"
     },
     {
       "title": "60933-571765",
@@ -4899,7 +3945,7 @@
       "original_price": null,
       "reference_price": 4769.97,
       "reference_kind": "histórico observado",
-      "reference_samples": 41,
+      "reference_samples": 42,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/notebook-acer-intel-core-i3-1305u-8gb-ddr5-ssd-256gb-15-3-wuxga-ips-linux-ag1551p37dq-571765/p",
@@ -4908,29 +3954,65 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-20T13:33:29.761767+00:00"
-    },
-    {
-      "title": "Monitor Profissional ASUS ProArt 32\", 4K, IPS, HDR, USB-C, Altura Ajustável, Som Integrado - PA329CRV",
-      "source": "KaBuM!",
-      "store_name": "KaBuM!",
-      "price": 5666.66,
-      "original_price": null,
-      "reference_price": 5666.66,
-      "reference_kind": "histórico observado",
-      "reference_samples": 7,
-      "difference_pct": 0.0,
-      "savings": 0.0,
-      "url": "https://www.kabum.com.br/produto/515056/monitor-profissional-asus-proart-32-4k-ips-hdr-usb-c-altura-ajustavel-som-integrado-pa329crv",
-      "category": "Monitores",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-20T13:36:30.264505+00:00"
+      "collected_at": "2026-12-20T18:36:10.654477+00:00"
     }
   ],
-  "active": [],
+  "active": [
+    {
+      "source": "Gazin",
+      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
+      "price": 334.14,
+      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
+      "store_name": "Gazin",
+      "official": true,
+      "available": true,
+      "original_price": 6361.9,
+      "product_id": null,
+      "product_key": "brastemp|brm62|512l",
+      "collected_at": "2026-12-20T18:36:23.809413+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.gazin.com.br/categoria/eletrodomesticos"
+      },
+      "baseline_price": 3669.0,
+      "baseline_kind": "historico",
+      "baseline_samples": 136,
+      "drop_pct": 90.9,
+      "savings": 3334.86,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "Gazin: domínio e preço confirmados novamente",
+      "status": "active"
+    },
+    {
+      "source": "TerabyteShop",
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "price": 1399.99,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 1933.9,
+      "product_id": null,
+      "product_key": "sem-marca|bx80768245k|245k",
+      "collected_at": "2026-12-20T18:36:48.260536+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/processadores"
+      },
+      "baseline_price": 3176.46,
+      "baseline_kind": "historico",
+      "baseline_samples": 55,
+      "drop_pct": 55.9,
+      "savings": 1776.47,
+      "confidence": "media",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    }
+  ],
   "notes": [
     "Atualização executada inteiramente nos servidores do GitHub.",
     "As buscas mais pesadas são rotacionadas entre as execuções horárias para manter boa cobertura sem travar a rodada.",
