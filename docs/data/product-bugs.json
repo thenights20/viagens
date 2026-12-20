@@ -1,15 +1,17 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-20T15:58:55.439763Z",
+  "generated_at": "2026-12-20T19:45:51.917646Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 0,
-  "strong_count": 0,
-  "critical_count": 0,
-  "confirmed_count": 0,
+  "active_count": 1,
+  "strong_count": 1,
+  "critical_count": 1,
+  "confirmed_count": 1,
   "sensor_bug_count": 0,
-  "scanner_count": 0,
-  "queries_this_run": [],
+  "scanner_count": 1,
+  "queries_this_run": [
+    "smart tv 50"
+  ],
   "source_health": {
     "Magalu": {
       "ok": true,
@@ -34,12 +36,47 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 0,
-      "candidates_seen": 0,
-      "message": "nenhum candidato extremo nesta rodada",
+      "items": 1,
+      "candidates_seen": 1,
+      "message": "scanner rápido",
       "errors": []
     }
   },
-  "validation_errors": [],
-  "bugs": []
+  "validation_errors": [
+    "Amazon Brasil · ELG Suporte de Parede Articulado para TV 26 a 65 Polegadas Braço 41,4cm: preço não apareceu novamente na página"
+  ],
+  "bugs": [
+    {
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
+      "price": 334.14,
+      "original_price": 6361.9,
+      "reference_price": 6361.9,
+      "url": "https://www.gazin.com.br/produto/geladeira-brastemp-512l-frost-free-duplex-brm62/10196/inox/bivolt",
+      "category": "Eletrodomésticos",
+      "available": true,
+      "trusted": true,
+      "revalidated": true,
+      "collector": "radar-historico",
+      "collected_at": "2026-12-20T18:36:23.809413+00:00",
+      "bug_score": 100,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "Geladeira",
+      "baseline_price": 6361.9,
+      "baseline_kind": "histórico/mercado",
+      "drop_pct": 94.7,
+      "savings": 6027.76,
+      "reasons": [
+        "95% abaixo de histórico/mercado",
+        "preço impossível para a faixa de Geladeira",
+        "preço reaberto e confirmado",
+        "vendedor/loja com sinal de confiança"
+      ],
+      "first_seen": "2026-12-20T19:45:51.917646Z",
+      "last_seen": "2026-12-20T19:45:51.917646Z",
+      "sightings": 1,
+      "fresh": true
+    }
+  ]
 }
