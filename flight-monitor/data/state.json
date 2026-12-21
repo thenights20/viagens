@@ -1102659,6 +1102659,52 @@
           "baseline_scope": "rota + antecedência 0-7",
           "confirmation_detail": "none",
           "record": false
+        },
+        {
+          "origin": "DOU",
+          "destination": "JDO",
+          "departure_date": "2027-03-21",
+          "return_date": "2027-03-25",
+          "airline": "LATAM",
+          "price": 1410.0,
+          "duration": "",
+          "duration_minutes": 0,
+          "stops": "1 escala",
+          "stops_count": 1,
+          "departure": "",
+          "arrival": "",
+          "url": "https://www.google.com/travel/flights?q=Flights+from+DOU+to+JDO+on+2027-03-21+returning+2027-03-25",
+          "provider": "swoop",
+          "fallback_used": true,
+          "origin_name": "Dourados",
+          "destination_name": "Juazeiro do Norte",
+          "observed_at": "2026-12-21T09:43:23.632853Z",
+          "scan_id": "20261221T094323Z-409",
+          "days_before_departure": 90,
+          "booking_bucket": "61+",
+          "departure_season": "M03",
+          "trip_days": 4,
+          "deal_score": 49,
+          "status": "NORMAL",
+          "baseline_price": 1676.0,
+          "baseline_kind": "histórico próprio",
+          "discount_pct": 15.9,
+          "savings": 266.0,
+          "percentile": 0.0,
+          "z_score": -0.98,
+          "history_count": 8,
+          "history_days": 8,
+          "p05": 1487.3,
+          "p10": 1500.6,
+          "p20": 1515.6,
+          "p30": 1529.5,
+          "p50": 1676.0,
+          "lowest_observed": 1474.0,
+          "is_new_low": true,
+          "near_historical_low": true,
+          "confirmation": "none",
+          "baseline_scope": "rota + antecedência 61+",
+          "record": true
         }
       ]
     },
@@ -1678673,32 +1678719,33 @@
       ]
     }
   },
-  "last_scan_at": "2026-12-21T02:39:25.781276Z",
+  "last_scan_at": "2026-12-21T09:43:23.632853Z",
   "last_scan": {
-    "scan_number": 408,
-    "scan_id": "20261221T023925Z-408",
+    "scan_number": 409,
+    "scan_id": "20261221T094323Z-409",
     "origin_codes": [
-      "PPB",
-      "MII"
+      "DOU",
+      "PMG",
+      "JTC"
     ],
     "destination_codes": [
-      "BEL",
-      "MAO",
-      "PVH",
-      "BVB",
-      "MCP",
-      "PMW"
+      "JDO",
+      "IOS",
+      "BPS",
+      "PNZ",
+      "EZE",
+      "AEP"
     ],
     "date_profile": "datas distribuídas até ~9 meses",
-    "queries": 120,
-    "regular_results": 12,
+    "queries": 180,
+    "regular_results": 1,
     "discovery_results": 0,
-    "fallback_results": 12,
-    "results": 12,
+    "fallback_results": 1,
+    "results": 1,
     "revalidated": 0,
-    "errors": 188
+    "errors": 321
   },
-  "scan_counter": 408,
+  "scan_counter": 409,
   "alerts": {
     "CGH-PET": {
       "origin": "CGH",
