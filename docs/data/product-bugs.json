@@ -1,19 +1,15 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-21T23:45:30.328181Z",
+  "generated_at": "2026-12-22T04:16:43.074372Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
-  "strong_count": 1,
-  "critical_count": 1,
-  "confirmed_count": 1,
+  "active_count": 0,
+  "strong_count": 0,
+  "critical_count": 0,
+  "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 7,
-  "queries_this_run": [
-    "geladeira",
-    "lava e seca",
-    "nintendo switch 2"
-  ],
+  "scanner_count": 0,
+  "queries_this_run": [],
   "source_health": {
     "Magalu": {
       "ok": true,
@@ -38,51 +34,12 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 7,
-      "candidates_seen": 7,
-      "message": "scanner rápido",
+      "items": 0,
+      "candidates_seen": 0,
+      "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     }
   },
-  "validation_errors": [
-    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página",
-    "Amazon Brasil · Panos lava e seca 5 peças - Simplo: preço não apareceu novamente na página",
-    "Amazon Brasil · Kit 3 Potes Herméticos para Geladeira com Escorredor Removível, Organizadores de Alimentos, Frutas e Verduras, Recipientes para Armazenamento e Organização da Cozinha: preço não apareceu novamente na página",
-    "Amazon Brasil · Cartão Nintendo Switch 2 Samsung microSD Express 256 GB: preço não apareceu novamente na página",
-    "Amazon Brasil · Mario Kart World - Nintendo Switch 2: preço não apareceu novamente na página",
-    "Amazon Brasil · Mario Kart World - Nintendo Switch 2: preço não apareceu novamente na página"
-  ],
-  "bugs": [
-    {
-      "source": "Amazon Brasil",
-      "store_name": "Amazon Brasil",
-      "title": "Neutralizador De Odores, Soin, Secar, Geladeira, 38 Gramas",
-      "price": 10.35,
-      "original_price": 11.81,
-      "url": "https://www.amazon.com.br/Neutralizador-Odores-Secar-Geladeira-Gramas/dp/B07H4WKDS9/ref=sr_1_50",
-      "search_query": "geladeira",
-      "available": true,
-      "trusted": false,
-      "revalidated": true,
-      "collector": "fast-market-scan",
-      "bug_score": 100,
-      "bug_status": "🚨 BUG PROVÁVEL",
-      "category_rule": "Geladeira",
-      "category": "Eletrodomésticos",
-      "baseline_price": 1400.0,
-      "baseline_kind": "piso conservador da categoria",
-      "drop_pct": 99.3,
-      "savings": 1389.65,
-      "reasons": [
-        "99% abaixo de piso conservador da categoria",
-        "preço impossível para a faixa de Geladeira",
-        "preço reaberto e confirmado"
-      ],
-      "verification_note": "preço confirmado; vendedor precisa conferência manual",
-      "first_seen": "2026-12-21T23:45:30.328181Z",
-      "last_seen": "2026-12-21T23:45:30.328181Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ]
+  "validation_errors": [],
+  "bugs": []
 }
