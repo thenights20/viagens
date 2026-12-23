@@ -1,24 +1,27 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-23T10:40:14.059962Z",
+  "generated_at": "2026-12-23T17:35:52.272333Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 0,
-  "strong_count": 0,
-  "critical_count": 0,
-  "confirmed_count": 0,
+  "active_count": 3,
+  "strong_count": 1,
+  "critical_count": 1,
+  "confirmed_count": 1,
   "sensor_bug_count": 0,
-  "scanner_count": 0,
-  "queries_this_run": [],
+  "scanner_count": 25,
+  "queries_this_run": [
+    "estante tv",
+    "painel tv"
+  ],
   "source_health": {
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -34,12 +37,112 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 0,
-      "candidates_seen": 0,
-      "message": "nenhum candidato extremo nesta rodada",
+      "items": 25,
+      "candidates_seen": 25,
+      "message": "scanner rápido",
       "errors": []
     }
   },
-  "validation_errors": [],
-  "bugs": []
+  "validation_errors": [
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Egeo Frisado Para Quarto Ou Sala Ideal Para TV De Até 50 Polegadas (HANOVER 2): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend): preço não apareceu novamente na página",
+    "Amazon Brasil · Painel TV até 55 Polegadas Matt com porta Off white/Nature - JM Casa dos Moveis: preço não apareceu novamente na página",
+    "Amazon Brasil · Painel Âmbar Para TVs Até 65 Polegadas - Bechara Off-White/Cinamomo/Ripado: preço não apareceu novamente na página"
+  ],
+  "bugs": [
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Frisado para TV até 50 Polegadas com Prateleira 120x90 cm para Sala Quarto - Loja Inova BR (Hanover Fend)",
+      "price": 208.9,
+      "original_price": 219.9,
+      "url": "https://www.amazon.com.br/Painel-Frisado-Polegadas-Prateleira-120x90/dp/B0H3GPBBKP/ref=cs_sr_dp_3",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": true,
+      "collector": "fast-market-scan",
+      "bug_score": 97,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 79.1,
+      "savings": 791.1,
+      "reasons": [
+        "79% abaixo de piso conservador da categoria",
+        "preço impossível para a faixa de TV 50 polegadas",
+        "preço reaberto e confirmado"
+      ],
+      "verification_note": "preço confirmado; vendedor precisa conferência manual",
+      "first_seen": "2026-12-23T17:35:52.272333Z",
+      "last_seen": "2026-12-23T17:35:52.272333Z",
+      "sightings": 1,
+      "fresh": true
+    },
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Suspenso Para Tv sala quarto Até 50 Polegadas (OFF NATURE)",
+      "price": 272.65,
+      "original_price": 287.0,
+      "url": "https://www.amazon.com.br/Painel-Suspenso-quarto-Polegadas-NATURE/dp/B0H3WL7RV3/ref=sr_1_6",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": false,
+      "collector": "fast-market-scan",
+      "bug_score": 66,
+      "bug_status": "🟢 SUSPEITO",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 72.7,
+      "savings": 727.35,
+      "reasons": [
+        "73% abaixo de piso conservador da categoria",
+        "muito abaixo do piso conservador de TV 50 polegadas"
+      ],
+      "first_seen": "2026-12-23T17:35:52.272333Z",
+      "last_seen": "2026-12-23T17:35:52.272333Z",
+      "sightings": 1,
+      "fresh": true
+    },
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "Painel Suspenso Para Tv sala quarto Até 50 Polegadas (OFF NATURE)",
+      "price": 272.65,
+      "original_price": 287.0,
+      "url": "https://www.amazon.com.br/Painel-Suspenso-quarto-Polegadas-NATURE/dp/B0H3WL7RV3/ref=cs_sr_dp",
+      "search_query": "painel tv",
+      "available": true,
+      "trusted": false,
+      "revalidated": false,
+      "collector": "fast-market-scan",
+      "bug_score": 66,
+      "bug_status": "🟢 SUSPEITO",
+      "category_rule": "TV 50 polegadas",
+      "category": "TVs",
+      "baseline_price": 1000.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 72.7,
+      "savings": 727.35,
+      "reasons": [
+        "73% abaixo de piso conservador da categoria",
+        "muito abaixo do piso conservador de TV 50 polegadas"
+      ],
+      "first_seen": "2026-12-23T17:35:52.272333Z",
+      "last_seen": "2026-12-23T17:35:52.272333Z",
+      "sightings": 1,
+      "fresh": true
+    }
+  ]
 }
