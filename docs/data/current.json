@@ -1,16 +1,16 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-25T20:03:50.347514+00:00",
+  "generated_at": "2026-12-26T00:17:50.205015+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 0,
-  "observed_count": 222,
-  "product_count": 221,
-  "tracked_count": 81,
+  "active_count": 1,
+  "observed_count": 211,
+  "product_count": 210,
+  "tracked_count": 74,
   "configured_source_count": 15,
-  "responding_source_count": 7,
+  "responding_source_count": 8,
   "source_health": {
     "Shopee": {
       "ok": false,
@@ -18,9 +18,9 @@
       "items": 0
     },
     "Mercado Livre": {
-      "ok": false,
-      "message": "API 403: autenticação Mercado Livre não configurada",
-      "items": 0
+      "ok": true,
+      "message": "navegador",
+      "items": 28
     },
     "Amazon Brasil": {
       "ok": false,
@@ -32,25 +32,25 @@
       "message": "nenhum item do vendedor oficial",
       "items": 0
     },
+    "Fast Shop": {
+      "ok": true,
+      "message": "vendedor oficial confirmado no produto",
+      "items": 7
+    },
     "Gazin": {
       "ok": true,
       "message": "varejista direto",
       "items": 38
     },
-    "Fast Shop": {
+    "Fujioka": {
       "ok": true,
-      "message": "vendedor oficial confirmado no produto",
-      "items": 5
+      "message": "varejista direto",
+      "items": 17
     },
     "Nagem": {
       "ok": false,
       "message": "nenhum item carregado",
       "items": 0
-    },
-    "Fujioka": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 17
     },
     "Miranda": {
       "ok": true,
@@ -62,25 +62,25 @@
       "message": "nenhum item carregado",
       "items": 0
     },
+    "Dufrio": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 26
+    },
     "Casas Bahia": {
       "ok": false,
       "message": "nenhum candidato oficial",
       "items": 0
     },
-    "Dufrio": {
+    "TerabyteShop": {
       "ok": true,
       "message": "varejista direto",
-      "items": 67
+      "items": 57
     },
     "Loja TCL": {
       "ok": true,
       "message": "varejista direto",
       "items": 20
-    },
-    "TerabyteShop": {
-      "ok": true,
-      "message": "varejista direto",
-      "items": 57
     },
     "KaBuM!": {
       "ok": false,
@@ -121,6 +121,7 @@
       "Outros",
       "Placas de vídeo",
       "Processadores",
+      "Smartphones",
       "TVs"
     ]
   },
@@ -478,16 +479,80 @@
   ],
   "products": [
     {
+      "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5060 Ti Gaming Duo V2-V, 16GB, GDDR7, 128-Bits, DLSS, Ray Tracing, Dual Fan, 212600000076",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 5599.99,
+      "original_price": 8878.15,
+      "reference_price": 10544.99,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 46.9,
+      "savings": 4945.0,
+      "url": "https://www.terabyteshop.com.br/produto/44868/placa-de-video-colorful-nvidia-geforce-rtx-5060-ti-gaming-duo-v2-v-16gb-gddr7-128-bits-dlss-ray-tracing-dual-fan-212600000076",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-26T00:15:42.001995+00:00"
+    },
+    {
+      "title": "Celular Samsung Galaxy S25 Ultra 5g, 256gb, 12gb, Câm. Quád. Cor Titanium Cinza",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 5787.0,
+      "original_price": 10499.0,
+      "reference_price": 10499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 44.9,
+      "savings": 4712.0,
+      "url": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-ultra-5g-256gb-12gb-cam-quad-cor-titanium-cinza/p/MLB45514086#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB7059216946&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "Galaxy S25 Ultra 256GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.891068+00:00"
+    },
+    {
+      "title": "Celular Samsung Galaxy S25 Ultra 5g, 256gb, 12gb, Câm. Quád. Titanium Black",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 5898.0,
+      "original_price": 10499.0,
+      "reference_price": 10499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 43.8,
+      "savings": 4601.0,
+      "url": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-ultra-5g-256gb-12gb-cam-quad-titanium-black/p/MLB45517552#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB5264351134&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "Galaxy S25 Ultra 256GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.880231+00:00"
+    },
+    {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Ventus 2X OC White Plus, 16GB, GDDR7, DLSS, Ray Tracing",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
       "price": 5999.99,
       "original_price": 9618.15,
-      "reference_price": 10789.99,
+      "reference_price": 10544.99,
       "reference_kind": "referência atual",
-      "reference_samples": 7,
-      "difference_pct": 44.4,
-      "savings": 4790.0,
+      "reference_samples": 8,
+      "difference_pct": 43.1,
+      "savings": 4545.0,
       "url": "https://www.terabyteshop.com.br/produto/44994/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-ventus-2x-oc-white-plus-16gb-gddr7-dlss-ray-tracing",
       "category": "Placas de vídeo",
       "tracked": true,
@@ -497,29 +562,49 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.105492+00:00"
+      "collected_at": "2026-12-26T00:15:42.339556+00:00"
     },
     {
-      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7, DLSS, Ray Tracing, 912-V535-029",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 6199.99,
-      "original_price": 9548.74,
-      "reference_price": 10789.99,
-      "reference_kind": "referência atual",
-      "reference_samples": 7,
-      "difference_pct": 42.5,
-      "savings": 4590.0,
-      "url": "https://www.terabyteshop.com.br/produto/37661/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-dlss-ray-tracing-912-v535-029",
-      "category": "Placas de vídeo",
+      "title": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 3325.0,
+      "original_price": 5799.0,
+      "reference_price": 5799.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.7,
+      "savings": 2474.0,
+      "url": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-jetblack-256gb/p/MLB66224096#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=25&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB6530334978&sid=search",
+      "category": "Smartphones",
       "tracked": true,
       "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
+        "Galaxy S25 Ultra 256GB"
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.989935+00:00"
+      "collected_at": "2026-12-26T00:11:30.086702+00:00"
+    },
+    {
+      "title": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul marinho",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 3499.0,
+      "original_price": 5999.0,
+      "reference_price": 5999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 41.7,
+      "savings": 2500.0,
+      "url": "https://www.mercadolivre.com.br/samsung-galaxy-s25-5g-256gb-12gb-camera-tripla-azul-marinho/p/MLB45502223#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB5264351136&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "Galaxy S25 Ultra 256GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:30.075794+00:00"
     },
     {
       "title": "Placa de Video Gainward NVIDIA GeForce RTX 5070 Python III, 12GB, GDDR7, 192 Bits, DLSS, Ray Tracing, NE75070019K9-GB2050T",
@@ -540,7 +625,29 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.509213+00:00"
+      "collected_at": "2026-12-26T00:15:42.900266+00:00"
+    },
+    {
+      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7, DLSS, Ray Tracing, 912-V535-029",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 6199.99,
+      "original_price": 9548.74,
+      "reference_price": 10544.99,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 41.2,
+      "savings": 4345.0,
+      "url": "https://www.terabyteshop.com.br/produto/37661/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-dlss-ray-tracing-912-v535-029",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:15:43.420646+00:00"
     },
     {
       "title": "Placa de Video Gainward NVIDIA GeForce RTX 5070 Ti Phoenix-S, 16GB, GDDR7, 256 Bits, DLSS, Ray Tracing, NE7507T019T2-GB2031K",
@@ -562,7 +669,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.129446+00:00"
+      "collected_at": "2026-12-26T00:15:42.366422+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5070 Ventus 2X OC, 12GB, GDDR7, DLSS, Ray Tracing, G5070-12V2C",
@@ -583,7 +690,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.038495+00:00"
+      "collected_at": "2026-12-26T00:15:42.226301+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ventus 2X OC White, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-018",
@@ -604,7 +711,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.945111+00:00"
+      "collected_at": "2026-12-26T00:15:43.380760+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime AMD Radeon RX 9070 XT OC Edition, 16GB, GDDR6, FSR, Ray Tracing, PRIME-RX9070XT-O16G",
@@ -625,7 +732,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.968551+00:00"
+      "collected_at": "2026-12-26T00:15:43.401828+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5070 Ti Ultra OC SFF, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -647,7 +754,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.061100+00:00"
+      "collected_at": "2026-12-26T00:15:42.257609+00:00"
     },
     {
       "title": "Placa de Vídeo Asus NVIDIA GeForce RTX 5060 Dual, 8GB, GDDR7, 128 Bits, DLSS, Ray Tracing, PCie 5.0, 90YV0PS0-M0NA00",
@@ -668,7 +775,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.533913+00:00"
+      "collected_at": "2026-12-26T00:15:42.920187+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle Max OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEMAX OC-16GD",
@@ -690,7 +797,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:45.010399+00:00"
+      "collected_at": "2026-12-26T00:15:43.444010+00:00"
     },
     {
       "title": "Placa de Vídeo PCYES NVIDIA GeForce RTX 5060 Ti, 16GB, GDDR7, DLSS, Ray Tracing, PVRTX5060TIB2F16G",
@@ -712,7 +819,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.227765+00:00"
+      "collected_at": "2026-12-26T00:15:41.214295+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Gaming OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070GAMING OC-12GD",
@@ -733,7 +840,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.802881+00:00"
+      "collected_at": "2026-12-26T00:15:41.849252+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5060 Ti OC, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5060TI-O16G",
@@ -755,7 +862,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.707198+00:00"
+      "collected_at": "2026-12-26T00:15:41.705663+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte Aorus AMD Radeon RX 9070 XT Elite, 16GB, GDDR6, FSR, Ray Tracing, GV-R9070XTAORUS E-16GD",
@@ -776,7 +883,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.084324+00:00"
+      "collected_at": "2026-12-26T00:15:42.311714+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5080 COD MW4 OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, 912-V531-802",
@@ -797,7 +904,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.622044+00:00"
+      "collected_at": "2026-12-26T00:15:43.010250+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC ICE, 16GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEOC ICE-16GD",
@@ -819,7 +926,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.285105+00:00"
+      "collected_at": "2026-12-26T00:15:42.598641+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5070 Infinity 3, 12GB, GDDR7, DLSS, Ray Tracing, NE75070019K9-GB2050S",
@@ -840,7 +947,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.197093+00:00"
+      "collected_at": "2026-12-26T00:15:42.477099+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 AERO OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070AERO OC-12GD",
@@ -861,7 +968,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.753190+00:00"
+      "collected_at": "2026-12-26T00:15:41.769438+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5070 Ti Battle AX SFF, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -883,7 +990,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.857776+00:00"
+      "collected_at": "2026-12-26T00:15:43.293630+00:00"
     },
     {
       "title": "Placa de Vídeo Asus NVIDIA GeForce RTX 5060 TI OC EVO, 16GB, GDDR7, 128 Bits, DLSS, Ray Tracing, PCie 5.0, 90YV0NQ0-M0AA00",
@@ -905,7 +1012,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.995156+00:00"
+      "collected_at": "2026-12-26T00:15:42.120089+00:00"
     },
     {
       "title": "Placa de Vídeo iGame NVIDIA GeForce RTX 5060 Ti Ultra DUO OC, 8GB-V, GDDR7, DLSS, Ray Tracing",
@@ -927,7 +1034,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:45.031859+00:00"
+      "collected_at": "2026-12-26T00:15:43.466829+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Ventus 2X OC, 8GB, GDDR7, DLSS, Ray Tracing, G506T-8V2CP",
@@ -949,7 +1056,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.241464+00:00"
+      "collected_at": "2026-12-26T00:15:42.542374+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG AI Smart Inverter Voice Frio S3UQ12JA31E.EB2GAM1 - 220V",
@@ -971,7 +1078,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:14.963627+00:00"
+      "collected_at": "2026-12-26T00:15:19.573738+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC ICE, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEOC ICE-8GD",
@@ -993,7 +1100,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.486063+00:00"
+      "collected_at": "2026-12-26T00:15:41.478845+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -1012,7 +1119,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.648527+00:00"
+      "collected_at": "2026-12-26T00:15:12.602390+00:00"
     },
     {
       "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
@@ -1031,7 +1138,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:34.789661+00:00"
+      "collected_at": "2026-12-26T00:14:45.328089+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
@@ -1050,26 +1157,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.918190+00:00"
-    },
-    {
-      "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1599.01,
-      "original_price": 2941.68,
-      "reference_price": 2941.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 45.6,
-      "savings": 1342.67,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-consul-121-litros-cvu18gb-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.030336+00:00"
+      "collected_at": "2026-12-26T00:14:45.857981+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
@@ -1088,7 +1176,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.722192+00:00"
+      "collected_at": "2026-12-26T00:14:46.627323+00:00"
     },
     {
       "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
@@ -1107,7 +1195,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.504317+00:00"
+      "collected_at": "2026-12-26T00:14:47.154967+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -1126,7 +1214,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.655311+00:00"
+      "collected_at": "2026-12-26T00:14:45.731718+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -1145,7 +1233,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.254473+00:00"
+      "collected_at": "2026-12-26T00:14:45.543900+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
@@ -1164,7 +1252,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.050005+00:00"
+      "collected_at": "2026-12-26T00:14:45.444844+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
@@ -1183,7 +1271,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:34.912225+00:00"
+      "collected_at": "2026-12-26T00:14:45.386471+00:00"
     },
     {
       "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
@@ -1202,7 +1290,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.665024+00:00"
+      "collected_at": "2026-12-26T00:14:47.466611+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
@@ -1221,7 +1309,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.377281+00:00"
+      "collected_at": "2026-12-26T00:14:45.607778+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1240,7 +1328,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.282730+00:00"
+      "collected_at": "2026-12-26T00:14:28.709482+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1259,7 +1347,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.521735+00:00"
+      "collected_at": "2026-12-26T00:14:28.828503+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
@@ -1278,7 +1366,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.253700+00:00"
+      "collected_at": "2026-12-26T00:14:46.174110+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1297,7 +1385,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.532595+00:00"
+      "collected_at": "2026-12-26T00:15:54.337829+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1316,7 +1404,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.529485+00:00"
+      "collected_at": "2026-12-26T00:14:45.671555+00:00"
+    },
+    {
+      "title": "Refrigerador Electrolux de 02 Portas Frost Free com 492 Litros AutoSense Efficient Inverse Preto - IB7BT",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 4639.0,
+      "original_price": 7599.0,
+      "reference_price": 7599.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 39.0,
+      "savings": 2960.0,
+      "url": "https://site.fastshop.com.br/refrigerador-electrolux-de-02-portas-frost-free-com-492-litros-autosense-efficient-inverse-preto---ib7bt-exib7bt_prd-198234/p",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:30.725727+00:00"
     },
     {
       "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
@@ -1335,7 +1442,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.334706+00:00"
+      "collected_at": "2026-12-26T00:14:46.940729+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 Infinity 3 OC, 16GB, GDDR7, DLSS, Ray Tracing, NE75080U19T2-GB2035S",
@@ -1354,7 +1461,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.753470+00:00"
+      "collected_at": "2026-12-26T00:15:43.188814+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 GamingPro OC V1, 16GB, GDDR7, DLSS, Ray Tracing, NE75080S19T2-GB2031Y",
@@ -1373,7 +1480,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.577443+00:00"
+      "collected_at": "2026-12-26T00:15:42.966156+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5080 Shadow 3X OC, 16GB, GDDR7, DLSS, Ray Tracing, G5080-16S3C",
@@ -1392,7 +1499,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:45.091224+00:00"
+      "collected_at": "2026-12-26T00:15:43.519769+00:00"
+    },
+    {
+      "title": "Celulares e Telefones",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 2500.0,
+      "original_price": 4000.0,
+      "reference_price": 4000.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.5,
+      "savings": 1500.0,
+      "url": "https://www.mercadolivre.com.br/c/celulares-e-telefones",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.254008+00:00"
+    },
+    {
+      "title": "Celulares e Smartphones",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 2500.0,
+      "original_price": 4000.0,
+      "reference_price": 4000.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.5,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/celulares-telefones/celulares-smartphones/",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.267234+00:00"
+    },
+    {
+      "title": "Celulares e TelefonesCelulares e Smartphones",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 2500.0,
+      "original_price": 4000.0,
+      "reference_price": 4000.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.5,
+      "savings": 1500.0,
+      "url": "https://lista.mercadolivre.com.br/galaxy-s25-ultra-256gb#results",
+      "category": "Smartphones",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.278908+00:00"
     },
     {
       "title": "Placa de Vídeo INNO3D GeForce RTX 3060 TWIN X2, 12GB, GDDR6, DLSS, Ray Tracing, N30602-12D6-119032AH",
@@ -1411,7 +1575,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.674199+00:00"
+      "collected_at": "2026-12-26T00:15:41.666195+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5080 Neptune OC, 16GB-V, Com Water Cooler, GDDR7, DLSS, Ray Tracing, Branca, 212326125802",
@@ -1430,7 +1594,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.219067+00:00"
+      "collected_at": "2026-12-26T00:15:42.500213+00:00"
     },
     {
       "title": "Placa de Vídeo INNO3D NVIDIA GeForce RTX 5080 X3 OC White, 16GB, GDDR7, DLSS, Ray Tracing, N50803-16D7X-17605211",
@@ -1449,7 +1613,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.728244+00:00"
+      "collected_at": "2026-12-26T00:15:41.737257+00:00"
     },
     {
       "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 5090 Solid OC, 32GB, GDDR7, DLSS, Ray Tracing, ZT-B50900J-10A",
@@ -1468,7 +1632,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.941725+00:00"
+      "collected_at": "2026-12-26T00:15:42.038253+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Infinity Wood, 16GB, GDDR7, DLSS, Ray Tracing, GVN5080AORUSIF WD16GD",
@@ -1487,7 +1651,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.152273+00:00"
+      "collected_at": "2026-12-26T00:15:42.419263+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5080 Ultra OC, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -1506,7 +1670,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:45.111801+00:00"
+      "collected_at": "2026-12-26T00:15:43.541956+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1525,7 +1689,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.285555+00:00"
+      "collected_at": "2026-12-26T00:15:12.649283+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1544,7 +1708,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.739636+00:00"
+      "collected_at": "2026-12-26T00:15:12.754223+00:00"
     },
     {
       "title": "Placa de Vídeo VINIK NVIDIA GeForce GTX 1060, 6GB, GDDR5, 192 Bits, GPUVK10606GB2FV02",
@@ -1563,7 +1727,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.249711+00:00"
+      "collected_at": "2026-12-26T00:15:41.266772+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1582,7 +1746,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.623351+00:00"
+      "collected_at": "2026-12-26T00:15:54.411051+00:00"
     },
     {
       "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
@@ -1601,7 +1765,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.543152+00:00"
+      "collected_at": "2026-12-26T00:14:46.473477+00:00"
     },
     {
       "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
@@ -1620,7 +1784,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.809033+00:00"
+      "collected_at": "2026-12-26T00:14:47.573058+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
@@ -1639,7 +1803,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.213931+00:00"
+      "collected_at": "2026-12-26T00:14:46.805801+00:00"
     },
     {
       "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
@@ -1658,7 +1822,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.983236+00:00"
+      "collected_at": "2026-12-26T00:14:46.678821+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1677,26 +1841,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.489464+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Imbera Dupla Ação 360 Litros HF360 Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2299.0,
-      "original_price": 3391.5,
-      "reference_price": 3391.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 32.2,
-      "savings": 1092.5,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-imbera-dupla-acao-360-litros-hf360-branco-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.482110+00:00"
+      "collected_at": "2026-12-26T00:15:54.292825+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1715,7 +1860,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.897992+00:00"
+      "collected_at": "2026-12-26T00:14:43.798322+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1734,7 +1879,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.973010+00:00"
+      "collected_at": "2026-12-26T00:14:43.898767+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1753,7 +1898,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:51.207055+00:00"
+      "collected_at": "2026-12-26T00:14:44.014080+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -1772,26 +1917,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.461989+00:00"
-    },
-    {
-      "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1699.01,
-      "original_price": 2471.46,
-      "reference_price": 2471.46,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 31.3,
-      "savings": 772.45,
-      "url": "https://www.dufrio.com.br/freezer-vertical-consul-159-litros-cvu18mb-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.123302+00:00"
+      "collected_at": "2026-12-26T00:15:54.267654+00:00"
     },
     {
       "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
@@ -1810,7 +1936,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.112914+00:00"
+      "collected_at": "2026-12-26T00:14:45.474033+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1829,7 +1955,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.179539+00:00"
+      "collected_at": "2026-12-26T00:14:45.503617+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
@@ -1848,7 +1974,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:35.811506+00:00"
+      "collected_at": "2026-12-26T00:14:45.788288+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Connect Wi-Fi Frio AS-12TW2RLD - 220V",
@@ -1870,7 +1996,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.925268+00:00"
+      "collected_at": "2026-12-26T00:15:12.497958+00:00"
     },
     {
       "title": "Placa de Vídeo Spectrum NVIDIA GeForce RTX 3070 Ti Mantis, 8GB, GDDR6X, DLSS, Ray Tracing, ST-GC-MNNV3070T8GD6",
@@ -1891,7 +2017,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.276824+00:00"
+      "collected_at": "2026-12-26T00:15:41.305360+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Eagle OC Ice SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070EAGLEOC ICE-12GD",
@@ -1912,7 +2038,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.776083+00:00"
+      "collected_at": "2026-12-26T00:15:41.801859+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Eagle OC SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070EAGLE OC-12GD",
@@ -1933,7 +2059,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.731946+00:00"
+      "collected_at": "2026-12-26T00:15:43.149881+00:00"
     },
     {
       "title": "Samsung Smart TV 85\" Mini LED 4K M75H 2027",
@@ -1955,7 +2081,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T19:58:20.988512+00:00"
+      "collected_at": "2026-12-26T00:12:14.995886+00:00"
     },
     {
       "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
@@ -1976,7 +2102,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T19:58:21.435129+00:00"
+      "collected_at": "2026-12-26T00:12:15.536166+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti OC, 8GB, GDDR7, DLSS, Ray Tracing, DUAL-RTX5060TI-O8G",
@@ -1998,7 +2124,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.520283+00:00"
+      "collected_at": "2026-12-26T00:15:41.514927+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Gaming OC V2, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060GAMING OCV2-8GD",
@@ -2019,7 +2145,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.599482+00:00"
+      "collected_at": "2026-12-26T00:15:42.987223+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLE OC-8GD",
@@ -2041,7 +2167,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.555491+00:00"
+      "collected_at": "2026-12-26T00:15:42.944516+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Eagle Max OC, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060EAGLEMAX OC-8GD",
@@ -2062,7 +2188,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.810830+00:00"
+      "collected_at": "2026-12-26T00:15:43.250527+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5060 ARI, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060AORUS ARI-8GD",
@@ -2083,7 +2209,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.879425+00:00"
+      "collected_at": "2026-12-26T00:15:43.316594+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -2105,7 +2231,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.062521+00:00"
+      "collected_at": "2026-12-26T00:15:12.070363+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Eagle OC SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TEAGLE OC-16GD",
@@ -2127,7 +2253,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.970446+00:00"
+      "collected_at": "2026-12-26T00:15:42.085554+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti Infinity, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAORUS IF-16GD",
@@ -2149,7 +2275,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.836849+00:00"
+      "collected_at": "2026-12-26T00:15:43.271475+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti AERO OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAERO OC-16GD",
@@ -2171,7 +2297,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.174069+00:00"
+      "collected_at": "2026-12-26T00:15:42.449229+00:00"
     },
     {
       "title": "Placa de Vídeo Asus ProArt NVIDIA GeForce RTX 5080 OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, 90YV0N30-M0NA00",
@@ -2192,7 +2318,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.643935+00:00"
+      "collected_at": "2026-12-26T00:15:43.031177+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -2214,7 +2340,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.011356+00:00"
+      "collected_at": "2026-12-26T00:15:12.237104+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -2236,7 +2362,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.086118+00:00"
+      "collected_at": "2026-12-26T00:15:19.598321+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Eagle OC Ice SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TEAGLEOC ICE-16GD",
@@ -2258,7 +2384,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.924077+00:00"
+      "collected_at": "2026-12-26T00:15:43.360777+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Gaming OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TGAMING OC-16GD",
@@ -2280,7 +2406,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.376898+00:00"
+      "collected_at": "2026-12-26T00:15:42.769600+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5070TI-O16G",
@@ -2302,7 +2428,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.832325+00:00"
+      "collected_at": "2026-12-26T00:15:41.881871+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
@@ -2324,7 +2450,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.894020+00:00"
+      "collected_at": "2026-12-26T00:15:12.458215+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
@@ -2346,7 +2472,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.776054+00:00"
+      "collected_at": "2026-12-26T00:15:19.631253+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Windforce OC SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TWF3OC-16GD",
@@ -2368,29 +2494,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.902174+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Hi-Efficiency Frio AS-12TW2RLUHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2049.01,
-      "original_price": 2595.9,
-      "reference_price": 2595.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 21.1,
-      "savings": 546.89,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-hisense-hi-efficiency-frio-as-12tw2rluhb00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:18.399932+00:00"
+      "collected_at": "2026-12-26T00:15:43.339722+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
@@ -2412,7 +2516,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:25.834025+00:00"
+      "collected_at": "2026-12-26T00:15:19.680722+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2434,7 +2538,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:14.924813+00:00"
+      "collected_at": "2026-12-26T00:15:12.108365+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -2456,29 +2560,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.418882+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2499.01,
-      "original_price": 3144.66,
-      "reference_price": 3144.66,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.5,
-      "savings": 645.65,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-9000-btus-lg-ai-dual-inverter-voice-frio-s3-q09aa31a-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.248324+00:00"
+      "collected_at": "2026-12-26T00:15:25.983856+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -2500,7 +2582,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:31.823939+00:00"
+      "collected_at": "2026-12-26T00:15:25.819869+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2522,7 +2604,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.781138+00:00"
+      "collected_at": "2026-12-26T00:15:12.266675+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2544,7 +2626,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.820200+00:00"
+      "collected_at": "2026-12-26T00:15:12.310091+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agratto Zen Top Frio ZICST9F-02 - 220V",
@@ -2566,7 +2648,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.680034+00:00"
+      "collected_at": "2026-12-26T00:15:12.372491+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
@@ -2588,29 +2670,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:25.909155+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 30000 BTUs Springer Midea Xtreme Save Connect Frio 42AGVCC30M5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6099.01,
-      "original_price": 7368.48,
-      "reference_price": 7368.48,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.2,
-      "savings": 1269.47,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-30000-btus-springer-midea-xtreme-save-connect-frio-42agvcc30m5-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:25.992060+00:00"
+      "collected_at": "2026-12-26T00:15:19.711674+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
@@ -2632,29 +2692,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.730355+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 22000 BTUs Springer Midea AirVolution Connect Frio 42AFVCI22S5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4379.01,
-      "original_price": 5243.82,
-      "reference_price": 5243.82,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 16.5,
-      "savings": 864.81,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-springer-midea-airvolution-connect-frio-42afvci22s5-220v-1.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:26.028160+00:00"
+      "collected_at": "2026-12-26T00:15:12.406136+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
@@ -2676,7 +2714,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:25.792405+00:00"
+      "collected_at": "2026-12-26T00:15:19.655604+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
@@ -2698,95 +2736,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.148612+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2389.0,
-      "original_price": 2837.64,
-      "reference_price": 2837.64,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.8,
-      "savings": 448.64,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-midea-ai-airvolution-frio-42efvcb12m5-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.053059+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 22000 BTUs Midea AI Airvolution Frio 42EFVCB22M5 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4239.0,
-      "original_price": 5032.68,
-      "reference_price": 5032.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.8,
-      "savings": 793.68,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-22000-btus-midea-ai-airvolution-frio-42efvcb22m5-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:26.078227+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2379.0,
-      "original_price": 2821.32,
-      "reference_price": 2821.32,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.7,
-      "savings": 442.32,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-tcl-breezein-ai-frio-tac-12ctg3-inv-i-220v-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.189183+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Kyn Top Frio KNICST12F-02 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1939.0,
-      "original_price": 2298.06,
-      "reference_price": 2298.06,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.6,
-      "savings": 359.06,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-agrato-kyn-top-frio-knicst12f-02-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.979101+00:00"
+      "collected_at": "2026-12-26T00:15:12.343239+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
@@ -2808,7 +2758,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.641528+00:00"
+      "collected_at": "2026-12-26T00:15:12.151009+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2830,117 +2780,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.727608+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus Frio AS-09TW2RLRCK00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2127.72,
-      "reference_price": 2127.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.4,
-      "savings": 328.71,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-hisense-eco-plus-frio-as-09tw2rlrck00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.842883+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATBXB-D6DNA3B - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2299.0,
-      "original_price": 2718.3,
-      "reference_price": 2718.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.4,
-      "savings": 419.3,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-gwc09atbxb-d6dna3b-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.570189+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATCXB-D6DNA3D - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2299.0,
-      "original_price": 2718.3,
-      "reference_price": 2718.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.4,
-      "savings": 419.3,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-gree-g-side-auto-frio-cb590n13700-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.603424+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Agrato Kyn Top Frio KNICST9F-02 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2120.58,
-      "reference_price": 2120.58,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.2,
-      "savings": 321.57,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-agrato-kyn-top-frio-knicst9f-02-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.880135+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 30000 BTUs Hisense Hi-Efficiency Frio AS-30TW2RKZHB00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4799.0,
-      "original_price": 5635.5,
-      "reference_price": 5635.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 14.8,
-      "savings": 836.5,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-30000-btus-hisense-hi-efficiency-frio-as-30tw2rkzhb00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.363562+00:00"
+      "collected_at": "2026-12-26T00:15:12.181467+00:00"
     },
     {
       "title": "Placa de Vídeo Asus TUF Gaming NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, TUF-RTX5070TI-O16G-GAMING",
@@ -2962,7 +2802,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.710139+00:00"
+      "collected_at": "2026-12-26T00:15:43.123014+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2984,29 +2824,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.381168+00:00"
+      "collected_at": "2026-12-26T00:15:03.214220+00:00"
     },
     {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs TCL BreezeIN AI Frio TAC-09CTG3-INV-I - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2299.0,
-      "original_price": 2554.44,
-      "reference_price": 2554.44,
+      "title": "Celular Samsung Galaxy Z Fold8 Ultra 256gb, 12gb Ram; 8.0 - Branco",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 13139.0,
+      "original_price": 14599.0,
+      "reference_price": 14599.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 10.0,
-      "savings": 255.44,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-tcl-breezein-ai-frio-tac-09ctg3-inv-i-220v-220v.html",
-      "category": "Climatização",
+      "savings": 1460.0,
+      "url": "https://www.mercadolivre.com.br/celular-samsung-galaxy-z-fold8-ultra-256gb-12gb-ram-80-branco/p/MLB75835239#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=31&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB7330395084&sid=search",
+      "category": "Outros",
       "tracked": true,
       "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
+        "Galaxy S25 Ultra 256GB"
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.537168+00:00"
+      "collected_at": "2026-12-26T00:11:30.143466+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -3028,7 +2867,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:16.943774+00:00"
+      "collected_at": "2026-12-26T00:14:30.093134+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Aorus Master, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAORUS M-16GD",
@@ -3050,7 +2889,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.017197+00:00"
+      "collected_at": "2026-12-26T00:15:42.183618+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -3072,7 +2911,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.650665+00:00"
+      "collected_at": "2026-12-26T00:15:11.950081+00:00"
     },
     {
       "title": "Placa de Vídeo Asus ROG Strix NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, ROG-STRIX-RTX5070TI-O16 GAMING",
@@ -3094,7 +2933,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.688908+00:00"
+      "collected_at": "2026-12-26T00:15:43.100326+00:00"
+    },
+    {
+      "title": "Samsung Galaxy S26 Ultra (256GB) - Branco + Galaxy Watch9 BT 40 mm - Grafite",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 14998.0,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.mercadolivre.com.br/samsung-galaxy-s26-ultra-256gb-branco-galaxy-watch9-bt-40-mm-grafite/p/MLB83755805#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=41&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB8053413780&sid=search",
+      "category": "Smartphones",
+      "tracked": true,
+      "watch_terms": [
+        "Galaxy S25 Ultra 256GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:30.243970+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
@@ -3113,7 +2973,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.182330+00:00"
+      "collected_at": "2026-12-26T00:14:46.088112+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -3132,7 +2992,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.779893+00:00"
+      "collected_at": "2026-12-26T00:15:12.800846+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Infinity, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUS IF16GD",
@@ -3151,7 +3011,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.262544+00:00"
+      "collected_at": "2026-12-26T00:15:42.569580+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3170,64 +3030,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.601427+00:00"
+      "collected_at": "2026-12-26T00:15:54.393212+00:00"
     },
     {
-      "title": "Freezer Vertical Multitemperatura Metalfrio 557 Litros VM50AH All Black 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6729.01,
-      "original_price": 9300.36,
-      "reference_price": 9300.36,
+      "title": "Refrigerador RS60 Samsung Side by Side Inverter 628L com All Around Cooling™ e SpaceMax™ Inox Look - RS60T5200S9",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 8799.0,
+      "original_price": 12094.95,
+      "reference_price": 12094.95,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 27.6,
-      "savings": 2571.35,
-      "url": "https://www.dufrio.com.br/freezer-vertical-multitemperatura-metalfrio-557-litros-vm50ah-all-black-220v.html",
-      "category": "Outros",
+      "difference_pct": 27.3,
+      "savings": 3295.95,
+      "url": "https://site.fastshop.com.br/refrigerador-rs60-samsung-side-by-side-inverter-628l-com-all-around-cooling%E2%84%A2-e-spacemax%E2%84%A2-inox-look---rs60t5200s9-sgrs60t5200s9_prd-2560/p",
+      "category": "Eletrodomésticos",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.645269+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2482.68,
-      "reference_price": 2482.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.5,
-      "savings": 683.67,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-philco-quentefrio-pac9qc-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.115927+00:00"
-    },
-    {
-      "title": "Freezer Horizontal 1 Porta Consul 309 Litros CHA31FB Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2399.01,
-      "original_price": 3295.62,
-      "reference_price": 3295.62,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.2,
-      "savings": 896.61,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-1-porta-consul-309-litros-cha31fb-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.524108+00:00"
+      "collected_at": "2026-12-26T00:12:30.614219+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
@@ -3246,7 +3068,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.051246+00:00"
+      "collected_at": "2026-12-26T00:14:45.970058+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3265,26 +3087,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.438989+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Fricon 142 Litros HCEB142 Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2599.01,
-      "original_price": 3548.58,
-      "reference_price": 3548.58,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 26.8,
-      "savings": 949.57,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-fricon-142-litros-hceb142-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.329530+00:00"
+      "collected_at": "2026-12-26T00:15:54.246203+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3303,7 +3106,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.555315+00:00"
+      "collected_at": "2026-12-26T00:15:54.357761+00:00"
     },
     {
       "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
@@ -3322,7 +3125,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.452410+00:00"
+      "collected_at": "2026-12-26T00:14:47.072014+00:00"
     },
     {
       "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
@@ -3341,7 +3144,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T19:58:21.605804+00:00"
+      "collected_at": "2026-12-26T00:12:15.733730+00:00"
     },
     {
       "title": "62360-353906",
@@ -3360,7 +3163,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.726127+00:00"
+      "collected_at": "2026-12-26T00:14:53.535761+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -3379,7 +3182,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.520190+00:00"
+      "collected_at": "2026-12-26T00:14:53.447237+00:00"
     },
     {
       "title": "62019-177001",
@@ -3398,7 +3201,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.426910+00:00"
+      "collected_at": "2026-12-26T00:14:53.397528+00:00"
     },
     {
       "title": "Placa de Vídeo Asus TUF Gaming NVIDIA GeForce RTX 5080 OC, 16GB, GDDR7, DLSS, Ray Tracing, TUF-RTX5080-O16G-GAMING",
@@ -3417,7 +3220,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:43.893392+00:00"
+      "collected_at": "2026-12-26T00:15:41.967541+00:00"
     },
     {
       "title": "62018-177000",
@@ -3436,7 +3239,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.302219+00:00"
+      "collected_at": "2026-12-26T00:14:53.306365+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
@@ -3455,7 +3258,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:36.591221+00:00"
+      "collected_at": "2026-12-26T00:14:46.534668+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
@@ -3474,7 +3277,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:38.112731+00:00"
+      "collected_at": "2026-12-26T00:14:47.943030+00:00"
     },
     {
       "title": "62025-177003",
@@ -3493,7 +3296,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.346135+00:00"
+      "collected_at": "2026-12-26T00:14:53.346191+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3512,26 +3315,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.625113+00:00"
-    },
-    {
-      "title": "Cervejeira Fricon Frost Free 569 Litros VCFC569V Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5899.0,
-      "original_price": 7686.72,
-      "reference_price": 7686.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.3,
-      "savings": 1787.72,
-      "url": "https://www.dufrio.com.br/cervejeira-fricon-frost-free-569-litros-vcfc569v-preto-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.531612+00:00"
+      "collected_at": "2026-12-26T00:15:11.929087+00:00"
     },
     {
       "title": "62341-353892",
@@ -3550,26 +3334,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.448302+00:00"
-    },
-    {
-      "title": "Ilha para Congelados Fricon 3,03 Metros Dupla Ação 1163 Litros ICED1163 Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 10799.01,
-      "original_price": 14008.68,
-      "reference_price": 14008.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 22.9,
-      "savings": 3209.67,
-      "url": "https://www.dufrio.com.br/ilha-para-congelados-fricon-303-metros-dupla-acao-1163-litros-iced1163-preto-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.498893+00:00"
+      "collected_at": "2026-12-26T00:14:43.453834+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -3588,7 +3353,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.820573+00:00"
+      "collected_at": "2026-12-26T00:15:12.854269+00:00"
     },
     {
       "title": "Refrigerador Side By Side LG de 03 Portas Frost Free com 628 Litros InstaView Inox Look - GC-X267GL5",
@@ -3607,7 +3372,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T19:58:37.320764+00:00"
+      "collected_at": "2026-12-26T00:12:30.876404+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Master ICE, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUSM ICE-16GD",
@@ -3626,7 +3391,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:45.133135+00:00"
+      "collected_at": "2026-12-26T00:15:43.562364+00:00"
     },
     {
       "title": "60874-100451",
@@ -3645,7 +3410,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.889809+00:00"
+      "collected_at": "2026-12-26T00:14:53.652130+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3664,7 +3429,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.395182+00:00"
+      "collected_at": "2026-12-26T00:15:54.200463+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3683,7 +3448,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.337964+00:00"
+      "collected_at": "2026-12-26T00:15:54.158028+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3702,7 +3467,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.332486+00:00"
+      "collected_at": "2026-12-26T00:15:03.147481+00:00"
     },
     {
       "title": "62343-353899",
@@ -3721,7 +3486,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.800964+00:00"
+      "collected_at": "2026-12-26T00:14:53.585795+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3740,7 +3505,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.697796+00:00"
+      "collected_at": "2026-12-26T00:15:12.709136+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3759,7 +3524,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.556834+00:00"
+      "collected_at": "2026-12-26T00:15:11.884706+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3778,45 +3543,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.578147+00:00"
-    },
-    {
-      "title": "Vitrine Neutra Gelopar Aurora Preta GRNA-140R - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5699.0,
-      "original_price": 7187.94,
-      "reference_price": 7187.94,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.7,
-      "savings": 1488.94,
-      "url": "https://www.dufrio.com.br/vitrine-neutra-gelopar-aurora-preta-grna-140r-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.562382+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1599.01,
-      "original_price": 2014.5,
-      "reference_price": 2014.5,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 20.6,
-      "savings": 415.49,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.080957+00:00"
+      "collected_at": "2026-12-26T00:15:54.375748+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
@@ -3835,7 +3562,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.408460+00:00"
+      "collected_at": "2026-12-26T00:14:28.771449+00:00"
     },
     {
       "title": "62359-353903",
@@ -3854,7 +3581,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:01.627078+00:00"
+      "collected_at": "2026-12-26T00:14:53.494418+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3873,7 +3600,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:14.750872+00:00"
+      "collected_at": "2026-12-26T00:14:28.358800+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3892,7 +3619,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.418190+00:00"
+      "collected_at": "2026-12-26T00:15:54.220474+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3911,7 +3638,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.175271+00:00"
+      "collected_at": "2026-12-26T00:15:54.053036+00:00"
     },
     {
       "title": "Geladeira TCL 600 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3930,64 +3657,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.204820+00:00"
-    },
-    {
-      "title": "Expositora Refrigerada Imbera 485 Litros VRS16S Branca - Inverter Bivolt",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4699.0,
-      "original_price": 5858.88,
-      "reference_price": 5858.88,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1159.88,
-      "url": "https://www.dufrio.com.br/expositora-refrigerada-imbera-485-litros-vrs16s-branca-inverter-bivolt.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.397476+00:00"
-    },
-    {
-      "title": "Geladeira Comercial 4 Portas Gelopar GREP-4P 1044 Litros Aço Inox - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 7699.0,
-      "original_price": 9603.3,
-      "reference_price": 9603.3,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1904.3,
-      "url": "https://www.dufrio.com.br/geladeira-comercial-4-portas-gelopar-grep-4p-1044-litros-aco-inox-220v.html",
-      "category": "Eletrodomésticos",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.614179+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1399.0,
-      "original_price": 1741.14,
-      "reference_price": 1741.14,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.7,
-      "savings": 342.14,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.962227+00:00"
+      "collected_at": "2026-12-26T00:15:54.069727+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5080 AORUS Master, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUS M-16GD 1.0",
@@ -4006,83 +3676,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:44.666526+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2227.68,
-      "reference_price": 2227.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.2,
-      "savings": 428.67,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.195422+00:00"
-    },
-    {
-      "title": "Cervejeira Imbera 810 Litros 2 Portas CCV480S Full Black - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 9989.01,
-      "original_price": 12363.42,
-      "reference_price": 12363.42,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 19.2,
-      "savings": 2374.41,
-      "url": "https://www.dufrio.com.br/cervejeira-imbera-810-litros-2-portas-ccv480s-full-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.457572+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1899.0,
-      "original_price": 2338.86,
-      "reference_price": 2338.86,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.8,
-      "savings": 439.86,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.344712+00:00"
-    },
-    {
-      "title": "Freezer Vertical Imbera 594 Litros Tripla Ação EVZ21 MAX Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 4399.01,
-      "original_price": 5419.26,
-      "reference_price": 5419.26,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 18.8,
-      "savings": 1020.25,
-      "url": "https://www.dufrio.com.br/freezer-vertical-imbera-594-litros-tripla-acao-evz21-max-branco-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.428127+00:00"
+      "collected_at": "2026-12-26T00:15:43.070126+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -4101,7 +3695,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.436300+00:00"
+      "collected_at": "2026-12-26T00:15:03.275651+00:00"
     },
     {
       "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
@@ -4120,7 +3714,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.613974+00:00"
+      "collected_at": "2026-12-26T00:14:47.323849+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4139,45 +3733,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.364356+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1899.0,
-      "original_price": 2307.24,
-      "reference_price": 2307.24,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.7,
-      "savings": 408.24,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-110v-110v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.397254+00:00"
-    },
-    {
-      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1899.0,
-      "original_price": 2307.24,
-      "reference_price": 2307.24,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 17.7,
-      "savings": 408.24,
-      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-220v-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.436242+00:00"
+      "collected_at": "2026-12-26T00:15:54.175466+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -4196,7 +3752,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.489564+00:00"
+      "collected_at": "2026-12-26T00:15:11.842517+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Estelar - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 14515.0,
+      "original_price": 16399.0,
+      "reference_price": 17557.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 17.3,
+      "savings": 3042.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-estelar-distribuidor-autorizado/p/MLB1066159886#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=25&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415765886&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.254710+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -4215,26 +3790,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.768426+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1949.01,
-      "original_price": 2307.24,
-      "reference_price": 2324.01,
-      "reference_kind": "referência atual",
-      "reference_samples": 6,
-      "difference_pct": 16.1,
-      "savings": 375.0,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-agratto-zen-top-quentefrio-zicst9qf-02-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.812406+00:00"
+      "collected_at": "2026-12-26T00:15:12.034611+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -4253,7 +3809,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.271269+00:00"
+      "collected_at": "2026-12-26T00:15:03.071898+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -4272,26 +3828,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.592322+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2399.01,
-      "original_price": 2843.76,
-      "reference_price": 2843.76,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.6,
-      "savings": 444.75,
-      "url": "https://www.dufrio.com.br/ar-condicionado-inverter-9000-btus-midea-ecomaster-ia-quentefrio-42ezvqc09m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.491197+00:00"
+      "collected_at": "2026-12-26T00:15:11.906807+00:00"
     },
     {
       "title": "62064-Branco",
@@ -4310,26 +3847,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.385853+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2249.01,
-      "original_price": 2648.94,
-      "reference_price": 2648.94,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.1,
-      "savings": 399.93,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-midea-ai-airvolution-quentefrio-42efvqa09m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.217711+00:00"
+      "collected_at": "2026-12-26T00:14:43.379078+00:00"
     },
     {
       "title": "Refrigerador Samsung Frost Free com 809 Litros Bespoke Inox Look - RF29DB",
@@ -4348,7 +3866,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T19:58:37.179015+00:00"
+      "collected_at": "2026-12-26T00:12:30.691938+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -4367,26 +3885,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.151897+00:00"
+      "collected_at": "2026-12-26T00:15:54.031960+00:00"
     },
     {
-      "title": "Freezer Vertical Imbera 597 Litros Tripla Ação EVZ21 Max Full Black - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5899.0,
-      "original_price": 6880.92,
-      "reference_price": 6880.92,
+      "title": "MacBook Pro 16 polegadas: Apple M5 Pro chip com 18-núcleos CPU e 20-núcleos GPU, 24GB, 1TB SSD - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 29178.0,
+      "original_price": 33999.0,
+      "reference_price": 33999.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 14.3,
-      "savings": 981.92,
-      "url": "https://www.dufrio.com.br/freezer-vertical-imbera-597-litros-tripla-acao-evz21-max-full-black-220v.html",
-      "category": "Outros",
+      "difference_pct": 14.2,
+      "savings": 4821.0,
+      "url": "https://www.mercadolivre.com.br/macbook-pro-16-polegadas-apple-m5-pro-chip-com-18-nucleos-cpu-e-20-nucleos-gpu-24gb-1tb-ssd-prateado-distribuidor-autorizado/p/MLB1066159924#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416297390&sid=search",
+      "category": "Notebooks",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:15.359593+00:00"
+      "collected_at": "2026-12-26T00:12:11.171990+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -4405,7 +3923,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.459395+00:00"
+      "collected_at": "2026-12-26T00:15:11.820470+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4424,7 +3942,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.510583+00:00"
+      "collected_at": "2026-12-26T00:15:54.315797+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -4443,45 +3961,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.218566+00:00"
+      "collected_at": "2026-12-26T00:15:02.990273+00:00"
     },
     {
-      "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1849.0,
-      "original_price": 2115.48,
-      "reference_price": 2115.48,
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 17439.0,
+      "original_price": 19877.0,
+      "reference_price": 19877.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 12.6,
-      "savings": 266.48,
-      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-philco-140-litros-pfv165b-branco-220v-220v.html",
-      "category": "Outros",
+      "difference_pct": 12.3,
+      "savings": 2438.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159885#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415791900&sid=search",
+      "category": "Notebooks",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.282976+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2599.01,
-      "original_price": 2967.18,
-      "reference_price": 2967.18,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 12.4,
-      "savings": 368.17,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-12000-btus-midea-ai-airvolution-quentefrio-42efvqa12m5-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:16.457015+00:00"
+      "collected_at": "2026-12-26T00:12:10.547877+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -4500,7 +3999,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.710739+00:00"
+      "collected_at": "2026-12-26T00:15:11.992862+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 15596.0,
+      "original_price": 16399.0,
+      "reference_price": 17557.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 11.2,
+      "savings": 1961.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159865#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416064076&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.226765+00:00"
     },
     {
       "title": "61206-Branco",
@@ -4519,26 +4037,64 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.636182+00:00"
+      "collected_at": "2026-12-26T00:14:43.568302+00:00"
     },
     {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2949.01,
-      "original_price": 3295.62,
-      "reference_price": 3295.62,
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 8 núcleos, Neural Engine de 16 núcleos, 512GB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 12905.0,
+      "original_price": 14339.0,
+      "reference_price": 14339.0,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 10.5,
-      "savings": 346.61,
-      "url": "https://www.dufrio.com.br/ar-condicionado-inverter-12000-btus-midea-ecomaster-ia-quentefrio-42ezvqc12m5-220v.html",
-      "category": "Outros",
+      "difference_pct": 10.0,
+      "savings": 1434.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-8nucleos-neuralengine-de-16nucleos-512gb-azul-ceu-distribuidor-autorizado/p/MLB1066159867#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416412974&sid=search",
+      "category": "Notebooks",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:25.958194+00:00"
+      "collected_at": "2026-12-26T00:12:10.417253+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 8 núcleos, Neural Engine de 16 núcleos, 512GB - Estelar - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 12905.0,
+      "original_price": 14339.0,
+      "reference_price": 14339.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 10.0,
+      "savings": 1434.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-8nucleos-neuralengine-de-16nucleos-512gb-estelar-distribuidor-autorizado/p/MLB1066159970#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415613810&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.481767+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB - Amarelo-cítrico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 6614.0,
+      "original_price": 7299.0,
+      "reference_price": 7299.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 9.4,
+      "savings": 685.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-256gb-amarelo-citrico-distribuidor-autorizado/p/MLB1066172677#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416206712&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.285360+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4557,7 +4113,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.681206+00:00"
+      "collected_at": "2026-12-26T00:15:11.971056+00:00"
     },
     {
       "title": "Máquina de Lavar Suggar Lavamax Eco 20kg Semiautomática com Timer LE200",
@@ -4576,7 +4132,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:37.262705+00:00"
+      "collected_at": "2026-12-26T00:14:46.864181+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
@@ -4595,7 +4151,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.645479+00:00"
+      "collected_at": "2026-12-26T00:14:28.897550+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
@@ -4614,7 +4170,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.094635+00:00"
+      "collected_at": "2026-12-26T00:14:28.571010+00:00"
     },
     {
       "title": "Ar Condicionado Split Hi Wall TCL 9.000 BTUs Filtro HD e Modo Eco Frio",
@@ -4633,7 +4189,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:15.915090+00:00"
+      "collected_at": "2026-12-26T00:14:29.114067+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Wi-Fi",
@@ -4652,7 +4208,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:16.401087+00:00"
+      "collected_at": "2026-12-26T00:14:29.541706+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Combo AMS Lite Wi-Fi",
@@ -4671,7 +4227,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:16.294754+00:00"
+      "collected_at": "2026-12-26T00:14:29.426020+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Combo AMS Lite Wi-Fi",
@@ -4690,7 +4246,102 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:16.346111+00:00"
+      "collected_at": "2026-12-26T00:14:29.485671+00:00"
+    },
+    {
+      "title": "+785 mil seguidores",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 2069.0,
+      "original_price": 2221.0,
+      "reference_price": 2221.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 6.8,
+      "savings": 152.0,
+      "url": "https://click1.mercadolivre.com.br/display/encrypted/MLB/click/handler?a=kA0xwjHUXEYH3m_uqI8eoh2NgLmZMsoh-5-ACLbqQNs4jOF8qcuZRH32OmddtD-x8j8CoiZDcw0YnHToFm4-b2Wt99Q_rO-YdBmL8RVpCx58UdGKfNbvnJS9i87rGGhzvSRYeQj_qRuYxPd1ZCl6YiM-zPWbQVXNJnxTYweAWUQ9rek2-g5KcVppN-4bL7-xi1zuQ-RFdrCtw8UJbeH4x2CgVbtOiyi2G0D5mEZHlm95YRsI8Id68Nteg2rbgjQTG7fU8P7-YBo2aBn3Y2V9sxcQbNmjH3zkpQaHdsTbjzN0GphYRHo3KR4HxeudsAETkwrH3Aj4KDlDZImhCuELtJ_jnCUwOtKSYOEMgLWl3MFdPwvCQFFfwZ34kc-jBl8M2qXlyKjr4efUP_HbL0ZA5h9L-lyloUynjYJ5iYyehGQZPJPK-QR7VbGmdlEOHG83qJH138zSforIKaAhYfIIbMxsKH-STn5cR2wOBrPD53uv67M_cFr8YxdhenAX_CwM9boCHZbixIBGXyuDqirvgr44OdmHV6JCuhVWwqF_-x88CDiNmwzeG8S1dRoSPbzoXDFcpZUK97M1kyO2dBzSDGKRiT8bOddgsSyObedxQtXifzqdjcWuk0yWVsr45rjNPgLTIa4FqU83-Z7uVRZrca4P3JKKUdgxLtVOaMc1Ue8s4cV7vmBSXqoibkFw2PkqBvbBlzCe7ot8WYkIupdWnwtqEGs2qkwv6fE0Y-ydIZUmiRHB_T2_UF0y-jXEniKjjjlmiJRmInQREN8Zuz90WKtnbnCg_83YyFVaGsSNjVYHMZfPDYM6YTM5ezTgJuwRLUiXuXgQGNrAixeTskG9mwpO6u8_tJ6SvfakTP8-H3RUxeAtv98EUnXRSU7Fx0vv3otrjYRKFITgfbeCpOYaa5hB2iy3VcI4B1KtTPiUN4SvuR7Rh4ODCScdANmvon-dYdVovId_T3W8F-HjoyMtz3xBqioNTz78VjIFQg1VcgbcWrcS6BpwWTNWIZ-gNv7zC9MRxOcFRVDK7u0o9vzFzrBoDwYvqdSBEdOHTZ_FRcwh4WCHfMbYaASCSzR6z6URkYZeYvrIwmHgYODlmm06857-qs08u0PhRi_wz9oyqO5TZtddRnDd0Q-B9RCcMkS4UdgA9rA3syoiW4x1OvdBi0O1ncILCSM3hK-PW-Xaefj1b89ouhdYlWhPT61b-GN4vMmrZWmhQbMlfdi-Ri7eD02VF8ez797nMdH4n2EV6WZZXP0MpAwja71ZiUQNbVa4ZvV8Cx6XoD2vu2YTAzMLicc_k2rmnOqMLeM9aPTHXinJrtmp68g0W1cJEtk5n6FHTZ91GQ56l50V2L-o9SGyav1If5aY8FvMX1DWecmsHAg_rnzZP-Bx7lMKPEeCUzP5r-WIGh2_R4ZfopqF9pXN3b55gL_kr-U71rbQdq1CPnwRR5F3de-18pG0nGDK2BIYv_42Ju8xS8DxN6l1Dho0nMpS1utzCOfjCvVVrFUWL7R41Nzi7eToUsW2SJKVWDCNX-PYEg8CSaII_qdbRKcclIKHGI-zM1hkUADmUUixbMbZ2aLeV7JKDn0UFQLVVPJm6_vLi50waFN9eFzGdzJWHt7EBL4cIrIo5WF9eymtGCjTQKUJFauqjlbFt3BRblpnLRHGXWy2cK4bfmEPZ54gNjX36PFwiGKDE2XftA0LeDwisWNudbdajI8tXVBEs2KG&cipher=v2",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:29.849229+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 16389.0,
+      "original_price": 16896.0,
+      "reference_price": 17557.5,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 6.7,
+      "savings": 1168.5,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-azul-ceu-distribuidor-autorizado/p/MLB1066159929#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=37&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415652882&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.465040+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Índigo - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-indigo-distribuidor-autorizado/p/MLB1066172745#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416141998&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.312969+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Amarelo-cítrico - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-amarelo-citrico-distribuidor-autorizado/p/MLB1066172743#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416064058&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.330044+00:00"
+    },
+    {
+      "title": "MacBook Neo de 13 polegadas: Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 512GB Touch ID- Blush - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 8050.0,
+      "original_price": 8499.0,
+      "reference_price": 8499.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 5.3,
+      "savings": 449.0,
+      "url": "https://www.mercadolivre.com.br/macbook-neo-de-13-polegadas-chip-a18-pro-cpu-de-6nucleos-gpu-de-5nucleos-512gb-touch-id-blush-distribuidor-autorizado/p/MLB1066172744#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415678524&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.362453+00:00"
     },
     {
       "title": "Memória DDR4 16GB 3200MHz Hiksemi Armor, HSC416U32D2",
@@ -4709,7 +4360,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.842114+00:00"
+      "collected_at": "2026-12-26T00:15:03.718296+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4728,7 +4379,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.523252+00:00"
+      "collected_at": "2026-12-26T00:15:11.863050+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4747,7 +4398,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:08.544142+00:00"
+      "collected_at": "2026-12-26T00:15:03.372824+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4766,7 +4417,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:17.743344+00:00"
+      "collected_at": "2026-12-26T00:15:12.014553+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4785,7 +4436,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.228661+00:00"
+      "collected_at": "2026-12-26T00:15:54.089656+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4804,7 +4455,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.251958+00:00"
+      "collected_at": "2026-12-26T00:15:54.106528+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4823,7 +4474,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.278365+00:00"
+      "collected_at": "2026-12-26T00:15:54.123289+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4842,7 +4493,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:01:41.304018+00:00"
+      "collected_at": "2026-12-26T00:15:54.140398+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 17676.0,
+      "original_price": 18399.0,
+      "reference_price": 18399.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.9,
+      "savings": 723.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-prateado-distribuidor-autorizado/p/MLB1066159879#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=18&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416348566&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.987306+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4861,7 +4531,83 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:51.094440+00:00"
+      "collected_at": "2026-12-26T00:14:43.980706+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 16 núcleos, 1TB - Azul-céu - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 18115.0,
+      "original_price": 18676.0,
+      "reference_price": 18676.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 561.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-16nucleos-1tb-azul-ceu-distribuidor-autorizado/p/MLB1066159949#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=26&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415791870&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.275126+00:00"
+    },
+    {
+      "title": "MacBook Air de 13 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Estelar - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 18648.0,
+      "original_price": 19225.0,
+      "reference_price": 19225.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 577.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-13-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-estelar-distribuidor-autorizado/p/MLB1066159922#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6415843426&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.403953+00:00"
+    },
+    {
+      "title": "MacBook Air de 15 polegadas: Chip M5, CPU de 10 núcleos, GPU de 10 núcleos, Neural Engine de 24 núcleos, 1TB - Meia‑noite - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 20450.0,
+      "original_price": 21083.0,
+      "reference_price": 21083.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 633.0,
+      "url": "https://www.mercadolivre.com.br/macbook-air-de-15-polegadas-chip-m5-cpu-de-10nucleos-gpu-de-10nucleos-neuralengine-de-24nucleos-1tb-meianoite-distribuidor-autorizado/p/MLB1066159880#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=9&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416154762&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:10.659268+00:00"
+    },
+    {
+      "title": "MacBook Pro 14 polegadas: Apple M5 Max chip com 18-núcleos CPU e 32-núcleos GPU, 36GB, 2TB SSD - Prateado - Distribuidor Autorizado",
+      "source": "Mercado Livre",
+      "store_name": "Apple",
+      "price": 43649.0,
+      "original_price": 44999.0,
+      "reference_price": 44999.0,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 3.0,
+      "savings": 1350.0,
+      "url": "https://www.mercadolivre.com.br/macbook-pro-14-polegadas-apple-m5-max-chip-com-18-nucleos-cpu-e-32-nucleos-gpu-36gb-2tb-ssd-prateado-distribuidor-autorizado/p/MLB1066159873#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=product&tracking_id=09b64179-d263-462f-9767-c59eec79dcb5&overlay_label_capability=not_apply&wid=MLB6416413064&sid=search",
+      "category": "Notebooks",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:12:11.029065+00:00"
     },
     {
       "title": "61928-265241",
@@ -4871,7 +4617,7 @@
       "original_price": null,
       "reference_price": 2087.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 80,
+      "reference_samples": 81,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4880,7 +4626,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.547100+00:00"
+      "collected_at": "2026-12-26T00:14:43.504989+00:00"
     },
     {
       "title": "60933-571765",
@@ -4890,7 +4636,7 @@
       "original_price": null,
       "reference_price": 4769.97,
       "reference_kind": "histórico observado",
-      "reference_samples": 61,
+      "reference_samples": 62,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/notebook-acer-intel-core-i3-1305u-8gb-ddr5-ssd-256gb-15-3-wuxga-ips-linux-ag1551p37dq-571765/p",
@@ -4899,10 +4645,57 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-25T20:00:50.715934+00:00"
+      "collected_at": "2026-12-26T00:14:43.623629+00:00"
+    },
+    {
+      "title": "S26 Ultra (256GB) - Preto + Carregador Portátil 10000mAh 25W",
+      "source": "Mercado Livre",
+      "store_name": "Samsung",
+      "price": 12248.0,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.mercadolivre.com.br/s26-ultra-256gb-preto-carregador-portatil-10000mah-25w/p/MLB81287692#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=42&type=product&tracking_id=30c2f64c-6948-4bc0-a89f-fd77f1ab09b9&overlay_label_capability=not_apply&wid=MLB8053416174&sid=search",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-26T00:11:30.254833+00:00"
     }
   ],
-  "active": [],
+  "active": [
+    {
+      "source": "TerabyteShop",
+      "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5060 Ti Gaming Duo V2-V, 16GB, GDDR7, 128-Bits, DLSS, Ray Tracing, Dual Fan, 212600000076",
+      "price": 5599.99,
+      "url": "https://www.terabyteshop.com.br/produto/44868/placa-de-video-colorful-nvidia-geforce-rtx-5060-ti-gaming-duo-v2-v-16gb-gddr7-128-bits-dlss-ray-tracing-dual-fan-212600000076",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 8878.15,
+      "product_id": null,
+      "product_key": "sem-marca|gddr7|16gb",
+      "collected_at": "2026-12-26T00:15:42.001995+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/placas-de-video"
+      },
+      "baseline_price": 10544.99,
+      "baseline_kind": "mercado_atual",
+      "baseline_samples": 8,
+      "drop_pct": 46.9,
+      "savings": 4945.0,
+      "confidence": "alta",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    }
+  ],
   "notes": [
     "Atualização executada inteiramente nos servidores do GitHub.",
     "As buscas mais pesadas são rotacionadas entre as execuções horárias para manter boa cobertura sem travar a rodada.",
