@@ -1,16 +1,16 @@
 {
   "version": "0.5.1",
-  "generated_at": "2026-12-27T09:03:59.526586+00:00",
+  "generated_at": "2026-12-27T16:23:16.385220+00:00",
   "timezone_hint": "America/Campo_Grande",
   "preview": false,
   "online": true,
   "rotation": true,
-  "active_count": 0,
-  "observed_count": 206,
-  "product_count": 205,
-  "tracked_count": 73,
+  "active_count": 1,
+  "observed_count": 310,
+  "product_count": 310,
+  "tracked_count": 115,
   "configured_source_count": 15,
-  "responding_source_count": 7,
+  "responding_source_count": 8,
   "source_health": {
     "Shopee": {
       "ok": false,
@@ -30,7 +30,7 @@
     "Fast Shop": {
       "ok": true,
       "message": "vendedor oficial confirmado no produto",
-      "items": 5
+      "items": 3
     },
     "Magalu": {
       "ok": false,
@@ -42,19 +42,14 @@
       "message": "varejista direto",
       "items": 38
     },
-    "Nagem": {
-      "ok": false,
-      "message": "nenhum item carregado",
-      "items": 0
-    },
     "Fujioka": {
       "ok": true,
       "message": "varejista direto",
       "items": 16
     },
-    "Casas Bahia": {
+    "Nagem": {
       "ok": false,
-      "message": "nenhum candidato oficial",
+      "message": "nenhum item carregado",
       "items": 0
     },
     "Miranda": {
@@ -62,10 +57,15 @@
       "message": "varejista direto",
       "items": 18
     },
+    "Casas Bahia": {
+      "ok": false,
+      "message": "nenhum candidato oficial",
+      "items": 0
+    },
     "Dufrio": {
       "ok": true,
       "message": "varejista direto",
-      "items": 48
+      "items": 51
     },
     "Pichau": {
       "ok": false,
@@ -77,15 +77,15 @@
       "message": "varejista direto",
       "items": 24
     },
+    "KaBuM!": {
+      "ok": true,
+      "message": "varejista direto",
+      "items": 80
+    },
     "TerabyteShop": {
       "ok": true,
       "message": "varejista direto",
-      "items": 57
-    },
-    "KaBuM!": {
-      "ok": false,
-      "message": "https://www.kabum.com.br/hardware/processadores: TimeoutException; https://www.kabum.com.br/hardware/placa-de-video-vga: TimeoutException; https://www.kabum.com.br/computadores/monitores: TimeoutException",
-      "items": 0
+      "items": 80
     }
   },
   "thresholds": {
@@ -478,16 +478,59 @@
   ],
   "products": [
     {
+      "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5060 Ti Gaming Duo V2-V, 16GB, GDDR7, 128-Bits, DLSS, Ray Tracing, Dual Fan, 212600000076",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 5599.99,
+      "original_price": 8878.15,
+      "reference_price": 10544.99,
+      "reference_kind": "referência atual",
+      "reference_samples": 8,
+      "difference_pct": 46.9,
+      "savings": 4945.0,
+      "url": "https://www.terabyteshop.com.br/produto/44868/placa-de-video-colorful-nvidia-geforce-rtx-5060-ti-gaming-duo-v2-v-16gb-gddr7-128-bits-dlss-ray-tracing-dual-fan-212600000076",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": true,
+      "strict_highlight": true,
+      "collected_at": "2026-12-27T16:23:07.148563+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 7900X 4.7GHz (5.6GHz Turbo), 12-Cores 24-Threads, AM5, Sem Cooler, 100-100000589WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2159.99,
+      "original_price": 4294.04,
+      "reference_price": 4294.04,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 49.7,
+      "savings": 2134.05,
+      "url": "https://www.terabyteshop.com.br/produto/22266/processador-amd-ryzen-9-7900x-47ghz-56ghz-turbo-12-cores-24-threads-am5-100-100000589wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 9 7900X"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.695334+00:00"
+    },
+    {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Ventus 2X OC White Plus, 16GB, GDDR7, DLSS, Ray Tracing",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
       "price": 5999.99,
       "original_price": 9618.15,
-      "reference_price": 10789.99,
+      "reference_price": 10544.99,
       "reference_kind": "referência atual",
-      "reference_samples": 7,
-      "difference_pct": 44.4,
-      "savings": 4790.0,
+      "reference_samples": 8,
+      "difference_pct": 43.1,
+      "savings": 4545.0,
       "url": "https://www.terabyteshop.com.br/produto/44994/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-ventus-2x-oc-white-plus-16gb-gddr7-dlss-ray-tracing",
       "category": "Placas de vídeo",
       "tracked": true,
@@ -497,7 +540,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.264650+00:00"
+      "collected_at": "2026-12-27T16:23:07.575300+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Shadow 2X OC Plus, 16GB, GDDR7, DLSS, Ray Tracing, 912-V535-029",
@@ -505,11 +548,11 @@
       "store_name": "TerabyteShop",
       "price": 6199.99,
       "original_price": 9548.74,
-      "reference_price": 10789.99,
+      "reference_price": 10544.99,
       "reference_kind": "referência atual",
-      "reference_samples": 7,
-      "difference_pct": 42.5,
-      "savings": 4590.0,
+      "reference_samples": 8,
+      "difference_pct": 41.2,
+      "savings": 4345.0,
       "url": "https://www.terabyteshop.com.br/produto/37661/placa-de-video-msi-nvidia-geforce-rtx-5060-ti-shadow-2x-oc-plus-16gb-gddr7-dlss-ray-tracing-912-v535-029",
       "category": "Placas de vídeo",
       "tracked": true,
@@ -519,28 +562,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.228736+00:00"
-    },
-    {
-      "title": "Placa de Video Gainward NVIDIA GeForce RTX 5070 Python III, 12GB, GDDR7, 192 Bits, DLSS, Ray Tracing, NE75070019K9-GB2050T",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 6399.99,
-      "original_price": 10899.9,
-      "reference_price": 10899.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 41.3,
-      "savings": 4499.91,
-      "url": "https://www.terabyteshop.com.br/produto/43632/placa-de-video-gainward-nvidia-geforce-rtx-5070-python-iii-12gb-gddr7-192-bits-dlss-ray-tracing-ne75070019k9-gb2050t",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5070 12GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.522825+00:00"
+      "collected_at": "2026-12-27T16:23:07.546238+00:00"
     },
     {
       "title": "Placa de Video Gainward NVIDIA GeForce RTX 5070 Ti Phoenix-S, 16GB, GDDR7, 256 Bits, DLSS, Ray Tracing, NE7507T019T2-GB2031K",
@@ -562,7 +584,28 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.270602+00:00"
+      "collected_at": "2026-12-27T16:23:06.157161+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001084WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2999.99,
+      "original_price": 4869.57,
+      "reference_price": 4869.57,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 38.4,
+      "savings": 1869.58,
+      "url": "https://www.terabyteshop.com.br/produto/32518/processador-amd-ryzen-7-9800x3d-47ghz-52ghz-turbo-8-cores-16-threads-am5-sem-cooler-100-1000001084wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 7 9800X3D"
+      ],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.522934+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5070 Ventus 2X OC, 12GB, GDDR7, DLSS, Ray Tracing, G5070-12V2C",
@@ -583,7 +626,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.330391+00:00"
+      "collected_at": "2026-12-27T16:23:07.633596+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ventus 2X OC White, 8GB, GDDR7, DLSS, Ray Tracing, 912-V537-018",
@@ -604,7 +647,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.458893+00:00"
+      "collected_at": "2026-12-27T16:23:06.507437+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime AMD Radeon RX 9070 XT OC Edition, 16GB, GDDR6, FSR, Ray Tracing, PRIME-RX9070XT-O16G",
@@ -625,7 +668,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.813290+00:00"
+      "collected_at": "2026-12-27T16:23:07.074816+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5070 Ti Ultra OC SFF, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -647,7 +690,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.917638+00:00"
+      "collected_at": "2026-12-27T16:23:07.257805+00:00"
     },
     {
       "title": "Placa de Vídeo Asus NVIDIA GeForce RTX 5060 Dual, 8GB, GDDR7, 128 Bits, DLSS, Ray Tracing, PCie 5.0, 90YV0PS0-M0NA00",
@@ -668,7 +711,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.883038+00:00"
+      "collected_at": "2026-12-27T16:23:07.166512+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle Max OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEMAX OC-16GD",
@@ -690,7 +733,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.348628+00:00"
+      "collected_at": "2026-12-27T16:23:06.310337+00:00"
     },
     {
       "title": "Placa de Vídeo PCYES NVIDIA GeForce RTX 5060 Ti, 16GB, GDDR7, DLSS, Ray Tracing, PVRTX5060TIB2F16G",
@@ -712,7 +755,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.627874+00:00"
+      "collected_at": "2026-12-27T16:23:06.801484+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Gaming OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070GAMING OC-12GD",
@@ -733,7 +776,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.539775+00:00"
+      "collected_at": "2026-12-27T16:23:06.647823+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5060 Ti OC, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5060TI-O16G",
@@ -755,7 +798,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.136083+00:00"
+      "collected_at": "2026-12-27T16:23:07.466065+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte Aorus AMD Radeon RX 9070 XT Elite, 16GB, GDDR6, FSR, Ray Tracing, GV-R9070XTAORUS E-16GD",
@@ -776,7 +819,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.508301+00:00"
+      "collected_at": "2026-12-27T16:23:06.605820+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5080 COD MW4 OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, 912-V531-802",
@@ -797,29 +840,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.442343+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC ICE, 16GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEOC ICE-16GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 6099.99,
-      "original_price": 9258.03,
-      "reference_price": 9258.03,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 34.1,
-      "savings": 3158.04,
-      "url": "https://www.terabyteshop.com.br/produto/36086/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-dlss-ray-tracing-gv-n506teagleoc-ice-16gd",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.384301+00:00"
+      "collected_at": "2026-12-27T16:23:06.488029+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5070 Infinity 3, 12GB, GDDR7, DLSS, Ray Tracing, NE75070019K9-GB2050S",
@@ -840,7 +861,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.312747+00:00"
+      "collected_at": "2026-12-27T16:23:07.617294+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 AERO OC, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070AERO OC-12GD",
@@ -861,7 +882,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.475027+00:00"
+      "collected_at": "2026-12-27T16:23:06.544435+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5070 Ti Battle AX SFF, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -883,29 +904,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.019362+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Asus NVIDIA GeForce RTX 5060 TI OC EVO, 16GB, GDDR7, 128 Bits, DLSS, Ray Tracing, PCie 5.0, 90YV0NQ0-M0AA00",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 5999.99,
-      "original_price": 8957.81,
-      "reference_price": 8957.81,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 33.0,
-      "savings": 2957.82,
-      "url": "https://www.terabyteshop.com.br/produto/45370/placa-de-video-asus-nvidia-geforce-rtx-5060-ti-oc-evo-16gb-gddr7-128-bits-dlss-ray-tracing-pcie-50-90yv0nq0-m0aa00",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB",
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.558933+00:00"
+      "collected_at": "2026-12-27T16:23:07.366442+00:00"
     },
     {
       "title": "Placa de Vídeo iGame NVIDIA GeForce RTX 5060 Ti Ultra DUO OC, 8GB-V, GDDR7, DLSS, Ray Tracing",
@@ -927,7 +926,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.953173+00:00"
+      "collected_at": "2026-12-27T16:23:07.306047+00:00"
     },
     {
       "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5060 Ti Ventus 2X OC, 8GB, GDDR7, DLSS, Ray Tracing, G506T-8V2CP",
@@ -949,7 +948,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.900581+00:00"
+      "collected_at": "2026-12-27T16:23:07.197780+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti OC, 8GB, GDDR7, DLSS, Ray Tracing, DUAL-RTX5060TI-O8G",
@@ -959,7 +958,7 @@
       "original_price": 6057.88,
       "reference_price": 6299.99,
       "reference_kind": "histórico observado",
-      "reference_samples": 61,
+      "reference_samples": 63,
       "difference_pct": 30.2,
       "savings": 1900.0,
       "url": "https://www.terabyteshop.com.br/produto/37165/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-ti-oc-8gb-gddr7-dlss-ray-tracing-dual-rtx5060ti-o8g",
@@ -971,7 +970,7 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.934895+00:00"
+      "collected_at": "2026-12-27T16:23:07.288748+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC ICE, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLEOC ICE-8GD",
@@ -993,7 +992,83 @@
       ],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.349695+00:00"
+      "collected_at": "2026-12-27T16:23:07.647933+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 12900KF 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1889.99,
+      "original_price": 5509.99,
+      "reference_price": 5509.99,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 65.7,
+      "savings": 3620.0,
+      "url": "https://www.terabyteshop.com.br/produto/19616/processador-intel-core-i9-12900kf-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.354726+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 7 265F Otimizado para IA, 2.4Ghz (5.3Ghz Turbo), Série 2, 20-Cores 20-Threads, LGA 1851, BX80768265F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1639.99,
+      "original_price": 4155.82,
+      "reference_price": 4155.82,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 60.5,
+      "savings": 2515.83,
+      "url": "https://www.terabyteshop.com.br/produto/36287/processador-intel-core-ultra-7-265f-24ghz-53ghz-turbo-serie-2-20-cores-20-threads-lga-1851-bx80768265f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.447698+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900F, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2399.99,
+      "original_price": 6030.76,
+      "reference_price": 6030.76,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 60.2,
+      "savings": 3630.77,
+      "url": "https://www.terabyteshop.com.br/produto/27114/processador-intel-core-i9-14900f-36-ghz-58ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.635908+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700KF 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler BX8071512700KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1389.99,
+      "original_price": 3287.64,
+      "reference_price": 3287.64,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 57.7,
+      "savings": 1897.65,
+      "url": "https://www.terabyteshop.com.br/produto/19620/processador-intel-core-i7-12700kf-30ghz-50ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.904130+00:00"
     },
     {
       "title": "Refrigeração comercial",
@@ -1012,7 +1087,83 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.265349+00:00"
+      "collected_at": "2026-12-27T16:22:36.539060+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 225, Otimizado para IA, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851, BX80768225",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 999.99,
+      "original_price": 2279.99,
+      "reference_price": 2279.99,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 56.1,
+      "savings": 1280.0,
+      "url": "https://www.terabyteshop.com.br/produto/34576/processador-intel-core-ultra-5-225-33-ghz-49ghz-turbo-serie-2-10-cores-10-threads-lga-1851-bx80768225",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.505046+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 12600K 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1099.99,
+      "original_price": 2424.2,
+      "reference_price": 2424.2,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 54.6,
+      "savings": 1324.21,
+      "url": "https://www.terabyteshop.com.br/produto/19622/processador-intel-core-i5-12600k-37ghz-49ghz-turbo-12-geracao-10-cores-16-threads-lga-1700-bx8071512600k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.887579+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 9 285K, Otimizado para IA, 3.7 Ghz (5.7Ghz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3489.99,
+      "original_price": 7418.78,
+      "reference_price": 7418.78,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 53.0,
+      "savings": 3928.79,
+      "url": "https://www.terabyteshop.com.br/produto/32037/processador-intel-core-ultra-9-285k-37-ghz-57ghz-turbo-serie-2-24-cores-24-threads-lga-1851-bx80768285k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.552306+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700F 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700F",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1469.99,
+      "original_price": 3102.56,
+      "reference_price": 3102.56,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 52.6,
+      "savings": 1632.57,
+      "url": "https://www.terabyteshop.com.br/produto/20216/processador-intel-core-i7-12700f-21ghz-49ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.313749+00:00"
     },
     {
       "title": "Lava Louças Brastemp 15 Serviços Função Smart Sensor BLF61AR",
@@ -1031,7 +1182,83 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:15.958557+00:00"
+      "collected_at": "2026-12-27T16:22:16.661713+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 250KF Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1119.99,
+      "original_price": 2286.4,
+      "reference_price": 2286.4,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 51.0,
+      "savings": 1166.41,
+      "url": "https://www.terabyteshop.com.br/produto/40734/processador-intel-core-ultra-5-250kf-plus-otimizado-para-ia-53ghz-turbo-18-cores-18-threads-lga-1851-bx80768250kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.370111+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 12600KF 3.7GHz (4.9GHz Turbo), 12ª Geração, 10-Cores 16-Threads, LGA 1700, Sem Cooler, BX8071512600KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 979.99,
+      "original_price": 1940.19,
+      "reference_price": 1940.19,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 49.5,
+      "savings": 960.2,
+      "url": "https://www.terabyteshop.com.br/produto/19624/processador-intel-core-i5-12600kf-37ghz-49ghz-turbo-12-geracao-10-cores-16-threads-lga-1700-bx8071512600kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.871313+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5 12400, 2.5GHz (4.4GHz Turbo), 12ª Geração, 6-Cores 12-Threads, LGA 1700, Com Cooler, BX8071512400",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 989.99,
+      "original_price": 1910.68,
+      "reference_price": 1910.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 48.2,
+      "savings": 920.69,
+      "url": "https://www.terabyteshop.com.br/produto/20073/processador-intel-core-i5-12400-25ghz-44ghz-turbo-12-geracao-6-cores-12-threads-lga-1700-bx8071512400",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.794845+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 8700G, 4.2GHz (5.1GHz Turbo), 8-Cores 16-Threads, AM5, 100-100001236SBX",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 3591.05,
+      "reference_price": 3591.05,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 47.1,
+      "savings": 1691.06,
+      "url": "https://www.terabyteshop.com.br/produto/39451/processador-amd-ryzen-7-8700g-42ghz-51ghz-turbo-8-cores-16-threads-am5-100-100001236sbx",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.432872+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 14kg Automática 12 Programas CWN14AB",
@@ -1050,7 +1277,83 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.404001+00:00"
+      "collected_at": "2026-12-27T16:22:17.158347+00:00"
+    },
+    {
+      "title": "Freezer Vertical 1 Porta Consul 121 Litros CVU18GB Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1599.01,
+      "original_price": 2941.68,
+      "reference_price": 2941.68,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 45.6,
+      "savings": 1342.67,
+      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-consul-121-litros-cvu18gb-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.244613+00:00"
+    },
+    {
+      "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
+      "source": "Gazin",
+      "store_name": "Gazin",
+      "price": 1799.9,
+      "original_price": 3300.9,
+      "reference_price": 3300.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 45.5,
+      "savings": 1501.0,
+      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-smart-sensor-14kg-automatica-bwf14a/10087/branco/110-volts",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:16.710223+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 250K Plus, Otimizado para IA, (5.3GHz Turbo), 18-Cores 18-Threads, LGA 1851, BX80768250K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1379.99,
+      "original_price": 2525.03,
+      "reference_price": 2525.03,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 45.3,
+      "savings": 1145.04,
+      "url": "https://www.terabyteshop.com.br/produto/40733/processador-intel-core-ultra-5-250k-plus-otimizado-para-ia-53ghz-turbo-18-cores-18-threads-lga-1851-bx80768250k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.385697+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 12700K 3.6GHz (5.0GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Sem Cooler, BX8071512700K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1999.99,
+      "original_price": 3611.27,
+      "reference_price": 3611.27,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 44.6,
+      "savings": 1611.28,
+      "url": "https://www.terabyteshop.com.br/produto/19619/processador-intel-core-i7-12700k-36ghz-50ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.919863+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 15kg Automática Cesto Inox Multi Dispenser BWF15AB",
@@ -1069,7 +1372,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.753387+00:00"
+      "collected_at": "2026-12-27T16:22:17.522717+00:00"
     },
     {
       "title": "Freezer Electrolux 315L 1 Porta Horizontal Cycle Defrost Inverter HI330",
@@ -1088,7 +1391,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.919766+00:00"
+      "collected_at": "2026-12-27T16:22:17.772986+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -1107,7 +1410,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.296409+00:00"
+      "collected_at": "2026-12-27T16:22:17.057497+00:00"
     },
     {
       "title": "Geladeira Brastemp 512L Frost Free Duplex BRM62",
@@ -1126,26 +1429,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.135769+00:00"
-    },
-    {
-      "title": "Máquina de Lavar Brastemp Smart Sensor 14Kg Automática BWF14A",
-      "source": "Gazin",
-      "store_name": "Gazin",
-      "price": 1899.9,
-      "original_price": 3300.9,
-      "reference_price": 3300.9,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 42.4,
-      "savings": 1401.0,
-      "url": "https://www.gazin.com.br/produto/maquina-de-lavar-brastemp-smart-sensor-14kg-automatica-bwf14a/10087/branco/110-volts",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.053784+00:00"
+      "collected_at": "2026-12-27T16:22:16.884828+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -1164,7 +1448,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.903796+00:00"
+      "collected_at": "2026-12-27T16:22:56.936818+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900KF, 3.6 GHz (6.0GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3399.99,
+      "original_price": 5864.91,
+      "reference_price": 5864.91,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 42.0,
+      "savings": 2464.92,
+      "url": "https://www.terabyteshop.com.br/produto/26262/processador-intel-core-i9-14900kf-36-ghz-60ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.681299+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 18 Kg Automática Digital BWF18",
@@ -1183,7 +1486,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.006690+00:00"
+      "collected_at": "2026-12-27T16:22:16.686396+00:00"
     },
     {
       "title": "Geladeira Electrolux 490L Frost Free AutoSense Inverter IB7",
@@ -1202,7 +1505,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:17.005081+00:00"
+      "collected_at": "2026-12-27T16:22:17.876780+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Frost Free Duplex BRE66AK",
@@ -1221,7 +1524,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.202799+00:00"
+      "collected_at": "2026-12-27T16:22:16.953680+00:00"
     },
     {
       "title": "Geladeira Electrolux 240L Cycle Defrost 1 Porta RE31",
@@ -1240,7 +1543,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.330861+00:00"
+      "collected_at": "2026-12-27T16:22:04.535564+00:00"
     },
     {
       "title": "Geladeira Electrolux 260L Cycle Defrost Duplex DC35A",
@@ -1259,7 +1562,64 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.419496+00:00"
+      "collected_at": "2026-12-27T16:22:04.628806+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 14700KF, 3.4 GHz (5.6GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700KF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2499.99,
+      "original_price": 4207.18,
+      "reference_price": 4207.18,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.6,
+      "savings": 1707.19,
+      "url": "https://www.terabyteshop.com.br/produto/26269/processador-intel-core-i7-14700kf-34-ghz-56ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.664508+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7 14700, 3.4 GHz (5.4GHz Turbo), 14ª Geração, 20-Cores 28-Threads, LGA 1700, BX8071514700",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2299.99,
+      "original_price": 3868.11,
+      "reference_price": 3868.11,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.5,
+      "savings": 1568.12,
+      "url": "https://www.terabyteshop.com.br/produto/27110/processador-intel-core-i7-14700-34-ghz-54ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.650630+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 7 270K Plus, Otimizado para IA, (5.5Ghz Turbo), 24-Cores 24-Threads, LGA 1851, BX80768270K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 2199.99,
+      "original_price": 3683.87,
+      "reference_price": 3683.87,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 40.3,
+      "savings": 1483.88,
+      "url": "https://www.terabyteshop.com.br/produto/40719/processador-intel-core-ultra-7-270k-plus-otimizado-para-ia-55ghz-turbo-24-cores-24-threads-lga-1851-bx80768270k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.401783+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 14kg Jet&Clean Cesto Inox LED14",
@@ -1278,7 +1638,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.574181+00:00"
+      "collected_at": "2026-12-27T16:22:17.303457+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1297,7 +1657,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.274628+00:00"
+      "collected_at": "2026-12-27T16:22:57.417149+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1316,26 +1676,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.246949+00:00"
+      "collected_at": "2026-12-27T16:22:17.009749+00:00"
     },
     {
-      "title": "Refrigerador Electrolux de 02 Portas Frost Free com 492 Litros AutoSense Efficient Inverse Preto - IB7BT",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 4639.0,
-      "original_price": 7599.0,
-      "reference_price": 7599.0,
+      "title": "Processador Intel Core i7 12700 2,1GHz (4.9GHz Turbo), 12ª Geração, 12-Cores 20-Threads, LGA 1700, Com Cooler, BX8071512700",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1999.99,
+      "original_price": 3263.09,
+      "reference_price": 3263.09,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 39.0,
-      "savings": 2960.0,
-      "url": "https://site.fastshop.com.br/refrigerador-electrolux-de-02-portas-frost-free-com-492-litros-autosense-efficient-inverse-preto---ib7bt-exib7bt_prd-198234/p",
-      "category": "Eletrodomésticos",
+      "difference_pct": 38.7,
+      "savings": 1263.1,
+      "url": "https://www.terabyteshop.com.br/produto/20212/processador-intel-core-i7-12700-21ghz-49ghz-turbo-12-geracao-12-cores-20-threads-lga-1700-bx8071512700",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T08:59:08.096775+00:00"
+      "collected_at": "2026-12-27T16:22:54.780067+00:00"
     },
     {
       "title": "Fogão Mueller MFV5BB 5 Bocas Automático Mesa de Vidro Temperado com Ultra Chama",
@@ -1354,7 +1714,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.862308+00:00"
+      "collected_at": "2026-12-27T16:22:17.684580+00:00"
     },
     {
       "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 Infinity 3 OC, 16GB, GDDR7, DLSS, Ray Tracing, NE75080U19T2-GB2035S",
@@ -1373,45 +1733,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.847771+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Palit NVIDIA GeForce RTX 5080 GamingPro OC V1, 16GB, GDDR7, DLSS, Ray Tracing, NE75080S19T2-GB2031Y",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 12759.99,
-      "original_price": 20604.75,
-      "reference_price": 20604.75,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 38.1,
-      "savings": 7844.76,
-      "url": "https://www.terabyteshop.com.br/produto/41158/placa-de-video-palit-nvidia-geforce-rtx-5080-gamingpro-oc-v1-16gb-gddr7-dlss-ray-tracing-ne75080s19t2-gb2031y",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.447338+00:00"
-    },
-    {
-      "title": "Placa de Vídeo MSI NVIDIA GeForce RTX 5080 Shadow 3X OC, 16GB, GDDR7, DLSS, Ray Tracing, G5080-16S3C",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 13459.99,
-      "original_price": 21643.15,
-      "reference_price": 21643.15,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 37.8,
-      "savings": 8183.16,
-      "url": "https://www.terabyteshop.com.br/produto/35003/placa-de-video-msi-nvidia-geforce-rtx-5080-shadow-3x-oc-16gb-gddr7-dlss-ray-tracing-g5080-16s3c",
-      "category": "Placas de vídeo",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": true,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.602811+00:00"
+      "collected_at": "2026-12-27T16:23:07.125227+00:00"
     },
     {
       "title": "Placa de Vídeo INNO3D GeForce RTX 3060 TWIN X2, 12GB, GDDR6, DLSS, Ray Tracing, N30602-12D6-119032AH",
@@ -1430,7 +1752,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.645108+00:00"
+      "collected_at": "2026-12-27T16:23:06.825179+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 5090 Solid OC, 32GB, GDDR7, DLSS, Ray Tracing, ZT-B50900J-10A",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 45961.99,
+      "original_price": 73389.3,
+      "reference_price": 73389.3,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 37.4,
+      "savings": 27427.31,
+      "url": "https://www.terabyteshop.com.br/produto/42587/placa-de-video-zotac-nvidia-geforce-rtx-5090-solid-3x-oc-32gb-gddr7-dlss-ray-tracing-zt-b50900j-10p",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:07.481621+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5080 Neptune OC, 16GB-V, Com Water Cooler, GDDR7, DLSS, Ray Tracing, Branca, 212326125802",
@@ -1449,7 +1790,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.171417+00:00"
+      "collected_at": "2026-12-27T16:23:07.497445+00:00"
     },
     {
       "title": "Placa de Vídeo INNO3D NVIDIA GeForce RTX 5080 X3 OC White, 16GB, GDDR7, DLSS, Ray Tracing, N50803-16D7X-17605211",
@@ -1468,45 +1809,45 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.288190+00:00"
+      "collected_at": "2026-12-27T16:23:06.186800+00:00"
     },
     {
-      "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 5090 Solid OC, 32GB, GDDR7, DLSS, Ray Tracing, ZT-B50900J-10A",
+      "title": "Processador Intel Core i9 12900K 3.2GHz (5.2GHz Turbo), 12ª Geração, 16-Cores 24-Threads, LGA 1700, Sem Cooler, BX8071512900K",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 46899.99,
-      "original_price": 73389.3,
-      "reference_price": 73389.3,
+      "price": 1989.99,
+      "original_price": 3119.9,
+      "reference_price": 3119.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 36.1,
-      "savings": 26489.31,
-      "url": "https://www.terabyteshop.com.br/produto/42587/placa-de-video-zotac-nvidia-geforce-rtx-5090-solid-3x-oc-32gb-gddr7-dlss-ray-tracing-zt-b50900j-10p",
-      "category": "Placas de vídeo",
+      "difference_pct": 36.2,
+      "savings": 1129.91,
+      "url": "https://www.terabyteshop.com.br/produto/19613/processador-intel-core-i9-12900k-32ghz-52ghz-turbo-12-geracao-16-cores-24-threads-lga-1700-bx8071512900k",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.153581+00:00"
+      "collected_at": "2026-12-27T16:22:54.937005+00:00"
     },
     {
-      "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Infinity Wood, 16GB, GDDR7, DLSS, Ray Tracing, GVN5080AORUSIF WD16GD",
+      "title": "Processador Intel Core i5 14400F, 3.5 GHz (4.7GHz Turbo), 14ª Geração, 10-Cores 16-Threads, LGA 1700, BX8071514400F",
       "source": "TerabyteShop",
       "store_name": "TerabyteShop",
-      "price": 15099.99,
-      "original_price": 23297.16,
-      "reference_price": 23297.16,
+      "price": 1099.99,
+      "original_price": 1687.03,
+      "reference_price": 1687.03,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 35.2,
-      "savings": 8197.17,
-      "url": "https://www.terabyteshop.com.br/produto/44144/placa-de-video-gigabyte-aorus-nvidia-geforce-rtx-5080-infinity-wood-16gb-gddr7-dlss-ray-tracing-gvn5080aorusif-wd16gd",
-      "category": "Placas de vídeo",
+      "difference_pct": 34.8,
+      "savings": 587.04,
+      "url": "https://www.terabyteshop.com.br/produto/27612/processador-intel-core-i5-14400f-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400f",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.541550+00:00"
+      "collected_at": "2026-12-27T16:22:54.582629+00:00"
     },
     {
       "title": "Placa de Vídeo Colorful iGame NVIDIA GeForce RTX 5080 Ultra OC, 16GB, GDDR7, DLSS, Ray Tracing",
@@ -1525,7 +1866,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.001439+00:00"
+      "collected_at": "2026-12-27T16:23:07.351046+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -1544,7 +1885,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.858439+00:00"
+      "collected_at": "2026-12-27T16:22:56.883055+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN BR Branco - Bivolt",
@@ -1563,7 +1904,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.432939+00:00"
+      "collected_at": "2026-12-27T16:22:36.560630+00:00"
     },
     {
       "title": "Expositor Refrigerado Inverter de Bebidas Gelopar 410 Litros GPTU-40 BIN PR Preto - Bivolt",
@@ -1582,7 +1923,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.339265+00:00"
+      "collected_at": "2026-12-27T16:22:36.611646+00:00"
     },
     {
       "title": "Placa de Vídeo VINIK NVIDIA GeForce GTX 1060, 6GB, GDDR5, 192 Bits, GPUVK10606GB2FV02",
@@ -1601,7 +1942,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.663350+00:00"
+      "collected_at": "2026-12-27T16:23:06.850044+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1620,7 +1961,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.344653+00:00"
+      "collected_at": "2026-12-27T16:22:57.475325+00:00"
     },
     {
       "title": "Tanquinho Mueller Plus 4,5kg Semiautomático Lavagem Rápida",
@@ -1639,7 +1980,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.687016+00:00"
+      "collected_at": "2026-12-27T16:22:17.429122+00:00"
     },
     {
       "title": "Máquina de Lavar Mueller 13kg Automática 11 Programas MLA13",
@@ -1658,7 +1999,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:17.092895+00:00"
+      "collected_at": "2026-12-27T16:22:18.035057+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BB 4 Bocas Automático Mesa de Inox Forno 48,1L",
@@ -1677,7 +2018,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.820663+00:00"
+      "collected_at": "2026-12-27T16:22:17.623178+00:00"
     },
     {
       "title": "Fogão Mueller 5 Bocas MFI5BB Automático Mesa de Inox Forno 81,6L",
@@ -1696,7 +2037,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.775048+00:00"
+      "collected_at": "2026-12-27T16:22:17.554193+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -1715,7 +2056,45 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.242638+00:00"
+      "collected_at": "2026-12-27T16:22:57.380891+00:00"
+    },
+    {
+      "title": "Processador Intel Core i3 12100, 3.3GHz (4.3GHz Turbo), 12ª Geração, 4-Cores 8-Threads, LGA 1700, Com Cooler, BX8071512100",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 929.99,
+      "original_price": 1372.89,
+      "reference_price": 1372.89,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 32.3,
+      "savings": 442.9,
+      "url": "https://www.terabyteshop.com.br/produto/20219/processador-intel-core-i3-12100-33ghz-43ghz-turbo-12-geracao-4-cores-8-threads-lga-1700-bx8071512100",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.764928+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Imbera Dupla Ação 360 Litros HF360 Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2299.0,
+      "original_price": 3391.5,
+      "reference_price": 3391.5,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 32.2,
+      "savings": 1092.5,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-imbera-dupla-acao-360-litros-hf360-branco-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": true,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.419363+00:00"
     },
     {
       "title": "62064-Branco",
@@ -1734,7 +2113,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:20.064035+00:00"
+      "collected_at": "2026-12-27T16:22:17.088416+00:00"
     },
     {
       "title": "60223-Branco",
@@ -1753,7 +2132,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:20.109889+00:00"
+      "collected_at": "2026-12-27T16:22:17.118787+00:00"
     },
     {
       "title": "Ar-condicionado",
@@ -1772,26 +2151,26 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:20.167801+00:00"
+      "collected_at": "2026-12-27T16:22:17.166034+00:00"
     },
     {
-      "title": "Refrigerador Side by Side Electrolux 2 Portas Frost Free 624 Litros AutoSense Inox Look - ES60S",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 7819.0,
-      "original_price": 11389.0,
-      "reference_price": 11389.0,
+      "title": "Freezer Vertical Consul 159 Litros CVU18MB Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1699.01,
+      "original_price": 2471.46,
+      "reference_price": 2471.46,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 31.3,
-      "savings": 3570.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-electrolux-2-portas-frost-free-624-litros-autosense-inox-look---es60s-exes60s_prd-197769/p",
-      "category": "Eletrodomésticos",
+      "savings": 772.45,
+      "url": "https://www.dufrio.com.br/freezer-vertical-consul-159-litros-cvu18mb-branco-220v-220v.html",
+      "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T08:59:08.113591+00:00"
+      "collected_at": "2026-12-27T16:22:36.288392+00:00"
     },
     {
       "title": "Geladeira Consul 333L Frost Free Duplex CRM40MK",
@@ -1810,7 +2189,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.082692+00:00"
+      "collected_at": "2026-12-27T16:22:16.758176+00:00"
     },
     {
       "title": "Geladeira Brastemp 385L Frost Free Duplex BRM46",
@@ -1829,7 +2208,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.107324+00:00"
+      "collected_at": "2026-12-27T16:22:16.804513+00:00"
     },
     {
       "title": "Geladeira Brastemp 500L Smart Frost Free Inverse BRE66AB",
@@ -1848,29 +2227,7 @@
       "watch_terms": [],
       "highlighted": true,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.346163+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split 12000 BTUs LG AI Smart Inverter Voice Frio S3UQ12JA31E.EB2GAM1 - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 2249.01,
-      "original_price": 3172.2,
-      "reference_price": 3172.2,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 29.1,
-      "savings": 923.19,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-12000-btus-lg-ai-smart-inverter-voice-frio-s3uq12ja31e-eb2gam1-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.185760+00:00"
+      "collected_at": "2026-12-27T16:22:17.104700+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Eagle OC Ice SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070EAGLEOC ICE-12GD",
@@ -1891,7 +2248,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.209022+00:00"
+      "collected_at": "2026-12-27T16:23:07.529698+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Eagle OC SFF, 12GB, GDDR7, DLSS, Ray Tracing, GV-N5070EAGLE OC-12GD",
@@ -1912,7 +2269,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.188879+00:00"
+      "collected_at": "2026-12-27T16:23:07.513432+00:00"
     },
     {
       "title": "Smart TV LG QNED evo Mini LED AI 4K QNED85 100\" Polegadas 2026",
@@ -1933,7 +2290,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T08:58:55.810442+00:00"
+      "collected_at": "2026-12-27T16:20:20.268061+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Gaming OC V2, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060GAMING OCV2-8GD",
@@ -1954,7 +2311,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.682956+00:00"
+      "collected_at": "2026-12-27T16:23:06.873010+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Ti Eagle OC, 8GB, GDDR7, DLSS, Ray Tracing, GV-N506TEAGLE OC-8GD",
@@ -1976,28 +2333,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.719667+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5060 Eagle Max OC, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060EAGLEMAX OC-8GD",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 3999.99,
-      "original_price": 5476.13,
-      "reference_price": 5476.13,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.0,
-      "savings": 1476.14,
-      "url": "https://www.terabyteshop.com.br/produto/40817/placa-de-video-gigabyte-nvidia-geforce-rtx-5060-eagle-max-oc-8gb-gddr7-dlss-ray-tracing-gv-n5060eaglemax-oc-8gd",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 8GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.366267+00:00"
+      "collected_at": "2026-12-27T16:23:06.921224+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5060 ARI, 8GB, GDDR7, DLSS, Ray Tracing, GV-N5060AORUS ARI-8GD",
@@ -2018,7 +2354,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.080352+00:00"
+      "collected_at": "2026-12-27T16:23:07.415288+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Eagle OC SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TEAGLE OC-16GD",
@@ -2040,7 +2376,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.118018+00:00"
+      "collected_at": "2026-12-27T16:23:07.448835+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5070 Ti Infinity, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAORUS IF-16GD",
@@ -2062,7 +2398,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.381591+00:00"
+      "collected_at": "2026-12-27T16:23:06.391596+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti AERO OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAERO OC-16GD",
@@ -2084,28 +2420,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.700939+00:00"
-    },
-    {
-      "title": "Placa de Vídeo Asus ProArt NVIDIA GeForce RTX 5080 OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, 90YV0N30-M0NA00",
-      "source": "TerabyteShop",
-      "store_name": "TerabyteShop",
-      "price": 15999.99,
-      "original_price": 20810.17,
-      "reference_price": 20810.17,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.1,
-      "savings": 4810.18,
-      "url": "https://www.terabyteshop.com.br/produto/45239/placa-de-video-asus-proart-nvidia-geforce-rtx-5080-oc-edition-16gb-gddr7-dlss-ray-tracing-90yv0n30-m0na00",
-      "category": "Placas de vídeo",
-      "tracked": true,
-      "watch_terms": [
-        "GeForce RTX 5060 Ti 16GB"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.429024+00:00"
+      "collected_at": "2026-12-27T16:23:06.894531+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Smart Inverter Voice Frio S3NQ09JA31E.EB2GAM1 - 220V",
@@ -2127,7 +2442,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.012631+00:00"
+      "collected_at": "2026-12-27T16:22:35.227902+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Eagle OC Ice SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TEAGLEOC ICE-16GD",
@@ -2149,7 +2464,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.036762+00:00"
+      "collected_at": "2026-12-27T16:23:07.381384+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 9700X, 3.8GHz (5.5GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100001404WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1799.99,
+      "original_price": 2318.9,
+      "reference_price": 2318.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 22.4,
+      "savings": 518.91,
+      "url": "https://www.terabyteshop.com.br/produto/30039/processador-amd-ryzen-7-9700x-38ghz-55ghz-turbo-8-cores-16-threads-am5-sem-cooler-100-100001404wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 7 9700X"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.567383+00:00"
     },
     {
       "title": "Placa de Vídeo Spectrum NVIDIA GeForce RTX 3070 Ti Mantis, 8GB, GDDR6X, DLSS, Ray Tracing, ST-GC-MNNV3070T8GD6",
@@ -2170,7 +2506,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.524772+00:00"
+      "collected_at": "2026-12-27T16:23:06.625985+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Gaming OC, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TGAMING OC-16GD",
@@ -2192,7 +2528,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.365416+00:00"
+      "collected_at": "2026-12-27T16:23:06.336876+00:00"
     },
     {
       "title": "Placa de Vídeo Asus Prime NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, PRIME-RTX5070TI-O16G",
@@ -2214,7 +2550,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.736990+00:00"
+      "collected_at": "2026-12-27T16:23:06.941878+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31L.EB2GAM1 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2599.01,
+      "original_price": 3312.96,
+      "reference_price": 3312.96,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.6,
+      "savings": 713.95,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-12000-btus-lg-dual-inverter-voice-ia-frio-s3nq12ja31l-eb2gam1-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.193294+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus II Frio AS-09TW2RURCK00E - 220V",
@@ -2236,7 +2594,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.474664+00:00"
+      "collected_at": "2026-12-27T16:22:42.064995+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Windforce OC SFF, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TWF3OC-16GD",
@@ -2258,7 +2616,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.246752+00:00"
+      "collected_at": "2026-12-27T16:23:07.560934+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split 9000 BTUs LG Dual Inverter Compact + IA Frio S3NQ09AAQAC.EB2GAM1 - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2199.0,
+      "original_price": 2786.64,
+      "reference_price": 2786.64,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.1,
+      "savings": 587.64,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-9000-btus-lg-dual-inverter-compact-ia-frio-s3nq09aaqac-eb2gam1-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:42.143767+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Air Volution Lite Frio 42EBVCB09M5 - 220V",
@@ -2280,7 +2660,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:37.931688+00:00"
+      "collected_at": "2026-12-27T16:22:35.013123+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Eco Plus Frio AS-18TW2RGSCK00E - 220V",
@@ -2302,7 +2682,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.848002+00:00"
+      "collected_at": "2026-12-27T16:22:35.538046+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Asus Dual NVIDIA GeForce RTX 5060 Ti, 8GB, GDDR7 - DUAL-RTX5060TI-O8G",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4999.99,
+      "original_price": null,
+      "reference_price": 6299.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 63,
+      "difference_pct": 20.6,
+      "savings": 1300.0,
+      "url": "https://www.kabum.com.br/produto/1076355/placa-de-video-asus-dual-nvidia-geforce-rtx-5060-ti-8gb-gddr7-dual-rtx5060ti-o8g",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.027403+00:00"
     },
     {
       "title": "Ar Condicionado Split 9000 BTUs LG AI Dual Inverter Voice Frio S3-Q09AA31A - 220V",
@@ -2324,7 +2726,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.380007+00:00"
+      "collected_at": "2026-12-27T16:22:35.073674+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 22000 BTUs Hisense Eco Plus Frio AS-22TW2RXTCK00E - 220V",
@@ -2346,7 +2748,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:49.620511+00:00"
+      "collected_at": "2026-12-27T16:22:47.204942+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 18000 BTUs Hisense Hi-Efficiency Frio AS-18TW2RWPHB00E - 220V",
@@ -2368,7 +2770,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:37.954603+00:00"
+      "collected_at": "2026-12-27T16:22:35.052742+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Voice + IA Frio S3NQ12JA31J.EB2GAM1 - 220V",
@@ -2390,7 +2792,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.120627+00:00"
+      "collected_at": "2026-12-27T16:22:36.094585+00:00"
     },
     {
       "title": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio S3NQ12JAQAC.EB2GAM1 - 220V",
@@ -2412,7 +2814,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.160641+00:00"
+      "collected_at": "2026-12-27T16:22:36.120024+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agratto Zen Top Frio ZICST9F-02 - 220V",
@@ -2434,7 +2836,29 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.540959+00:00"
+      "collected_at": "2026-12-27T16:22:36.145791+00:00"
+    },
+    {
+      "title": "Ar Condicionado Split Inverter 18000 BTUs Agratto Liv Top Frio LCST18F-02I - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 3149.01,
+      "original_price": 3839.28,
+      "reference_price": 3839.28,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.0,
+      "savings": 690.27,
+      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-18000-btus-agratto-liv-top-frio-lcst18f-02i-220v.html",
+      "category": "Climatização",
+      "tracked": true,
+      "watch_terms": [
+        "Ar-condicionado Inverter 12000 BTU",
+        "Ar-condicionado Inverter 18000 BTU"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:42.186252+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea Ecomaster + IA Frio 42EZVCC09M5 - 220V",
@@ -2456,7 +2880,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.046735+00:00"
+      "collected_at": "2026-12-27T16:22:36.007311+00:00"
     },
     {
       "title": "Smart TV TCL 75 Polegadas SQD-Mini LED 4K Q7D Pro WiFi Bluetooth Google TV HDR10+ 144 Hz 75Q7DPRO",
@@ -2477,7 +2901,28 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.977863+00:00"
+      "collected_at": "2026-12-27T16:22:57.060735+00:00"
+    },
+    {
+      "title": "Processador Intel Core i3-14100, 3.5GHz (4.70 GHz Max Turbo), Cache 12MB, 4 Núcleos, 8 Threads, LGA 1700, Com Vídeo Integrado - BX8071514100",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1176.46,
+      "original_price": null,
+      "reference_price": 1411.75,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 16.7,
+      "savings": 235.29,
+      "url": "https://www.kabum.com.br/produto/904655/processador-intel-core-i3-14100-3-5ghz-4-70-ghz-max-turbo-cache-12mb-4-nucleos-8-threads-lga-1700-com-video-integrado-bx8071514100-",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.395138+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Agratto Zen Top Frio ZICST12F-02 - 220V",
@@ -2499,7 +2944,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.573869+00:00"
+      "collected_at": "2026-12-27T16:22:36.173330+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Midea AI Airvolution Frio 42EFVCB09M5 - 220V",
@@ -2521,7 +2966,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.870087+00:00"
+      "collected_at": "2026-12-27T16:22:42.120319+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Hi-Efficiency Frio AS-09TW2RLCHB00 - 220V",
@@ -2543,7 +2988,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:37.987507+00:00"
+      "collected_at": "2026-12-27T16:22:35.153489+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Hisense Eco Plus II Frio AS-12TW2RURCK00E - 220V",
@@ -2565,7 +3010,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.077333+00:00"
+      "collected_at": "2026-12-27T16:22:35.094550+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea AI Airvolution Frio 42EFVCB12M5 - 220V",
@@ -2587,7 +3032,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.034409+00:00"
+      "collected_at": "2026-12-27T16:22:35.174206+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs TCL BreezeIN AI Frio TAC-12CTG3-INV-I - 220V",
@@ -2609,7 +3054,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.105294+00:00"
+      "collected_at": "2026-12-27T16:22:35.189976+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio 42EBVCB12M5 - 220V",
@@ -2631,7 +3076,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.073964+00:00"
+      "collected_at": "2026-12-27T16:22:36.041577+00:00"
     },
     {
       "title": "Ar Condicionado Inverter 12000 BTUs Midea Ecomaster + IA Frio 42EZVCC12M5 - 220V",
@@ -2653,29 +3098,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.097128+00:00"
-    },
-    {
-      "title": "Ar Condicionado Split Inverter 9000 BTUs Hisense Eco Plus Frio AS-09TW2RLRCK00E - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1799.01,
-      "original_price": 2127.72,
-      "reference_price": 2127.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 15.4,
-      "savings": 328.71,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-hisense-eco-plus-frio-as-09tw2rlrck00e-220v.html",
-      "category": "Climatização",
-      "tracked": true,
-      "watch_terms": [
-        "Ar-condicionado Inverter 12000 BTU",
-        "Ar-condicionado Inverter 18000 BTU"
-      ],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.911559+00:00"
+      "collected_at": "2026-12-27T16:22:36.068745+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATBXB-D6DNA3B - 220V",
@@ -2697,7 +3120,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.971071+00:00"
+      "collected_at": "2026-12-27T16:22:35.928281+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Gree G-Side Auto Frio GWC09ATCXB-D6DNA3D - 220V",
@@ -2719,7 +3142,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.996101+00:00"
+      "collected_at": "2026-12-27T16:22:35.954227+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs Agrato Kyn Top Frio KNICST9F-02 - 220V",
@@ -2741,7 +3164,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.605498+00:00"
+      "collected_at": "2026-12-27T16:22:42.162072+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 30000 BTUs Hisense Hi-Efficiency Frio AS-30TW2RKZHB00E - 220V",
@@ -2763,7 +3186,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.790255+00:00"
+      "collected_at": "2026-12-27T16:22:35.404528+00:00"
     },
     {
       "title": "Placa de Vídeo Asus TUF Gaming NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, TUF-RTX5070TI-O16G-GAMING",
@@ -2785,7 +3208,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.100578+00:00"
+      "collected_at": "2026-12-27T16:23:07.430967+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Intel Core i5-13420H, NVIDIA GeForce RTX 4050 6GB, Memória 8GB, SSD 512GB NVMe, Tela Full HD IPS 165 Hz, Windows 11, ANV15-52-56PD",
@@ -2807,7 +3230,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:33.080560+00:00"
+      "collected_at": "2026-12-27T16:22:31.152726+00:00"
     },
     {
       "title": "Ar Condicionado Split Inverter 9000 BTUs TCL BreezeIN AI Frio TAC-09CTG3-INV-I - 220V",
@@ -2829,7 +3252,49 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.938942+00:00"
+      "collected_at": "2026-12-27T16:22:35.904676+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-14600K, 3.5GHz (5.3 GHz Max Turbo), Cache 24MB, 14 Núcleos, 20 Threads, LGA 1700, Com Vídeo Integrado - BX8071514600K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1823.52,
+      "original_price": null,
+      "reference_price": 1999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 43,
+      "difference_pct": 8.8,
+      "savings": 176.47,
+      "url": "https://www.kabum.com.br/produto/497578/processador-intel-core-i5-14600k-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-com-video-integrado-bx8071514600k",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.111306+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Gigabyte RTX 5070 EAGLE OC SFF 12G NVIDIA GeForce, 12GB GDDR7, 192bits, RGB, DLSS, Ray Tracing - GV-N5070EAGLE OC-12GD",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 7999.99,
+      "original_price": null,
+      "reference_price": 8638.4,
+      "reference_kind": "histórico observado",
+      "reference_samples": 8,
+      "difference_pct": 7.4,
+      "savings": 638.41,
+      "url": "https://www.kabum.com.br/produto/714573/placa-de-video-gigabyte-rtx-5070-eagle-oc-sff-12g-nvidia-geforce-12gb-gddr7-192bits-rgb-dlss-ray-tracing-9vn5070eo-00-g10",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5070 12GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.053071+00:00"
     },
     {
       "title": "Ar-Condicionado Split Hi-Wall Inverter 9.000 BTUs G-Side Gree Quente e Frio",
@@ -2851,7 +3316,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:01.257739+00:00"
+      "collected_at": "2026-12-27T16:22:05.564252+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5070 Ti Aorus Master, 16GB, GDDR7, DLSS, Ray Tracing, GV-N507TAORUS M-16GD",
@@ -2873,7 +3338,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.331761+00:00"
+      "collected_at": "2026-12-27T16:23:06.288902+00:00"
     },
     {
       "title": "Notebook 15\" Gamer Acer Nitro V15 Core i7-13620H, NVIDIA RTX 4060 8GB, Memória 16GB, SSD 512GB NVMe, Tela Full HD 165Hz, Linux, ANV15-52-790M",
@@ -2895,7 +3360,7 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.748574+00:00"
+      "collected_at": "2026-12-27T16:22:37.825206+00:00"
     },
     {
       "title": "Placa de Vídeo Asus ROG Strix NVIDIA GeForce RTX 5070 Ti OC Edition, 16GB, GDDR7, DLSS, Ray Tracing, ROG-STRIX-RTX5070TI-O16 GAMING",
@@ -2917,7 +3382,811 @@
       ],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:01.056211+00:00"
+      "collected_at": "2026-12-27T16:23:07.397434+00:00"
+    },
+    {
+      "title": "Placa de Vídeo RTX 5060 Ti EAGLEOC ICE 8G Gigabyte NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Ray Tracing - GV-N506TEAGLEOC ICE-8GD",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5411.75,
+      "original_price": null,
+      "reference_price": 5647.05,
+      "reference_kind": "histórico observado",
+      "reference_samples": 6,
+      "difference_pct": 4.2,
+      "savings": 235.3,
+      "url": "https://www.kabum.com.br/produto/802427/placa-de-video-rtx-5060-ti-eagleoc-ice-8g-gigabyte-nvidia-geforce-8gb-gddr7-128bits-dlss-ray-tracing-gv-n506teagleoc-ice-8gd",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.177239+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-14600KF, 3.5GHz (5.3 GHz Max Turbo), Cache 24MB, 14 Núcleos, 20 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514600KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1599.99,
+      "original_price": null,
+      "reference_price": 1649.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 32,
+      "difference_pct": 3.0,
+      "savings": 50.0,
+      "url": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.183449+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 5500, 3.6GHz (4.2GHz Max Turbo), Cache 19MB, 6 Núcleos, 12 Threads, AM4, Sem Vídeo Integrado - 100-100000457BOX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1119.18,
+      "original_price": null,
+      "reference_price": 1119.18,
+      "reference_kind": "histórico observado",
+      "reference_samples": 6,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/320799/processador-amd-ryzen-5-5500-3-6ghz-4-2ghz-max-turbo-cache-19mb-6-nucleos-12-threads-am4-sem-video-integrado-100-100000457box",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 5 5500"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.233528+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-12400F, 2.5GHz (4.4GHz Max Turbo), Cache 18MB, 6 Núcleos, 12 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512400F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1294.11,
+      "original_price": null,
+      "reference_price": 999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 35,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/283718/processador-intel-core-i5-12400f-2-5ghz-4-4ghz-max-turbo-cache-18mb-6-nucleos-12-threads-lga-1700-sem-video-integrado-bx8071512400f",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.374939+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-12600KF, 3.7GHz (4.9Ghz Max Turbo), Cache 20MB, 10 Núcleos, 16 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512600KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1294.11,
+      "original_price": null,
+      "reference_price": 1259.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 55,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241047/processador-intel-core-i5-12600kf-3-7ghz-4-9ghz-max-turbo-cache-20mb-10-nucleos-16-threads-lga-1700-sem-video-integrado-bx8071512600kf",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.731396+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-12400, 2.5GHz (4.4GHz Max Turbo), Cache 18MB, 6 Núcleos, 12 Threads, LGA 1700, Com Vídeo Integrado - BX8071512400",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1529.4,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/283713/processador-intel-core-i5-12400-2-5ghz-4-4ghz-max-turbo-cache-18mb-6-nucleos-12-threads-lga-1700-com-video-integrado-bx8071512400",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.303624+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-12600K, 3.7GHz (4.9GHz Max Turbo), Cache 20MB, 10 Núcleos, 16 Threads, LGA 1700, Com Vídeo Integrado - BX8071512600K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1764.69,
+      "original_price": null,
+      "reference_price": 1499.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 50,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241046/processador-intel-core-i5-12600k-3-7ghz-4-9ghz-max-turbo-cache-20mb-10-nucleos-16-threads-lga-1700-com-video-integrado-bx8071512600k",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.784257+00:00"
+    },
+    {
+      "title": "Processador Intel Core i5-14400F, 2.5GHz (4.70 GHz Max Turbo), Cache 20MB, 10 Núcleos, 16 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514400F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2544.32,
+      "original_price": null,
+      "reference_price": 1099.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 36,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/904658/processador-intel-core-i5-14400f-2-5ghz-4-70-ghz-max-turbo-cache-20mb-10-nucleos-16-threads-lga-1700-sem-video-integrado-bx8071514400f",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.767722+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-12700KF, 3.6GHz (5.0GHz Max Turbo), Cache 25MB, 12 Núcleos, 20 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512700KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2588.22,
+      "original_price": null,
+      "reference_price": 1999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 54,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241049/processador-intel-core-i7-12700kf-3-6ghz-5-0ghz-max-turbo-cache-25mb-12-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071512700kf",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.592683+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-12700F, 2.1GHz (4.9GHz Max Turbo), Cache 25MB, 12 Núcleos, 20 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512700F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2588.22,
+      "original_price": null,
+      "reference_price": 1789.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 56,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/283717/processador-intel-core-i7-12700f-2-1ghz-4-9ghz-max-turbo-cache-25mb-12-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071512700f",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.978659+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-14700, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Com Vídeo Integrado - BX8071514700",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2599.99,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/904659/processador-intel-core-i7-14700-2-1ghz-5-40-ghz-max-turbo-cache-33mb-20-nucleos-28-threads-lga-1700-com-video-integrado-bx8071514700",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.561337+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 9700X, 3.8 GHz (5.5 GHz Max Turbo), Cache 40MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100001404WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2705.87,
+      "original_price": null,
+      "reference_price": 1899.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 60,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/609954/processador-amd-ryzen-7-9700x-3-8-ghz-5-5-ghz-max-turbo-cache-40mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001404wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 7 9700X"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.867625+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-12700K, 3.6GHz (5.0GHz Max Turbo), Cache 25MB, 12 Núcleos, 20 Threads, LGA 1700, Com Vídeo Integrado - BX8071512700K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2823.52,
+      "original_price": null,
+      "reference_price": 1799.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 57,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241048/processador-intel-core-i7-12700k-3-6ghz-5-0ghz-max-turbo-cache-25mb-12-nucleos-20-threads-lga-1700-com-video-integrado-bx8071512700k",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.611056+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600X3D, 4.1GHz (4.7GHz Max Turbo), Cache 96MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100001721WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2888.88,
+      "original_price": null,
+      "reference_price": 2888.88,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1048336/processador-amd-ryzen-5-7600x3d-4-1ghz-4-7ghz-max-turbo-cache-96mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001721wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.520620+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-14700KF, 3.4GHz (5.6 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514700KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3099.98,
+      "original_price": null,
+      "reference_price": 2569.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 51,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/497577/processador-intel-core-i7-14700kf-3-4ghz-5-6-ghz-max-turbo-cache-33mb-20-nucleos-28-threads-lga-1700-sem-video-integrado-bx8071514700kf",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.168791+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9-12900KF, 3.2GHz (5.2GHz Max Turbo), Cache 30MB, 16 Núcleos, 24 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512900KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3474.89,
+      "original_price": null,
+      "reference_price": 1999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 57,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241051/processador-intel-core-i9-12900kf-3-2ghz-5-2ghz-max-turbo-cache-30mb-16-nucleos-24-threads-lga-1700-sem-video-integrado-bx8071512900kf",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.037066+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-14700F, 2.1GHz (5.40 GHz Max Turbo), Cache 33MB, 20 Núcleos, 28 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514700F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3529.4,
+      "original_price": null,
+      "reference_price": 1979.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 35,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/904660/processador-intel-core-i7-14700f-2-1ghz-5-40-ghz-max-turbo-cache-33mb-20-nucleos-28-threads-lga-1700-sem-video-integrado-bx8071514700f",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.059603+00:00"
+    },
+    {
+      "title": "Processador Intel Core i7-12700, 2.1GHz (4.9GHz Max Turbo), Cache 25MB, 12 Núcleos, 20 Threads, LGA 1700, Com Vídeo Integrado - BX8071512700",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3529.4,
+      "original_price": null,
+      "reference_price": 2699.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 52,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/283710/processador-intel-core-i7-12700-2-1ghz-4-9ghz-max-turbo-cache-25mb-12-nucleos-20-threads-lga-1700-com-video-integrado-bx8071512700",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.995824+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9-12900F, 2.4GHz (5.1GHz Max Turbo), Cache 30MB, 16 Núcleos, 24 Threads, LGA 1700, Sem Vídeo Integrado - BX8071512900F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3529.4,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/283716/processador-intel-core-i9-12900f-2-4ghz-5-1ghz-max-turbo-cache-30mb-16-nucleos-24-threads-lga-1700-sem-video-integrado-bx8071512900f",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.132047+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9-14900K, 3.2GHz (6GHz Max Turbo), Cache 36MB, 24 Núcleos, 32 Threads, LGA 1700, Com Vídeo Integrado - BX8071514900K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3699.99,
+      "original_price": null,
+      "reference_price": 2699.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 41,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/497573/processador-intel-core-i9-14900k-3-2ghz-6ghz-max-turbo-cache-36mb-24-nucleos-32-threads-lga-1700-com-video-integrado-bx8071514900k",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.492987+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100001084WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3864.22,
+      "original_price": null,
+      "reference_price": 2999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 60,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/662405/processador-amd-ryzen-7-9800x3d-4-7ghz-5-2ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001084wof",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 7 9800X3D"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.270353+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9-12900K, 3.2GHz (5.2GHz Max Turbo), Cache 30MB, 16 Núcleos, 24 Threads, LGA 1700, Com Vídeo Integrado - BX8071512900K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3882.35,
+      "original_price": null,
+      "reference_price": 2189.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 44,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/241050/processador-intel-core-i9-12900k-3-2ghz-5-2ghz-max-turbo-cache-30mb-16-nucleos-24-threads-lga-1700-com-video-integrado-bx8071512900k",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.050379+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 7900X, 4.7GHz (5.6GHz Max Turbo), Cache 76MB, 12 Núcleos, 24 Threads, AM5, Com Vídeo Integrado - 100-100000589WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4141.95,
+      "original_price": null,
+      "reference_price": 2159.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 48,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/378412/processador-amd-ryzen-9-7900x-4-7ghz-5-6ghz-max-turbo-cache-76mb-12-nucleos-24-threads-am5-com-video-integrado-100-100000589wof-",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "Ryzen 9 7900X"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.090543+00:00"
+    },
+    {
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4599.99,
+      "original_price": null,
+      "reference_price": 3749.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 82,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1000741/placa-de-video-msi-rtx-5060-shadow-2x-oc-nvidia-geforce-8gb-gddr7-128-bit-912-v537-038",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.919886+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4728.81,
+      "original_price": null,
+      "reference_price": 3999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 28,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1078272/placa-de-video-nvidia-zotac-rtx-5060-8gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50600h-10a",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.877675+00:00"
+    },
+    {
+      "title": "Placa De Vídeo MSI Geforce Rtx5060 8gb Gdrr7 Ventus Oc Edition 2x 128 Bits - 912-V537-054",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4842.09,
+      "original_price": null,
+      "reference_price": 4842.09,
+      "reference_kind": "histórico observado",
+      "reference_samples": 5,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/997884/placa-de-video-msi-geforce-rtx5060-8gb-gdrr7-ventus-oc-edition-2x-128-bits-912-v537-054",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.932915+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9-14900, 2.0GHz (5.80 GHz Max Turbo), Cache 36MB, 24 Núcleos, 32 Threads, LGA 1700, Com Vídeo Integrado - BX8071514900",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4882.34,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/904661/processador-intel-core-i9-14900-2-0ghz-5-80-ghz-max-turbo-cache-36mb-24-nucleos-32-threads-lga-1700-com-video-integrado-bx8071514900",
+      "category": "Processadores",
+      "tracked": true,
+      "watch_terms": [
+        "iPhone 17 Pro Max"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.153010+00:00"
+    },
+    {
+      "title": "Placa de Vídeo MSI RTX 5060 Ti 8G GAMING TRIO OC NVIDIA GeForce, 8GB, GDDR7, 128-bits, Triple Fan, PCIe 5.0 - GEFORCERTX5060TI8",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5018.11,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1088880/placa-de-video-msi-geforce-rtx-5060-ti-gaming-trio-oc-nvidia-geforce-8gb-gddr7-128-bits-geforcertx5060ti8",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.998876+00:00"
+    },
+    {
+      "title": "Placa de Vídeo ASUS RTX 5060 Dual OC NVIDIA GeForce, 8GB GDDR7 - 90YV0PS0-M0NA00",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5411.75,
+      "original_price": null,
+      "reference_price": 3999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 31,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1052410/placa-de-video-rtx-5060-dual-oc-asus-8gb-gddr7-90yv0ps0-m0na00",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.958212+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Gigabyte RTX 5060 WINDFORCE MAX OC V2 8GB NVIDIA GeForce, 8GB GDDR7, 128bit, DLSS, Ray Tracing - GV-N5060WF2MAX OCV2-8GD",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5411.75,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1053808/placa-de-video-gigabyte-rtx-5060-windforce-max-oc-v2-8gb-nvidia-geforce-8gb-gddr7-128bit-dlss-ray-tracing-gv-n5060wf2max-ocv2-8gd",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.076973+00:00"
+    },
+    {
+      "title": "Placa de Vídeo MSI RTX 5060 Ti 8G GAMING OC NVIDIA GeForce, 8GB GDDR7, 128-bit, 2662 MHz, FP4 e DLSS 4, Ray Tracing - G506T-8GC",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5882.34,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/751905/placa-de-video-msi-rtx-5060-ti-8g-gaming-oc-nvidia-geforce-8gb-gddr7-128-bit-2662-mhz-fp4-e-dlss-4-ray-tracing-g506t-8gc",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.907347+00:00"
+    },
+    {
+      "title": "Placa de Vídeo RTX 5060 Ti WINDFORCE OC 8G Gigabyte NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Ray Tracing - GV-N506TWF2OC-8GD",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5882.34,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/802429/placa-de-video-rtx-5060-ti-windforce-oc-8g-gigabyte-nvidia-geforce-8gb-gddr7-128bits-dlss-ray-tracing-gv-n506twf2oc-8gd",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.015085+00:00"
+    },
+    {
+      "title": "Placa de Vídeo ASUS PRIME RTX 5070 O12G NVIDIA Geforce, 12GB, GDDR7, Blackwell e DLSS4, Ray Tracing, Edição OC - 90YV0M10-M0NA00",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 7999.99,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/706476/placa-de-video-asus-prime-rtx-5070-o12g-nvidia-geforce-12gb-gddr7-blackwell-e-dlss4-ray-tracing-edicao-oc-90yv0m10-m0na00",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5070 12GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.041042+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Asus Dual RTX 5070 NVIDIA GeForce, 12GB, GDDR7 - DUAL-RTX5070-O12G",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 7999.99,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1076357/placa-de-video-asus-dual-nvidia-geforce-rtx-5070-12gb-gddr7-dual-rtx5070-o12g",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5070 12GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.064967+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Zotac RTX 5060TI 16GB TWIN EDGE OC NVIDIA GeforceGDDR7 128BITS ZOTAC ZT-B50620H-10M",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 8941.16,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1078274/placa-de-video-nvidia-zotac-rtx-5060ti-16gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50620h-10m",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5060 Ti 8GB",
+        "GeForce RTX 5060 Ti 16GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.946631+00:00"
+    },
+    {
+      "title": "Placa de Vídeo ASUS PRIME RX 9070 XT O16G AMD Radeon, 16GB, GDDR6, Axial-tech, OpenGL 4.6 - 90YV0L71-M0NA00",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 8999.99,
+      "original_price": null,
+      "reference_price": 7999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 11,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/690385/placa-de-video-asus-prime-rx-9070-xt-o16g-amd-radeon-16gb-gddr6-axial-tech-opengl-4-6-90yv0l71-m0na00",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "Radeon RX 9070 XT"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.985679+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Gigabyte RTX 5070 GAMING OC 12G NVIDIA GeForce, 12GB GDDR7, 192bits, RGB, DLSS, Ray Tracing - 9VN5070GO-00-G10",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 8999.99,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/714571/placa-de-video-gigabyte-rtx-5070-gaming-oc-12g-nvidia-geforce-12gb-gddr7-192bits-rgb-dlss-ray-tracing-9vn5070go-00-g10",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5070 12GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.089154+00:00"
+    },
+    {
+      "title": "Placa de Vídeo ASUS RTX 5070 ATS OC V2 NVIDIA, Sem RGB, 12GB GDDR7 - 90YV0M1E-M0NA00",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 8999.99,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1052412/placa-de-video-asus-rtx-5070-ats-oc-v2-nvidia-sem-rgb-12gb-gddr7-90yv0m1e-m0na00",
+      "category": "Placas de vídeo",
+      "tracked": true,
+      "watch_terms": [
+        "GeForce RTX 5070 12GB"
+      ],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.118458+00:00"
     },
     {
       "title": "Máquina de Lavar Brastemp 16kg Automática Ciclo Tira Manchas BWF16AB",
@@ -2936,7 +4205,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.532552+00:00"
+      "collected_at": "2026-12-27T16:22:17.268913+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Branco - 220V",
@@ -2955,7 +4224,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.371908+00:00"
+      "collected_at": "2026-12-27T16:22:36.650216+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Infinity, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUS IF16GD",
@@ -2974,7 +4243,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.610906+00:00"
+      "collected_at": "2026-12-27T16:23:06.760773+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -2993,26 +4262,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.307923+00:00"
-    },
-    {
-      "title": "Freezer Vertical Multitemperatura Metalfrio 557 Litros VM50AH All Black 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 6729.01,
-      "original_price": 9300.36,
-      "reference_price": 9300.36,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 27.6,
-      "savings": 2571.35,
-      "url": "https://www.dufrio.com.br/freezer-vertical-multitemperatura-metalfrio-557-litros-vm50ah-all-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.817881+00:00"
+      "collected_at": "2026-12-27T16:22:57.456770+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3031,7 +4281,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.148069+00:00"
+      "collected_at": "2026-12-27T16:22:35.117921+00:00"
+    },
+    {
+      "title": "Refrigerador RS60 Samsung Side by Side Inverter 628L com All Around Cooling™ e SpaceMax™ Inox Look - RS60T5200S9",
+      "source": "Fast Shop",
+      "store_name": "Fast Shop",
+      "price": 8799.0,
+      "original_price": 12094.95,
+      "reference_price": 12094.95,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 27.3,
+      "savings": 3295.95,
+      "url": "https://site.fastshop.com.br/refrigerador-rs60-samsung-side-by-side-inverter-628l-com-all-around-cooling%E2%84%A2-e-spacemax%E2%84%A2-inox-look---rs60t5200s9-sgrs60t5200s9_prd-2560/p",
+      "category": "Eletrodomésticos",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:20:30.570731+00:00"
+    },
+    {
+      "title": "Freezer Horizontal 1 Porta Consul 309 Litros CHA31FB Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 2399.01,
+      "original_price": 3295.62,
+      "reference_price": 3295.62,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 27.2,
+      "savings": 896.61,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-1-porta-consul-309-litros-cha31fb-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.449771+00:00"
     },
     {
       "title": "Máquina de Lavar Consul 13kg Automática CWH13AB",
@@ -3050,7 +4338,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.481359+00:00"
+      "collected_at": "2026-12-27T16:22:17.220087+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3069,7 +4357,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.222935+00:00"
+      "collected_at": "2026-12-27T16:22:57.356982+00:00"
     },
     {
       "title": "Freezer Horizontal Fricon 142 Litros HCEB142 Branco - 110V",
@@ -3088,7 +4376,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.465529+00:00"
+      "collected_at": "2026-12-27T16:22:36.471968+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3107,7 +4395,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.887446+00:00"
+      "collected_at": "2026-12-27T16:22:56.919059+00:00"
     },
     {
       "title": "Freezer Electrolux 143L 1 Porta Horizontal Cycle Defrost HE150",
@@ -3126,7 +4414,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.901492+00:00"
+      "collected_at": "2026-12-27T16:22:17.739739+00:00"
     },
     {
       "title": "Samsung Vision AI TV 65\" OLED 4K S85H 2027",
@@ -3145,7 +4433,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T08:58:55.913861+00:00"
+      "collected_at": "2026-12-27T16:20:20.324092+00:00"
     },
     {
       "title": "62360-353906",
@@ -3164,7 +4452,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.753385+00:00"
+      "collected_at": "2026-12-27T16:22:24.001437+00:00"
     },
     {
       "title": "EXCLUSIVO SITE",
@@ -3183,7 +4471,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.617793+00:00"
+      "collected_at": "2026-12-27T16:22:23.961382+00:00"
     },
     {
       "title": "62019-177001",
@@ -3202,7 +4490,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.501613+00:00"
+      "collected_at": "2026-12-27T16:22:23.942589+00:00"
     },
     {
       "title": "Placa de Vídeo Asus TUF Gaming NVIDIA GeForce RTX 5080 OC, 16GB, GDDR7, DLSS, Ray Tracing, TUF-RTX5080-O16G-GAMING",
@@ -3221,7 +4509,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.426366+00:00"
+      "collected_at": "2026-12-27T16:23:06.469061+00:00"
     },
     {
       "title": "62018-177000",
@@ -3240,7 +4528,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.380928+00:00"
+      "collected_at": "2026-12-27T16:22:23.904757+00:00"
     },
     {
       "title": "Máquina de Lavar Electrolux Essential Care 17kg Jet&Clean Cesto Inox LED17",
@@ -3259,7 +4547,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.705910+00:00"
+      "collected_at": "2026-12-27T16:22:17.458075+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3278,7 +4566,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.947603+00:00"
+      "collected_at": "2026-12-27T16:22:57.016442+00:00"
     },
     {
       "title": "Fogão Mueller MFI4BA Acendimento Manual 4 Bocas Mesa Inox Forno 48,1L",
@@ -3297,7 +4585,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:17.158814+00:00"
+      "collected_at": "2026-12-27T16:22:18.189424+00:00"
     },
     {
       "title": "62025-177003",
@@ -3316,7 +4604,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.436061+00:00"
+      "collected_at": "2026-12-27T16:22:23.923716+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB365 Intel Pentium Gold 6500Y, Memória 4GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3335,26 +4623,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.731691+00:00"
-    },
-    {
-      "title": "Cervejeira Fricon Frost Free 569 Litros VCFC569V Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5899.0,
-      "original_price": 7686.72,
-      "reference_price": 7686.72,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 23.3,
-      "savings": 1787.72,
-      "url": "https://www.dufrio.com.br/cervejeira-fricon-frost-free-569-litros-vcfc569v-preto-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.753487+00:00"
+      "collected_at": "2026-12-27T16:22:37.808000+00:00"
     },
     {
       "title": "62341-353892",
@@ -3373,26 +4642,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:19.833861+00:00"
-    },
-    {
-      "title": "Ilha para Congelados Fricon 3,03 Metros Dupla Ação 1163 Litros ICED1163 Preto - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 10799.01,
-      "original_price": 14008.68,
-      "reference_price": 14008.68,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 22.9,
-      "savings": 3209.67,
-      "url": "https://www.dufrio.com.br/ilha-para-congelados-fricon-303-metros-dupla-acao-1163-litros-iced1163-preto-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.642547+00:00"
+      "collected_at": "2026-12-27T16:22:16.910045+00:00"
     },
     {
       "title": "Expositor Refrigerado de Bebidas Gelopar 410 Litros GPTU-40 Preto - 220V",
@@ -3411,26 +4661,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.407422+00:00"
+      "collected_at": "2026-12-27T16:22:36.681058+00:00"
     },
     {
-      "title": "Refrigerador Side By Side LG de 03 Portas Frost Free com 628 Litros InstaView Inox Look - GC-X267GL5",
-      "source": "Fast Shop",
-      "store_name": "Fast Shop",
-      "price": 17299.0,
-      "original_price": 22339.0,
-      "reference_price": 22339.0,
+      "title": "Processador Intel Core Ultra 5 245K, Otimizado para IA, 3.6 Ghz (5.2Ghz Turbo), Série 2, 14-Cores 14-Threads, LGA 1851, BX80768245K",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1499.99,
+      "original_price": 1933.9,
+      "reference_price": 1933.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 22.6,
-      "savings": 5040.0,
-      "url": "https://site.fastshop.com.br/refrigerador-side-by-side-lg-de-03-portas-frost-free-com-628-litros-instaview-inox-look---gc-x267gl5-lggcx267gl5pa_prd-170092/p",
-      "category": "Eletrodomésticos",
+      "difference_pct": 22.4,
+      "savings": 433.91,
+      "url": "https://www.terabyteshop.com.br/produto/32051/processador-intel-core-ultra-5-245k-36-ghz-52ghz-turbo-serie-2-14-cores-14-threads-lga-1851-bx80768245k",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T08:59:08.211901+00:00"
+      "collected_at": "2026-12-27T16:22:54.538325+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte AORUS NVIDIA GeForce RTX 5080 Master ICE, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUSM ICE-16GD",
@@ -3449,7 +4699,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.830548+00:00"
+      "collected_at": "2026-12-27T16:23:07.096847+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7700 3.8GHz (5.3GHz Turbo), 8-Cores 16-Threads, AM5, Com Cooler AMD Wraith Stealth, 100-100000592SBX",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1899.99,
+      "original_price": 2434.9,
+      "reference_price": 2434.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 22.0,
+      "savings": 534.91,
+      "url": "https://www.terabyteshop.com.br/produto/40585/processador-amd-ryzen-7-7700-38ghz-53ghz-turbo-8-cores-16-threads-am5-com-cooler-amd-wraith-stealth-100-100000592sbx",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.417434+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3468,7 +4737,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.872525+00:00"
+      "collected_at": "2026-12-27T16:22:56.901666+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3487,7 +4756,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.187221+00:00"
+      "collected_at": "2026-12-27T16:22:57.314584+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 9 285, Otimizado para IA, 2.5GHz (5.6GHz Turbo), Série 2, 24-Cores 24-Threads, LGA 1851, BX80768285",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3499.99,
+      "original_price": 4457.9,
+      "reference_price": 4457.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 21.5,
+      "savings": 957.91,
+      "url": "https://www.terabyteshop.com.br/produto/34720/processador-intel-core-ultra-9-285-25ghz-56ghz-turbo-serie-2-24-cores-24-threads-lga-1851-bx80768285",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.462042+00:00"
     },
     {
       "title": "Notebook 15\" Multi Ultra UB366 Intel Pentium Gold 6500Y, Memória 8GB, Armazenamento 128 GB Flash (eMMC), Tela Full HD, Windows 11",
@@ -3506,7 +4794,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:33.039052+00:00"
+      "collected_at": "2026-12-27T16:22:31.122407+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -3525,7 +4813,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.822988+00:00"
+      "collected_at": "2026-12-27T16:22:35.509375+00:00"
     },
     {
       "title": "62343-353899",
@@ -3544,7 +4832,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.824633+00:00"
+      "collected_at": "2026-12-27T16:22:24.020524+00:00"
     },
     {
       "title": "Expositor de Bebidas Venax 300 Litros Branco VV300 - 220V",
@@ -3563,7 +4851,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:40.303553+00:00"
+      "collected_at": "2026-12-27T16:22:36.591777+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3i Intel Core 3 100U, Memória 8GB, 256GB SSD, Tela 15.3\" (1920x1200), Windows 11, 83NU0000BR, LENOVO",
@@ -3582,7 +4870,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.693426+00:00"
+      "collected_at": "2026-12-27T16:22:37.762191+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3601,26 +4889,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.292801+00:00"
+      "collected_at": "2026-12-27T16:22:57.439406+00:00"
     },
     {
-      "title": "Vitrine Neutra Gelopar Aurora Preta GRNA-140R - 220V",
+      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 220V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 5699.0,
-      "original_price": 7187.94,
-      "reference_price": 7187.94,
+      "price": 1599.01,
+      "original_price": 2014.5,
+      "reference_price": 2014.5,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 20.7,
-      "savings": 1488.94,
-      "url": "https://www.dufrio.com.br/vitrine-neutra-gelopar-aurora-preta-grna-140r-220v.html",
+      "difference_pct": 20.6,
+      "savings": 415.49,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-220v-220v.html",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.556951+00:00"
+      "collected_at": "2026-12-27T16:22:36.268686+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 3 Gavetas Ilhéus Panan Roupeiro",
@@ -3639,7 +4927,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.377556+00:00"
+      "collected_at": "2026-12-27T16:22:04.584014+00:00"
     },
     {
       "title": "62359-353903",
@@ -3658,7 +4946,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:28.689081+00:00"
+      "collected_at": "2026-12-27T16:22:23.980033+00:00"
     },
     {
       "title": "Fogão Braslar New Sirius 4 Bocas Manual Mesa em Inox Forno Easy Clean",
@@ -3677,7 +4965,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.016707+00:00"
+      "collected_at": "2026-12-27T16:22:04.267282+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -3696,7 +4984,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.962996+00:00"
+      "collected_at": "2026-12-27T16:22:57.039049+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3715,7 +5003,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.099165+00:00"
+      "collected_at": "2026-12-27T16:22:57.203839+00:00"
     },
     {
       "title": "Geladeira TCL 600 Litros Inox Twin Eco Inverter Frost Free Multidoor Espaço Flex 110V C589CDN1",
@@ -3734,45 +5022,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.113032+00:00"
+      "collected_at": "2026-12-27T16:22:57.219265+00:00"
     },
     {
-      "title": "Expositora Refrigerada Imbera 485 Litros VRS16S Branca - Inverter Bivolt",
+      "title": "Freezer Horizontal Philco 140 Litros 2 em 1 PFH160B Branco - 110V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 4699.0,
-      "original_price": 5858.88,
-      "reference_price": 5858.88,
+      "price": 1399.0,
+      "original_price": 1741.14,
+      "reference_price": 1741.14,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1159.88,
-      "url": "https://www.dufrio.com.br/expositora-refrigerada-imbera-485-litros-vrs16s-branca-inverter-bivolt.html",
+      "difference_pct": 19.7,
+      "savings": 342.14,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-140-litros-2-em-1-pfh160b-branco-110v-110v.html",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.684930+00:00"
+      "collected_at": "2026-12-27T16:22:36.221894+00:00"
     },
     {
-      "title": "Geladeira Comercial 4 Portas Gelopar GREP-4P 1044 Litros Aço Inox - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 7699.0,
-      "original_price": 9603.3,
-      "reference_price": 9603.3,
+      "title": "Processador AMD Ryzen 7 7700X 4.5GHz (5.4GHz Turbo), 8-Cores 16-Threads, AM5, Sem Cooler, 100-100000591WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1999.99,
+      "original_price": 2491.9,
+      "reference_price": 2491.9,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
-      "difference_pct": 19.8,
-      "savings": 1904.3,
-      "url": "https://www.dufrio.com.br/geladeira-comercial-4-portas-gelopar-grep-4p-1044-litros-aco-inox-220v.html",
-      "category": "Eletrodomésticos",
+      "difference_pct": 19.7,
+      "savings": 491.91,
+      "url": "https://www.terabyteshop.com.br/produto/22264/processador-amd-ryzen-7-7700x-45ghz-54ghz-turbo-8-cores-16-threads-am5-100-100000591wof",
+      "category": "Processadores",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.721639+00:00"
+      "collected_at": "2026-12-27T16:22:54.710292+00:00"
     },
     {
       "title": "Placa de Vídeo Gigabyte NVIDIA GeForce RTX 5080 AORUS Master, 16GB, GDDR7, DLSS, Ray Tracing, GV-N5080AORUS M-16GD 1.0",
@@ -3791,26 +5079,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:02:00.492116+00:00"
+      "collected_at": "2026-12-27T16:23:06.575718+00:00"
     },
     {
-      "title": "Cervejeira Imbera 810 Litros 2 Portas CCV480S Full Black - 220V",
+      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 220V",
       "source": "Dufrio",
       "store_name": "Dufrio",
-      "price": 9989.01,
-      "original_price": 12363.42,
-      "reference_price": 12363.42,
+      "price": 1799.01,
+      "original_price": 2227.68,
+      "reference_price": 2227.68,
       "reference_kind": "preço anterior anunciado",
       "reference_samples": 1,
       "difference_pct": 19.2,
-      "savings": 2374.41,
-      "url": "https://www.dufrio.com.br/cervejeira-imbera-810-litros-2-portas-ccv480s-full-black-220v.html",
+      "savings": 428.67,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-220v-220v.html",
       "category": "Outros",
       "tracked": false,
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.533965+00:00"
+      "collected_at": "2026-12-27T16:22:36.310664+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 253 Litros 2 em 1 PFH260B Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2338.86,
+      "reference_price": 2338.86,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 18.8,
+      "savings": 439.86,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-253-litros-2-em-1-pfh260b-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.353728+00:00"
     },
     {
       "title": "Freezer Vertical Imbera 594 Litros Tripla Ação EVZ21 MAX Branco - 220V",
@@ -3829,7 +5136,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.598859+00:00"
+      "collected_at": "2026-12-27T16:22:35.459146+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 AMD Ryzen 7 8840HS, Memória 16GB, 512GB SSD, AMD Radeon 780M Graphics, 15.3\" (1920x1200), Windows 11, 83TY000JBO, LENOVO",
@@ -3848,7 +5155,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:33.129577+00:00"
+      "collected_at": "2026-12-27T16:22:31.185032+00:00"
     },
     {
       "title": "Forno Elétrico de Embutir 80L Electrolux Efficient com PerfectCook 360 OE8EH",
@@ -3867,7 +5174,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.973484+00:00"
+      "collected_at": "2026-12-27T16:22:17.826443+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -3886,7 +5193,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.933040+00:00"
+      "collected_at": "2026-12-27T16:22:56.987059+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 110V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2307.24,
+      "reference_price": 2307.24,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.7,
+      "savings": 408.24,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-110v-110v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.373673+00:00"
+    },
+    {
+      "title": "Freezer Horizontal Philco 199 Litros 2 em 1 PFH205B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1899.0,
+      "original_price": 2307.24,
+      "reference_price": 2307.24,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 17.7,
+      "savings": 408.24,
+      "url": "https://www.dufrio.com.br/freezer-horizontal-philco-199-litros-2-em-1-pfh205b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.392593+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Go 15 AMD Ryzen 5 7520U, Memória 8GB, 256 GB SSD NVMe, Windows 11, E1504FA-NJ825W",
@@ -3905,7 +5250,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.649463+00:00"
+      "collected_at": "2026-12-27T16:22:37.708642+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Intel Core i3-N305, Memória 8GB, 512 GB SSD NVMe, Linux KeepOS, E1504GA-NJ438",
@@ -3924,26 +5269,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.818622+00:00"
-    },
-    {
-      "title": "Quente e Frio",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 1949.01,
-      "original_price": 2307.24,
-      "reference_price": 2324.01,
-      "reference_kind": "referência atual",
-      "reference_samples": 6,
-      "difference_pct": 16.1,
-      "savings": 375.0,
-      "url": "https://www.dufrio.com.br/ar-condicionado-split-inverter-9000-btus-agratto-zen-top-quentefrio-zicst9qf-02-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.355449+00:00"
+      "collected_at": "2026-12-27T16:22:37.897193+00:00"
     },
     {
       "title": "Notebook Lenovo Ultrafino IdeaPad 1 AMD Ryzen R5-7520U, Mémoria 8GB, 512GB SSD, Windows 11, Tela HD 15.6\", Cloud Grey, 82X5000NBR",
@@ -3962,7 +5288,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:32.984798+00:00"
+      "collected_at": "2026-12-27T16:22:31.088230+00:00"
     },
     {
       "title": "Notebook 15.6\" Gamer Lenovo LOQ Intel Core i5-13450HX, NVIDIA GeForce RTX 3050 6GB GDDR6, Memória 16GB, SSD 512GB NVMe, Tela Full HD IPS 144Hz, Windows 11, 83KH0006BR",
@@ -3981,7 +5307,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.713824+00:00"
+      "collected_at": "2026-12-27T16:22:37.788585+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4000,7 +5326,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.882311+00:00"
+      "collected_at": "2026-12-27T16:22:35.601718+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4019,7 +5345,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.909034+00:00"
+      "collected_at": "2026-12-27T16:22:35.857610+00:00"
     },
     {
       "title": "62064-Branco",
@@ -4038,7 +5364,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:19.771281+00:00"
+      "collected_at": "2026-12-27T16:22:16.880036+00:00"
     },
     {
       "title": "Quente e Frio",
@@ -4057,7 +5383,64 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.055410+00:00"
+      "collected_at": "2026-12-27T16:22:35.208970+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 8500G, 3.5 GHz (5.0GHz Max Turbo), Cache 22MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100000931BOX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1411.53,
+      "original_price": null,
+      "reference_price": 1660.62,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 15.0,
+      "savings": 249.09,
+      "url": "https://www.kabum.com.br/produto/520366/processador-amd-ryzen-5-8500g-3-5-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100000931box",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.334076+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600, 3.8GHz (5.1GHz Max Turbo), Cache 38MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100001015BOX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1657.95,
+      "original_price": null,
+      "reference_price": 1950.53,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 15.0,
+      "savings": 292.58,
+      "url": "https://www.kabum.com.br/produto/405799/processador-amd-ryzen-5-7600-3-8ghz-5-1ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001015box",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.748702+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Gigabyte RX 9070 Gaming OC AMD Radeon, 16GB, GDDR6, 256 bit, OpenGL 4.6 - GV-R9070GAMING OC-16GD",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 7999.99,
+      "original_price": null,
+      "reference_price": 9411.75,
+      "reference_kind": "histórico observado",
+      "reference_samples": 11,
+      "difference_pct": 15.0,
+      "savings": 1411.76,
+      "url": "https://www.kabum.com.br/produto/734680/placa-de-video-gigabyte-rx-9070-gaming-oc-amd-radeon-16gb-gddr6-256-bit-opengl-4-6-gv-r9070gaming-oc-16gd",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.135421+00:00"
     },
     {
       "title": "Geladeira TCL 416 Litros Inox Inverter Frost Free Tecnologia AAT Ar Multidirecional 110V P416BF1",
@@ -4076,26 +5459,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.084780+00:00"
-    },
-    {
-      "title": "Freezer Vertical Imbera 597 Litros Tripla Ação EVZ21 Max Full Black - 220V",
-      "source": "Dufrio",
-      "store_name": "Dufrio",
-      "price": 5899.0,
-      "original_price": 6880.92,
-      "reference_price": 6880.92,
-      "reference_kind": "preço anterior anunciado",
-      "reference_samples": 1,
-      "difference_pct": 14.3,
-      "savings": 981.92,
-      "url": "https://www.dufrio.com.br/freezer-vertical-imbera-597-litros-tripla-acao-evz21-max-full-black-220v.html",
-      "category": "Outros",
-      "tracked": false,
-      "watch_terms": [],
-      "highlighted": false,
-      "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:38.503321+00:00"
+      "collected_at": "2026-12-27T16:22:57.184896+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook 15 Intel Core i5-1334U, Memória 8GB, 256 GB SSD NVMe, Windows 11, Tela Full HD, X1504VA-NJ1737W",
@@ -4114,7 +5478,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.629524+00:00"
+      "collected_at": "2026-12-27T16:22:37.634337+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4133,7 +5497,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.258909+00:00"
+      "collected_at": "2026-12-27T16:22:57.399390+00:00"
     },
     {
       "title": "Use o cupom PRESENTE",
@@ -4152,7 +5516,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:56.918439+00:00"
+      "collected_at": "2026-12-27T16:22:56.958394+00:00"
     },
     {
       "title": "Notebook IdeaPad Slim 3 Intel Core i5-13420H, Memória 8GB, 512GB SSD, Intel UHD Graphics, Tela 15.3\" (1920x1200), Windows 11, 83NS0002BR, LENOVO",
@@ -4171,7 +5535,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:32.950455+00:00"
+      "collected_at": "2026-12-27T16:22:31.056543+00:00"
+    },
+    {
+      "title": "Freezer Vertical 1 Porta Philco 140 Litros PFV165B Branco - 220V",
+      "source": "Dufrio",
+      "store_name": "Dufrio",
+      "price": 1849.0,
+      "original_price": 2115.48,
+      "reference_price": 2115.48,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 12.6,
+      "savings": 266.48,
+      "url": "https://www.dufrio.com.br/freezer-vertical-1-porta-philco-140-litros-pfv165b-branco-220v-220v.html",
+      "category": "Outros",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:36.330664+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire Go 5 Intel Core i3-1305U, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Windows 11, AG15-51P-35JZ",
@@ -4190,7 +5573,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.782282+00:00"
+      "collected_at": "2026-12-27T16:22:37.859750+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 9950X3D, 4.4 GHz (5.7 GHz Max Turbo), Cache 144MB, 16 Núcleos, 32 Threads, AM5, Com Vídeo Integrado - 100-100000719WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4999.99,
+      "original_price": null,
+      "reference_price": 5655.23,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 11.6,
+      "savings": 655.24,
+      "url": "https://www.kabum.com.br/produto/708039/processador-amd-ryzen-9-9950x3d-4-4-ghz-5-7-ghz-max-turbo-cache-144mb-16-nucleos-32-threads-am5-com-video-integrado-100-100000719wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.458447+00:00"
     },
     {
       "title": "61206-Branco",
@@ -4209,7 +5611,26 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:19.907745+00:00"
+      "collected_at": "2026-12-27T16:22:16.987032+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7800x3d, 4.2GHz, 5.0GHz Max Turbo, Cache 104MB, Am5, C/ Vídeo E Sem Cooler - 100-100000910wof",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2104.9,
+      "original_price": null,
+      "reference_price": 2353.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 19,
+      "difference_pct": 10.6,
+      "savings": 249.0,
+      "url": "https://www.kabum.com.br/produto/466557/processador-amd-ryzen-7-7800x3d-4-2ghz-5-0ghz-max-turbo-cache-104mb-am5-c-video-e-sem-cooler-100-100000910wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.913776+00:00"
     },
     {
       "title": "Notebook 15.6\" Asus Vivobook Rose Pink Intel Celeron N4500, Memória 4GB, 128 GB e-MMC, Windows 11, E510KA-BR833WS",
@@ -4228,7 +5649,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.764888+00:00"
+      "collected_at": "2026-12-27T16:22:37.842376+00:00"
     },
     {
       "title": "Máquina de Lavar Suggar Lavamax Eco 20kg Semiautomática com Timer LE200",
@@ -4247,7 +5668,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:16.840904+00:00"
+      "collected_at": "2026-12-27T16:22:17.655356+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 3 Portas Correr 4 Gavetas Búzios Panan Roupeiro",
@@ -4266,7 +5687,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.465638+00:00"
+      "collected_at": "2026-12-27T16:22:04.678855+00:00"
     },
     {
       "title": "Guarda-Roupa Casal 2 Portas Correr 6 Gavetas Espelho Movimente Lux Caemmun",
@@ -4285,7 +5706,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.077960+00:00"
+      "collected_at": "2026-12-27T16:22:04.336253+00:00"
     },
     {
       "title": "Ar Condicionado Split Hi Wall TCL 9.000 BTUs Filtro HD e Modo Eco Frio",
@@ -4304,7 +5725,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.629335+00:00"
+      "collected_at": "2026-12-27T16:22:04.862261+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Wi-Fi",
@@ -4323,7 +5744,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.850539+00:00"
+      "collected_at": "2026-12-27T16:22:05.104624+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Mini Combo AMS Lite Wi-Fi",
@@ -4342,7 +5763,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.812384+00:00"
+      "collected_at": "2026-12-27T16:22:05.058093+00:00"
     },
     {
       "title": "Impressora 3D Bambu Lab A1 Combo AMS Lite Wi-Fi",
@@ -4361,7 +5782,45 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:00.832207+00:00"
+      "collected_at": "2026-12-27T16:22:05.080899+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600X 4.7GHz (5.3GHz Turbo), 6-Cores 12-Threads, AM5, Sem Cooler, 100-100000593WOF",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 1399.99,
+      "original_price": 1491.9,
+      "reference_price": 1491.9,
+      "reference_kind": "preço anterior anunciado",
+      "reference_samples": 1,
+      "difference_pct": 6.2,
+      "savings": 91.91,
+      "url": "https://www.terabyteshop.com.br/produto/22262/processador-amd-ryzen-5-7600x-47ghz-53ghz-turbo-6-cores-12-threads-am5-100-100000593wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.725343+00:00"
+    },
+    {
+      "title": "Processador Amd Ryzen 9 9900x3d Am5 4,4ghz 5,5ghz Turbo 12 Cores 24 Threads 140mb S/cooler C/vídeo",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3347.91,
+      "original_price": null,
+      "reference_price": 3530.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 5.2,
+      "savings": 182.99,
+      "url": "https://www.kabum.com.br/produto/727405/processador-amd-ryzen-9-9900x3d-am5-4-4ghz-5-5ghz-turbo-12-cores-24-threads-140mb-s-cooler-c-video",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.946491+00:00"
     },
     {
       "title": "Memória DDR4 16GB 3200MHz Hiksemi Armor, HSC416U32D2",
@@ -4380,7 +5839,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:33.439933+00:00"
+      "collected_at": "2026-12-27T16:22:31.444043+00:00"
     },
     {
       "title": "Notebook 15.3\" Acer Aspire 15 Intel Core i3-N305, Memória 8GB, SSD 256GB, Tela Full HD (1920 x 1080), Linux, A315-510P-320B",
@@ -4399,7 +5858,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.669487+00:00"
+      "collected_at": "2026-12-27T16:22:37.727373+00:00"
     },
     {
       "title": "Computador Miranda Gamer Ryzen 7 5700G, Memória 16GB DDR4, SSD 512GB NVMe, Fonte 500W 80 Plus, Linux, LOGIN",
@@ -4418,7 +5877,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:33.206474+00:00"
+      "collected_at": "2026-12-27T16:22:31.238185+00:00"
     },
     {
       "title": "MacBook Neo de 13 polegadas, Chip A18 Pro, CPU de 6 núcleos, GPU de 5 núcleos, 256GB, Prateado, MHFA4BZ, APPLE",
@@ -4437,7 +5896,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:39.800040+00:00"
+      "collected_at": "2026-12-27T16:22:37.876155+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 110V C312WDW1",
@@ -4456,7 +5915,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.127474+00:00"
+      "collected_at": "2026-12-27T16:22:57.237685+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Branca com Cuidado Antialérgico e Refrescar com Ar 220V C312WDW",
@@ -4475,7 +5934,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.142653+00:00"
+      "collected_at": "2026-12-27T16:22:57.257508+00:00"
     },
     {
       "title": "Lava e Seca TCL 12Kg / 8Kg Prata com Cuidado Antialérgico e Refrescar com Ar 110V C312WDS1",
@@ -4494,7 +5953,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.156187+00:00"
+      "collected_at": "2026-12-27T16:22:57.277689+00:00"
     },
     {
       "title": "Mais Vendido",
@@ -4513,7 +5972,7 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:57.171668+00:00"
+      "collected_at": "2026-12-27T16:22:57.297529+00:00"
     },
     {
       "title": "61207-Branco",
@@ -4532,7 +5991,197 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:20.149853+00:00"
+      "collected_at": "2026-12-27T16:22:17.150180+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 5700X, 3.4GHz, Cache 32MB, 8 Núcleos, 16 Threads, Sem Cooler - 100-100000926WOFAM4",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1381.91,
+      "original_price": null,
+      "reference_price": 1419.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 2.7,
+      "savings": 38.08,
+      "url": "https://www.kabum.com.br/produto/366827/processador-amd-ryzen-7-5700x-3-4ghz-cache-32mb-8-nucleos-16-threads-100-100000926wofam4",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.963989+00:00"
+    },
+    {
+      "title": "Processador Amd Ryzen 7 5700 Box Am4 4.6ghz 8 Cores 16 Threads 20mb C/ Cooler S/video",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1196.9,
+      "original_price": null,
+      "reference_price": 1049.89,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/949075/processador-amd-ryzen-7-5700-box-am4-4-6ghz-8-cores-16-threads-20mb-c-cooler-s-video",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.835516+00:00"
+    },
+    {
+      "title": "Processador Intel Core I5-10400F, 2.9GHz (4.3GHz Turbo), Hexa Core, Cache 12MB, LGA 1200 - BX8070110400F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1305.95,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/162097/processador-intel-core-i5-10400f-2-9ghz-4-3ghz-turbo-hexa-core-cache-12mb-lga-1200-bx8070110400f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.022772+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600X, 5.3GHz, Cache 38MB, AM5, Radeon Graphics - 100-100000593WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1413.51,
+      "original_price": null,
+      "reference_price": 1413.51,
+      "reference_kind": "referência atual",
+      "reference_samples": 3,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/390987/processador-amd-ryzen-5-7600x-5-3ghz-cache-38mb-am5-radeon-graphics-100-100000593wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.145654+00:00"
+    },
+    {
+      "title": "Processador Intel Core I5 14400, 14ª Geração 3.5 Ghz, 4.7 Ghz Turbo, Cache 20mb, LGA1700 - Bx8071514400",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1582.9,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/524576/processador-intel-core-i5-14400-14-geracao-3-5-ghz-4-7-ghz-turbo-cache-20mb-lga1700-bx8071514400",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.076588+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 250KF, 4.2GHz (5.3GHz Turbo), Cache 30MB, 18 Núcleos, 18 Threads, LGA 1851, Sem Vídeo Integrado - BX80768250KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1764.69,
+      "original_price": null,
+      "reference_price": 1299.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 52,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1026650/processador-intel-core-ultra-5-250kf-4-2ghz-5-3ghz-turbo-cache-30mb-18-nucleos-18-threads-lga-1851-sem-video-integrado-bx80768250kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.930862+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 225F, 3.3GHz (4.9GHz Turbo), Cache 20MB, 10 Núcleos, 10 Threads, LGA 1851, Sem Vídeo Integrado - BX80768225F",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1847.04,
+      "original_price": null,
+      "reference_price": 1847.04,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/697000/processador-intel-core-ultra-5-225f-3-3ghz-4-9ghz-turbo-cache-20mb-10-nucleos-10-threads-lga-1851-sem-video-integrado-bx80768225f",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.534174+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 5700G, 3.8GHz (4.6GHz Max Turbo), Cache 20MB, Octa Core, AM4, Ví­deo Integrado - 100-100000263BOX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1859.91,
+      "original_price": null,
+      "reference_price": 1721.05,
+      "reference_kind": "histórico observado",
+      "reference_samples": 20,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/203463/processador-amd-ryzen-7-5700g-3-8ghz-4-6ghz-max-turbo-cache-20mb-octa-core-am4-vi-deo-integrado-100-100000263box",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.650075+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 245KF, 4.2GHz (5.2GHz Turbo), Cache 24MB, 14 Núcleos, 14 Threads, LGA 1851, Sem Vídeo Integrado - BX80768245KF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1882.34,
+      "original_price": null,
+      "reference_price": 1882.34,
+      "reference_kind": "histórico observado",
+      "reference_samples": 13,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/645181/processador-intel-core-ultra-5-245kf-4-2ghz-5-2ghz-turbo-cache-24mb-14-nucleos-14-threads-lga-1851-sem-video-integrado-bx80768245kf",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.426750+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 225, 3.3GHz (4.9GHz Turbo), Cache 20MB, 10 Núcleos, 10 Threads, LGA 1851, Com Vídeo Integrado - BX80768225",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 1894.73,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/696999/processador-intel-core-ultra-5-225-3-3ghz-4-9ghz-turbo-cache-20mb-10-nucleos-10-threads-lga-1851-com-video-integrado-bx80768225",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.200418+00:00"
     },
     {
       "title": "61928-265241",
@@ -4542,7 +6191,7 @@
       "original_price": null,
       "reference_price": 2087.1,
       "reference_kind": "histórico observado",
-      "reference_samples": 87,
+      "reference_samples": 88,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/impressora-3d-bambu-lab-a1-mini-bivolt-alta-velocidade-500-mms-tela-ips-touch-conectividade-wifi-265241/p",
@@ -4551,7 +6200,387 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:19.875647+00:00"
+      "collected_at": "2026-12-27T16:22:16.941590+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 250K, 4.2GHz (5.3GHz Turbo), Cache 30MB, 18 Núcleos, 18 Threads, LGA 1851, Com Vídeo Integrado - BX80768250K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2272.72,
+      "original_price": null,
+      "reference_price": 1379.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 52,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1026649/processador-intel-core-ultra-5-250k-4-2ghz-5-3ghz-turbo-cache-30mb-18-nucleos-18-threads-lga-1851-com-video-integrado-bx80768250k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.134810+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 7600X, 4.7GHz (5.3GHz Max Turbo), Cache 38MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100000593WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2305.44,
+      "original_price": null,
+      "reference_price": 1413.51,
+      "reference_kind": "referência atual",
+      "reference_samples": 3,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/378414/processador-amd-ryzen-5-7600x-4-7ghz-5-3ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100000593wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.547278+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 5700X, 3.4GHz (4.6GHz Max Turbo), Cache 36MB, 8 Núcleos, 16 Threads, AM4, Sem Vídeo Integrado - 100-100000926WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2346.14,
+      "original_price": null,
+      "reference_price": 1299.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 31,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/320797/processador-amd-ryzen-7-5700x-3-4ghz-4-6ghz-max-turbo-cache-36mb-8-nucleos-16-threads-am4-sem-video-integrado-100-100000926wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.252928+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7700X3D, 4.0GHz (4.5GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100002235WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2444.43,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1074661/processador-amd-ryzen-7-7700x3d-40ghz-45ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100002235wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.801077+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Zotac Gaming NVIDIA GeForce RTX 3050 Twin Edge OC, 6GB GDDR6, 96-bit - ZT-A30510H-10A",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2470.58,
+      "original_price": null,
+      "reference_price": 1649.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1078262/placa-de-video-nvidia-zotac-rtx-3050-6gb-twin-edge-oc-gddr6-96bits-zotac-zt-a30510h-10a",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.973503+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 5600GT, 3.6GHz (4.6GHz Turbo), Cache 19MB, 6 Núcleos, Vídeo Integrado Radeon, AM4 - 100-100001488BOX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2489.99,
+      "original_price": null,
+      "reference_price": 1266.5,
+      "reference_kind": "histórico observado",
+      "reference_samples": 14,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.882166+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 5 9600X, 3.9 GHz (5.4 GHz Max Turbo), Cache 38MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100001405WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2544.32,
+      "original_price": null,
+      "reference_price": 1469.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 37,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/609956/processador-amd-ryzen-5-9600x-3-9-ghz-5-4-ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001405wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.410315+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7700, 3.8GHz (5.3GHz Max Turbo), Cache 40MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100000592SBX",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2727.26,
+      "original_price": null,
+      "reference_price": 1899.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 52,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/999558/processador-amd-ryzen-7-7700-3-8ghz-5-3ghz-max-turbo-cache-40mb-8-nucleos-16-threads-am5-com-video-integrado-100-100000592sbx",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.897431+00:00"
+    },
+    {
+      "title": "Placa De Vídeo Gigabyte Amd Radeon Rx 9050 Gaming Oc, 8GB, Gddr6, Fsr, Ray Tracing, Gv-r9050gaming Oc-8gd",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2849.31,
+      "original_price": null,
+      "reference_price": 2198.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 24,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1069585/placa-de-video-gigabyte-amd-radeon-rx-9050-gaming-oc-8gb-gddr6-fsr-ray-tracing-gv-r9050gaming-oc-8gd",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.163417+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 5800XT, 3.8 GHz (4.8 GHz Max Turbo), Cache 32MB, 8 Núcleos, 16 Threads, AM4, Sem Vídeo Integrado - 100-100001582WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2941.17,
+      "original_price": null,
+      "reference_price": 2941.17,
+      "reference_kind": "histórico observado",
+      "reference_samples": 18,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/938498/processador-amd-ryzen-7-5800xt-3-8-ghz-4-8-ghz-max-turbo-cache-32mb-8-nucleos-16-threads-am4-sem-video-integrado-100-100001582wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.475981+00:00"
+    },
+    {
+      "title": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon, 8GB, GDDR6, Triple Fan - 90-GA62ZZ-00UANF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 2999.99,
+      "original_price": null,
+      "reference_price": 2941.16,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/907814/placa-de-video-asrock-rx-7600-challenger-pro-oc-amd-radeon-8gb-gddr6-triple-fan-90-ga62zz-00uanf",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.850490+00:00"
+    },
+    {
+      "title": "Placa de Vídeo RX 7600 Challenger ASRock AMD Radeon, 8GB GDDR6 - 90-GA41ZZ-00UANF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3099.99,
+      "original_price": null,
+      "reference_price": 2823.52,
+      "reference_kind": "histórico observado",
+      "reference_samples": 9,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/459144/placa-de-video-rx-7600-challenger-asrock-amd-radeon-8gb-gddr6-90-ga41zz-00uanf",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.864685+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 5 245K, 4.2GHz (5.2GHz Turbo), Cache 24MB, 14 Núcleos, 14 Threads, LGA 1851, Com Vídeo Integrado - BX80768245K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3176.46,
+      "original_price": null,
+      "reference_price": 1499.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 37,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/645180/processador-intel-core-ultra-5-245k-4-2ghz-5-2ghz-turbo-cache-24mb-14-nucleos-14-threads-lga-1851-com-video-integrado-bx80768245k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.576023+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 5800X3D, 3.4GHz (4.5GHz Max Turbo), Cache 100MB, 8 Núcleos, 16 Threads, AM4, Sem Vídeo Integrado - 100-100000651POF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3411.75,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1053828/processador-amd-ryzen-7-5800x3d-3-4ghz-8-core-cache-100mb-am4-100-100000651pof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.217101+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 9900X, 4.4 GHz (5.6 GHz Max Turbo), Cache 76MB, 12 Núcleos, 24 Threads, AM5, Com Vídeo Integrado - 100-100000662WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3465.95,
+      "original_price": null,
+      "reference_price": 3465.95,
+      "reference_kind": "histórico observado",
+      "reference_samples": 21,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/609952/processador-amd-ryzen-9-9900x-4-4-ghz-5-6-ghz-max-turbo-cache-76mb-12-nucleos-24-threads-am5-com-video-integrado-100-100000662wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.441642+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 7 265K, 3.9GHz (5.5GHz Turbo), Cache 30MB, 20 Núcleos, 20 Threads, LGA 1851, Com Vídeo Integrado - BX80768265K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3529.4,
+      "original_price": null,
+      "reference_price": 3529.4,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/645178/processador-intel-core-ultra-7-265k-3-9ghz-5-5ghz-turbo-cache-30mb-20-nucleos-20-threads-lga-1851-com-video-integrado-bx80768265k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.816804+00:00"
+    },
+    {
+      "title": "Placa De Vídeo Husky Alpha RTX 3060, Nvidia, 12GB, GDDR6, 192-Bit, Dual Fan, HDMI, 3x DisplayPort - HVG023060",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 3599.99,
+      "original_price": null,
+      "reference_price": 3529.4,
+      "reference_kind": "histórico observado",
+      "reference_samples": 12,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:04.892182+00:00"
+    },
+    {
+      "title": "Processador Intel Core i9 14900, 3.6 GHz (5.8GHz Turbo), 14ª Geração, 24-Cores 32-Threads, LGA 1700, BX8071514900",
+      "source": "TerabyteShop",
+      "store_name": "TerabyteShop",
+      "price": 3999.99,
+      "original_price": null,
+      "reference_price": 3999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 43,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.terabyteshop.com.br/produto/27410/processador-intel-core-i9-14900-36-ghz-58ghz-turbo-14-geracao-24-cores-32-threads-lga-1700-bx8071514900",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:54.597061+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 9 5900XT, 3.3GHz (4.8GHz Turbo) Cache 72MB, AM4, 16 Nucleos 32 Threads - 100-100001581wof",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4187.47,
+      "original_price": null,
+      "reference_price": 2999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 8,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/619950/processador-amd-ryzen-9-5900xt-3-3ghz-4-8ghz-turbo-cache-72mb-am4-16-nucleos-32-threads-100-100001581wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.105052+00:00"
+    },
+    {
+      "title": "Processador AMD Ryzen 7 7800X3D, 4.2GHz (5.0GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100000910WOF",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 4235.28,
+      "original_price": null,
+      "reference_price": 2353.9,
+      "reference_kind": "histórico observado",
+      "reference_samples": 19,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/426262/processador-amd-ryzen-7-7800x3d-4-2ghz-5-0ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100000910wof",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.287738+00:00"
     },
     {
       "title": "60933-571765",
@@ -4561,7 +6590,7 @@
       "original_price": null,
       "reference_price": 4769.97,
       "reference_kind": "histórico observado",
-      "reference_samples": 68,
+      "reference_samples": 69,
       "difference_pct": 0.0,
       "savings": 0.0,
       "url": "https://www.fujioka.com.br/notebook-acer-intel-core-i3-1305u-8gb-ddr5-ssd-256gb-15-3-wuxga-ips-linux-ag1551p37dq-571765/p",
@@ -4570,10 +6599,95 @@
       "watch_terms": [],
       "highlighted": false,
       "strict_highlight": false,
-      "collected_at": "2026-12-27T09:01:19.951604+00:00"
+      "collected_at": "2026-12-27T16:22:17.021734+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 9 285, 2.5GHz (5.6GHz Turbo), Cache 36MB, 24 Núcleos, 24 Threads, LGA 1851, Com Vídeo Integrado - BX80768285",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5247.04,
+      "original_price": null,
+      "reference_price": null,
+      "reference_kind": null,
+      "reference_samples": 0,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/696996/processador-intel-core-ultra-9-285-2-5ghz-5-6ghz-turbo-cache-36mb-24-nucleos-24-threads-lga-1851-com-video-integrado-bx80768285",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:58.063283+00:00"
+    },
+    {
+      "title": "Processador Intel Core Ultra 9 285K, 3.7GHz (5.7GHz Turbo), Cache 36MB, 24 Núcleos, 24 Threads, LGA 1851, Com Vídeo Integrado - BX80768285K",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 5553.11,
+      "original_price": null,
+      "reference_price": 3999.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 44,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/645177/processador-intel-core-ultra-9-285k-3-7ghz-5-7ghz-turbo-cache-36mb-24-nucleos-24-threads-lga-1851-com-video-integrado-bx80768285k",
+      "category": "Processadores",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:22:57.082437+00:00"
+    },
+    {
+      "title": "Placa de Vídeo Zotac Gaming GeForce RTX 5080 Solid Core OC NVIDIA GeForce, 16GB, GDDR7, 256-bits, Triple Fan, DLSS 4 - ZT-B50800J2-10A",
+      "source": "KaBuM!",
+      "store_name": "KaBuM!",
+      "price": 18888.88,
+      "original_price": null,
+      "reference_price": 12799.99,
+      "reference_kind": "histórico observado",
+      "reference_samples": 16,
+      "difference_pct": 0.0,
+      "savings": 0.0,
+      "url": "https://www.kabum.com.br/produto/1086061/placa-de-video-zotac-rtx-5080-solid-core-oc-nvidia-geforce-16gb-gddr7-256bits-zt-b50800j2-10a-",
+      "category": "Placas de vídeo",
+      "tracked": false,
+      "watch_terms": [],
+      "highlighted": false,
+      "strict_highlight": false,
+      "collected_at": "2026-12-27T16:23:05.105109+00:00"
     }
   ],
-  "active": [],
+  "active": [
+    {
+      "source": "TerabyteShop",
+      "title": "Placa de Vídeo Colorful NVIDIA GeForce RTX 5060 Ti Gaming Duo V2-V, 16GB, GDDR7, 128-Bits, DLSS, Ray Tracing, Dual Fan, 212600000076",
+      "price": 5599.99,
+      "url": "https://www.terabyteshop.com.br/produto/44868/placa-de-video-colorful-nvidia-geforce-rtx-5060-ti-gaming-duo-v2-v-16gb-gddr7-128-bits-dlss-ray-tracing-dual-fan-212600000076",
+      "store_name": "TerabyteShop",
+      "official": true,
+      "available": true,
+      "original_price": 8878.15,
+      "product_id": null,
+      "product_key": "sem-marca|gddr7|16gb",
+      "collected_at": "2026-12-27T16:23:07.148563+00:00",
+      "metadata": {
+        "collector": "retailer",
+        "direct_retailer": true,
+        "catalog_url": "https://www.terabyteshop.com.br/hardware/placas-de-video"
+      },
+      "baseline_price": 10544.99,
+      "baseline_kind": "mercado_atual",
+      "baseline_samples": 8,
+      "drop_pct": 46.9,
+      "savings": 4945.0,
+      "confidence": "alta",
+      "revalidated": true,
+      "verification_note": "TerabyteShop: domínio e preço confirmados novamente",
+      "status": "active"
+    }
+  ],
   "notes": [
     "Atualização executada inteiramente nos servidores do GitHub.",
     "As buscas mais pesadas são rotacionadas entre as execuções horárias para manter boa cobertura sem travar a rodada.",
