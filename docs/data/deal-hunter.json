@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-28T06:31:02.359751Z",
+  "generated_at": "2026-12-28T22:28:49.771061Z",
   "source": "Deal Hunter: Google Flights Explore/Swoop + rechecagem de sinais externos",
   "scan_interval_minutes": 15,
   "origin_codes": [
@@ -8,7 +8,7 @@
     "CGH",
     "VCP",
     "GIG",
-    "PMG"
+    "JTC"
   ],
   "hub_codes": [
     "GRU",
@@ -30,8 +30,14 @@
   "exceptional_count": 0,
   "very_cheap_count": 0,
   "external_targets": 2,
-  "external_verified": 0,
-  "errors": [],
+  "external_verified": 1,
+  "errors": [
+    "discovery VCP: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "discovery GRU: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "discovery CGH: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "discovery JTC: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
+    "externo GRU-PUJ: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result."
+  ],
   "benchmarks": {
     "domestic": [
       [
