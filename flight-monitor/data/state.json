@@ -497242,6 +497242,52 @@
           "confirmation": "none",
           "baseline_scope": "rota + antecedência 22-60",
           "record": false
+        },
+        {
+          "origin": "PPB",
+          "destination": "CWB",
+          "departure_date": "2027-01-27",
+          "return_date": "2027-02-04",
+          "airline": "Gol",
+          "price": 1102.0,
+          "duration": "",
+          "duration_minutes": 0,
+          "stops": "1 escala",
+          "stops_count": 1,
+          "departure": "",
+          "arrival": "",
+          "url": "https://www.google.com/travel/flights?q=Flights+from+PPB+to+CWB+on+2027-01-27+returning+2027-02-04",
+          "provider": "swoop",
+          "fallback_used": true,
+          "origin_name": "Presidente Venceslau (via Presidente Prudente)",
+          "destination_name": "Curitiba",
+          "observed_at": "2026-12-28T12:24:47.231694Z",
+          "scan_id": "20261228T122447Z-436",
+          "days_before_departure": 30,
+          "booking_bucket": "22-60",
+          "departure_season": "M01",
+          "trip_days": 8,
+          "deal_score": 5,
+          "status": "NORMAL",
+          "baseline_price": 1027.0,
+          "baseline_kind": "histórico próprio",
+          "discount_pct": 0.0,
+          "savings": 0.0,
+          "percentile": 77.1,
+          "z_score": 0.64,
+          "history_count": 35,
+          "history_days": 35,
+          "p05": 945.6,
+          "p10": 948.0,
+          "p20": 948.0,
+          "p30": 948.0,
+          "p50": 1027.0,
+          "lowest_observed": 776.0,
+          "is_new_low": false,
+          "near_historical_low": false,
+          "confirmation": "none",
+          "baseline_scope": "rota + antecedência 22-60",
+          "record": false
         }
       ]
     },
@@ -1702145,14 +1702191,13 @@
       ]
     }
   },
-  "last_scan_at": "2026-12-28T03:17:14.949801Z",
+  "last_scan_at": "2026-12-28T12:24:47.231694Z",
   "last_scan": {
-    "scan_number": 435,
-    "scan_id": "20261228T031714Z-435",
+    "scan_number": 436,
+    "scan_id": "20261228T122447Z-436",
     "origin_codes": [
-      "GIG",
-      "TJL",
-      "ARU"
+      "PPB",
+      "MII"
     ],
     "destination_codes": [
       "CGR",
@@ -1702163,15 +1702208,15 @@
       "LDB"
     ],
     "date_profile": "datas distribuídas até ~9 meses",
-    "queries": 180,
-    "regular_results": 0,
+    "queries": 120,
+    "regular_results": 1,
     "discovery_results": 0,
-    "fallback_results": 0,
-    "results": 0,
+    "fallback_results": 1,
+    "results": 1,
     "revalidated": 0,
-    "errors": 343
+    "errors": 225
   },
-  "scan_counter": 435,
+  "scan_counter": 436,
   "alerts": {
     "CGH-PET": {
       "origin": "CGH",
