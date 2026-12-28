@@ -1,26 +1,24 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-28T10:35:17.460322Z",
+  "generated_at": "2026-12-28T21:09:51.822973Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
-  "strong_count": 1,
-  "critical_count": 1,
-  "confirmed_count": 1,
+  "active_count": 0,
+  "strong_count": 0,
+  "critical_count": 0,
+  "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 1,
-  "queries_this_run": [
-    "microondas"
-  ],
+  "scanner_count": 0,
+  "queries_this_run": [],
   "source_health": {
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -36,44 +34,12 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 1,
-      "candidates_seen": 1,
-      "message": "scanner rápido",
+      "items": 0,
+      "candidates_seen": 0,
+      "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     }
   },
   "validation_errors": [],
-  "bugs": [
-    {
-      "source": "Amazon Brasil",
-      "store_name": "Amazon Brasil",
-      "title": "Sanremo - Tampa Plástica para Micro-ondas, Linha Casar",
-      "price": 17.75,
-      "original_price": null,
-      "url": "https://www.amazon.com.br/Sanremo-810-Tampa-Micro-Ondas-Transparente/dp/B076QMDJYV/ref=sr_1_48",
-      "search_query": "microondas",
-      "available": true,
-      "trusted": false,
-      "revalidated": true,
-      "collector": "fast-market-scan",
-      "bug_score": 100,
-      "bug_status": "🚨 BUG PROVÁVEL",
-      "category_rule": "Micro-ondas",
-      "category": "Eletrodomésticos",
-      "baseline_price": 320.0,
-      "baseline_kind": "piso conservador da categoria",
-      "drop_pct": 94.5,
-      "savings": 302.25,
-      "reasons": [
-        "94% abaixo de piso conservador da categoria",
-        "preço impossível para a faixa de Micro-ondas",
-        "preço reaberto e confirmado"
-      ],
-      "verification_note": "preço confirmado; vendedor precisa conferência manual",
-      "first_seen": "2026-12-28T10:35:17.460322Z",
-      "last_seen": "2026-12-28T10:35:17.460322Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ]
+  "bugs": []
 }
