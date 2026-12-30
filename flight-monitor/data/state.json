@@ -761528,6 +761528,52 @@
           "confirmation": "none",
           "baseline_scope": "rota + antecedência 22-60",
           "record": false
+        },
+        {
+          "origin": "DOU",
+          "destination": "UDI",
+          "departure_date": "2027-09-26",
+          "return_date": "2027-10-04",
+          "airline": "LATAM",
+          "price": 1428.0,
+          "duration": "",
+          "duration_minutes": 0,
+          "stops": "1 escala",
+          "stops_count": 1,
+          "departure": "",
+          "arrival": "",
+          "url": "https://www.google.com/travel/flights?q=Flights+from+DOU+to+UDI+on+2027-09-26+returning+2027-10-04",
+          "provider": "swoop",
+          "fallback_used": true,
+          "origin_name": "Dourados",
+          "destination_name": "Uberlândia",
+          "observed_at": "2026-12-30T02:14:05.166684Z",
+          "scan_id": "20261230T021405Z-441",
+          "days_before_departure": 270,
+          "booking_bucket": "61+",
+          "departure_season": "M09",
+          "trip_days": 8,
+          "deal_score": 5,
+          "status": "NORMAL",
+          "baseline_price": 1408.0,
+          "baseline_kind": "histórico próprio",
+          "discount_pct": 0.0,
+          "savings": 0.0,
+          "percentile": 50.0,
+          "z_score": 0.12,
+          "history_count": 8,
+          "history_days": 8,
+          "p05": 1086.0,
+          "p10": 1086.0,
+          "p20": 1175.6,
+          "p30": 1316.6,
+          "p50": 1408.0,
+          "lowest_observed": 1086.0,
+          "is_new_low": false,
+          "near_historical_low": false,
+          "confirmation": "none",
+          "baseline_scope": "rota + antecedência 61+",
+          "record": false
         }
       ]
     },
@@ -1703018,32 +1703064,33 @@
       ]
     }
   },
-  "last_scan_at": "2026-12-29T21:33:04.451112Z",
+  "last_scan_at": "2026-12-30T02:14:05.166684Z",
   "last_scan": {
-    "scan_number": 440,
-    "scan_id": "20261229T213304Z-440",
+    "scan_number": 441,
+    "scan_id": "20261230T021405Z-441",
     "origin_codes": [
-      "PPB",
-      "MII"
+      "DOU",
+      "PMG",
+      "JTC"
     ],
     "destination_codes": [
-      "MGF",
-      "IGU",
-      "FLN",
-      "NVT",
-      "POA",
-      "VCP"
+      "CGH",
+      "GRU",
+      "SJP",
+      "RAO",
+      "UDI",
+      "CNF"
     ],
     "date_profile": "datas distribuídas até ~9 meses",
-    "queries": 120,
-    "regular_results": 0,
+    "queries": 180,
+    "regular_results": 1,
     "discovery_results": 0,
-    "fallback_results": 0,
-    "results": 0,
+    "fallback_results": 1,
+    "results": 1,
     "revalidated": 0,
-    "errors": 120
+    "errors": 344
   },
-  "scan_counter": 440,
+  "scan_counter": 441,
   "alerts": {
     "CGH-PET": {
       "origin": "CGH",
