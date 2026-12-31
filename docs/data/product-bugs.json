@@ -1,19 +1,17 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-31T01:49:55.764393Z",
+  "generated_at": "2026-12-31T08:47:12.649789Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 1,
-  "strong_count": 1,
-  "critical_count": 1,
-  "confirmed_count": 1,
+  "active_count": 0,
+  "strong_count": 0,
+  "critical_count": 0,
+  "confirmed_count": 0,
   "sensor_bug_count": 0,
-  "scanner_count": 3,
-  "queries_this_run": [
-    "microondas"
-  ],
+  "scanner_count": 0,
+  "queries_this_run": [],
   "source_health": {
-    "Mercado Livre": {
+    "Amazon Brasil": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -27,56 +25,21 @@
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Shopee": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Amazon Brasil": {
+    "Shopee": {
       "ok": true,
-      "items": 3,
-      "candidates_seen": 3,
-      "message": "scanner rápido",
+      "items": 0,
+      "candidates_seen": 0,
+      "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     }
   },
-  "validation_errors": [
-    "Amazon Brasil · Tampa Microondas Anti-Respingo Com Alça Transparente Anti Sujeira Com Válvula Premium: preço não apareceu novamente na página",
-    "Amazon Brasil · Tampa Protetora para Micro-ondas 26 cm Livre de BPA | Protetor Anti-Respingos Reutilizável com Saída de Vapor | Tampa para Aquecer Alimentos em Plástico Resistente: preço não apareceu novamente na página"
-  ],
-  "bugs": [
-    {
-      "source": "Amazon Brasil",
-      "store_name": "Amazon Brasil",
-      "title": "Sanremo - Tampa Plástica para Micro-ondas, Linha Casar",
-      "price": 17.93,
-      "original_price": null,
-      "url": "https://www.amazon.com.br/Sanremo-810-Tampa-Micro-Ondas-Transparente/dp/B076QMDJYV/ref=sr_1_36",
-      "search_query": "microondas",
-      "available": true,
-      "trusted": false,
-      "revalidated": true,
-      "collector": "fast-market-scan",
-      "bug_score": 100,
-      "bug_status": "🚨 BUG PROVÁVEL",
-      "category_rule": "Micro-ondas",
-      "category": "Eletrodomésticos",
-      "baseline_price": 320.0,
-      "baseline_kind": "piso conservador da categoria",
-      "drop_pct": 94.4,
-      "savings": 302.07,
-      "reasons": [
-        "94% abaixo de piso conservador da categoria",
-        "preço impossível para a faixa de Micro-ondas",
-        "preço reaberto e confirmado"
-      ],
-      "verification_note": "preço confirmado; vendedor precisa conferência manual",
-      "first_seen": "2026-12-31T01:49:55.764393Z",
-      "last_seen": "2026-12-31T01:49:55.764393Z",
-      "sightings": 1,
-      "fresh": true
-    }
-  ]
+  "validation_errors": [],
+  "bugs": []
 }
