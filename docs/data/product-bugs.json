@@ -1,24 +1,26 @@
 {
   "version": "0.1.0",
-  "generated_at": "2027-01-02T00:10:59.016413Z",
+  "generated_at": "2027-01-02T06:00:11.376929Z",
   "scan_interval_minutes": 15,
   "active_hours": 4,
-  "active_count": 0,
-  "strong_count": 0,
-  "critical_count": 0,
-  "confirmed_count": 0,
+  "active_count": 1,
+  "strong_count": 1,
+  "critical_count": 1,
+  "confirmed_count": 1,
   "sensor_bug_count": 0,
-  "scanner_count": 0,
-  "queries_this_run": [],
+  "scanner_count": 2,
+  "queries_this_run": [
+    "notebook gamer"
+  ],
   "source_health": {
-    "Magalu": {
+    "Mercado Livre": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
       "message": "nenhum candidato extremo nesta rodada",
       "errors": []
     },
-    "Mercado Livre": {
+    "Magalu": {
       "ok": true,
       "items": 0,
       "candidates_seen": 0,
@@ -34,12 +36,46 @@
     },
     "Amazon Brasil": {
       "ok": true,
-      "items": 0,
-      "candidates_seen": 0,
-      "message": "nenhum candidato extremo nesta rodada",
+      "items": 2,
+      "candidates_seen": 2,
+      "message": "scanner rápido",
       "errors": []
     }
   },
-  "validation_errors": [],
-  "bugs": []
+  "validation_errors": [
+    "Amazon Brasil · C3Tech Base para notebook Gamer NBC-100BK 17,3\" Refrigerada, 4 Ventiladores, Led Azul, controle de velocidade, regulagem de altura em 5 posições, Display digital em LCD: preço não apareceu novamente na página"
+  ],
+  "bugs": [
+    {
+      "source": "Amazon Brasil",
+      "store_name": "Amazon Brasil",
+      "title": "C3Tech Base para notebook Gamer NBC-100BK 17,3\" Refrigerada, 4 Ventiladores, Led Azul, controle de velocidade, regulagem de altura em 5 posições, Display digital em LCD",
+      "price": 101.55,
+      "original_price": 106.9,
+      "url": "https://www.amazon.com.br/Notebook-NBC-100BK-C3TECH-Docking-Stations/dp/B076MP9YM9/ref=sr_1_53_mod_new",
+      "search_query": "notebook gamer",
+      "available": true,
+      "trusted": false,
+      "revalidated": true,
+      "collector": "fast-market-scan",
+      "bug_score": 100,
+      "bug_status": "🚨 BUG PROVÁVEL",
+      "category_rule": "Notebook gamer",
+      "category": "Notebooks",
+      "baseline_price": 2800.0,
+      "baseline_kind": "piso conservador da categoria",
+      "drop_pct": 96.4,
+      "savings": 2698.45,
+      "reasons": [
+        "96% abaixo de piso conservador da categoria",
+        "preço impossível para a faixa de Notebook gamer",
+        "preço reaberto e confirmado"
+      ],
+      "verification_note": "preço confirmado; vendedor precisa conferência manual",
+      "first_seen": "2027-01-02T06:00:11.376929Z",
+      "last_seen": "2027-01-02T06:00:11.376929Z",
+      "sightings": 1,
+      "fresh": true
+    }
+  ]
 }
