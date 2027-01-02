@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generated_at": "2027-01-01T19:54:05.261258Z",
+  "generated_at": "2027-01-02T06:13:03.820092Z",
   "source": "Deal Hunter: Google Flights Explore/Swoop + rechecagem de sinais externos",
   "scan_interval_minutes": 15,
   "origin_codes": [
@@ -8,7 +8,7 @@
     "CGH",
     "VCP",
     "GIG",
-    "TJL"
+    "ARU"
   ],
   "hub_codes": [
     "GRU",
@@ -32,12 +32,8 @@
   "external_targets": 2,
   "external_verified": 0,
   "errors": [
-    "discovery GIG: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
-    "discovery TJL: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
-    "discovery GRU: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
+    "discovery ARU: SwoopUpstreamError: Google Flights rejected the request (gRPC status 13 INTERNAL). This is an upstream error, not an empty result.",
     "discovery CGH: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
-    "discovery VCP: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
-    "externo GIG-JFK: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying.",
     "externo GRU-PUJ: SwoopRateLimitError: Google Flights rate limit hit (HTTP 429). Wait a few minutes before retrying."
   ],
   "benchmarks": {
